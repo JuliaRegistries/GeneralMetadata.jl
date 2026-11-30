@@ -173,3 +173,24 @@ registered = 2026-10-22T12:46:24.000Z
             project = "repology.org/project/brotli"
             provenance = "git-tag"
             version = "1.2.1"
+
+["1.2.1+1"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+1/brotli.v1.2.1.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-11-29T16:11:18.000Z
+
+    [["1.2.1+1".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/ee9e3d077aca908315105f834f58d4d574cde104/B/brotli/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/b/brotli/build_tarballs.jl/ee9e3d077aca908315105f834f58d4d574cde104.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.2.1+1".artifact_metadata.sources]]
+        hash = "db24a98aed38a16de78cc05ca15cdd8dc2a0d92d"
+        type = "git"
+        url = "https://github.com/google/brotli"
+
+            ["1.2.1+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/brotli"
+            provenance = "git-tag"
+            version = "1.2.1"
