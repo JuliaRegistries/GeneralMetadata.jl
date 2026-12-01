@@ -569,3 +569,7 @@ registered = 2026-11-26T16:12:39.000Z
 ["5.11.1"]
 artifact_urls = ["https://osf.io/djaqb/download?version=9"]
 registered = 2026-11-30T18:10:34.000Z
+
+["5.12.0"]
+artifact_urls = ["https://osf.io/djaqb/download?version=9"]
+registered = 2026-12-01T20:59:34.000Z
