@@ -37,3 +37,7 @@ registered = 2026-04-17T03:08:57.000Z
 ["9.9.1"]
 artifact_urls = ["https://api.anaconda.org/download/fico-xpress/xpresslibs/9.9.1/linux-64/xpresslibs-9.9.1-1782941600.tar.bz2", "https://api.anaconda.org/download/fico-xpress/xpresslibs/9.9.1/linux-aarch64/xpresslibs-9.9.1-1782942423.tar.bz2", "https://api.anaconda.org/download/fico-xpress/xpresslibs/9.9.1/osx-arm64/xpresslibs-9.9.1-1782943702.tar.bz2", "https://api.anaconda.org/download/fico-xpress/xpresslibs/9.9.1/win-64/xpresslibs-9.9.1-1782952299.tar.bz2"]
 registered = 2026-07-06T22:46:24.000Z
+
+["10.0.0"]
+artifact_urls = ["https://github.com/fico-xpress/releases/releases/download/v10.0.0/xp10.0.0_linux_aarch64.tar.gz", "https://github.com/fico-xpress/releases/releases/download/v10.0.0/xp10.0.0_linux_x86_64.tar.gz", "https://github.com/fico-xpress/releases/releases/download/v10.0.0/xp10.0.0_macos_arm64.tar.gz", "https://github.com/fico-xpress/releases/releases/download/v10.0.0/xp10.0.0_win_x86_64.tar.gz"]
+registered = 2026-12-01T09:16:56.000Z

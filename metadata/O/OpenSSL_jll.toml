@@ -6,7 +6,6 @@ registered = 2019-09-26T18:54:05.000Z
     metadata_source = "manual (version reported by shipped libcrypto binaries)"
 
         [["1.1.1+0".artifact_metadata.sources]]
-
             ["1.1.1+0".artifact_metadata.sources.upstream]
             project = "repology.org/project/openssl"
             provenance = "manual"

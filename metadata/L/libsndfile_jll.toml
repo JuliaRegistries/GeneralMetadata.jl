@@ -6,7 +6,6 @@ registered = 2019-10-28T16:58:30.000Z
     metadata_source = "manual (version reported by shipped libsndfile binaries)"
 
         [["1.0.28+0".artifact_metadata.sources]]
-
             ["1.0.28+0".artifact_metadata.sources.upstream]
             project = "repology.org/project/libsndfile"
             provenance = "manual"
@@ -42,7 +41,6 @@ registered = 2020-10-02T23:22:07.000Z
     metadata_source = "manual (version reported by shipped libsndfile binaries)"
 
         [["1.0.28+2".artifact_metadata.sources]]
-
             ["1.0.28+2".artifact_metadata.sources.upstream]
             project = "repology.org/project/libsndfile"
             provenance = "manual"
