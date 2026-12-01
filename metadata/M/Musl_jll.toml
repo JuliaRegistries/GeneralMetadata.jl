@@ -38,7 +38,7 @@ registered = 2022-02-05T20:04:06.000Z
 
             ["1.2.2+0".artifact_metadata.sources.upstream]
             project = "repology.org/project/musl"
-            provenance = "heuristic"
+            provenance = "manual"
             version = "1.2.2"
 
 ["1.2.2+1"]
@@ -60,7 +60,7 @@ registered = 2022-03-05T02:37:02.000Z
 
             ["1.2.2+1".artifact_metadata.sources.upstream]
             project = "repology.org/project/musl"
-            provenance = "heuristic"
+            provenance = "manual"
             version = "1.2.2"
         [["1.2.2+1".artifact_metadata.sources]]
         type = "directory"
@@ -85,7 +85,7 @@ registered = 2022-04-15T07:44:38.000Z
 
             ["1.2.2+2".artifact_metadata.sources.upstream]
             project = "repology.org/project/musl"
-            provenance = "heuristic"
+            provenance = "manual"
             version = "1.2.2"
         [["1.2.2+2".artifact_metadata.sources]]
         type = "directory"
@@ -110,7 +110,7 @@ registered = 2025-07-15T09:06:26.000Z
 
             ["1.2.3+0".artifact_metadata.sources.upstream]
             project = "repology.org/project/musl"
-            provenance = "heuristic"
+            provenance = "manual"
             version = "1.2.3"
 
 ["1.2.4+0"]
