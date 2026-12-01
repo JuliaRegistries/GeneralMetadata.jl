@@ -20,7 +20,8 @@ registered = 2025-07-16T13:26:54.000Z
 
             ["25.2.0+0".artifact_metadata.sources.upstream]
             project = "repology.org/project/mesa"
-            provenance = "repository"
+            provenance = "override"
+            version = "25.2.0-devel"
         [["25.2.0+0".artifact_metadata.sources]]
         package = "libclc_jll"
         type = "builddependency"
@@ -47,7 +48,8 @@ registered = 2025-07-16T18:43:09.000Z
 
             ["25.2.0+1".artifact_metadata.sources.upstream]
             project = "repology.org/project/mesa"
-            provenance = "repository"
+            provenance = "override"
+            version = "25.2.0-devel"
         [["25.2.0+1".artifact_metadata.sources]]
         package = "libclc_jll"
         type = "builddependency"
@@ -74,7 +76,8 @@ registered = 2025-10-12T19:08:41.000Z
 
             ["25.2.0+2".artifact_metadata.sources.upstream]
             project = "repology.org/project/mesa"
-            provenance = "repository"
+            provenance = "override"
+            version = "25.2.0-devel"
         [["25.2.0+2".artifact_metadata.sources]]
         hash = "082917b40c8416bde925c64d22a2e60b2c059120"
         type = "git"
@@ -119,7 +122,8 @@ registered = 2025-11-04T18:42:43.000Z
 
             ["25.2.0+3".artifact_metadata.sources.upstream]
             project = "repology.org/project/mesa"
-            provenance = "repository"
+            provenance = "override"
+            version = "25.2.0-devel"
         [["25.2.0+3".artifact_metadata.sources]]
         hash = "082917b40c8416bde925c64d22a2e60b2c059120"
         type = "git"
