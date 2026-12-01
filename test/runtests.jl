@@ -73,31 +73,42 @@ end
                         @test length(verinfo["artifact_metadata"]) == 1
                     end
 
-                    if get(ainfo, "metadata_type", "") != "JLLGenerator JLL.toml"
-                        @test haskey(ainfo, "buildscript")
-                        @test ainfo["buildscript"] isa String
-                    end
                     @test haskey(ainfo, "metadata_source")
                     @test ainfo["metadata_source"] isa String
-                    @test haskey(ainfo, "metadata_type")
-                    @test ainfo["metadata_type"] isa String
-                    @test haskey(ainfo, "metadata_version")
-                    @test ainfo["metadata_version"] isa String
-                    @test haskey(ainfo, "metadata")
-                    @test ainfo["metadata"] isa String
-                    if !contains(ainfo["metadata"], "://")
-                        @test isfile(joinpath(@__DIR__, "..", ainfo["metadata"]))
-                    end
 
                     sources = get(ainfo, "sources", [])
                     @test sources isa Vector
+                    version_only = !haskey(ainfo, "metadata")
+                    if version_only
+                        @test !haskey(ainfo, "metadata_type") && !haskey(ainfo, "metadata_version")
+                        @test !isempty(sources)
+                    else
+                        if get(ainfo, "metadata_type", "") != "JLLGenerator JLL.toml"
+                            @test haskey(ainfo, "buildscript")
+                            @test ainfo["buildscript"] isa String
+                        end
+                        @test haskey(ainfo, "metadata_type")
+                        @test ainfo["metadata_type"] isa String
+                        @test haskey(ainfo, "metadata_version")
+                        @test ainfo["metadata_version"] isa String
+                        @test ainfo["metadata"] isa String
+                        if !contains(ainfo["metadata"], "://")
+                            @test isfile(joinpath(@__DIR__, "..", ainfo["metadata"]))
+                        end
+                    end
+
                     for src in sources
                         @test src isa Dict
                         if haskey(src, "type")
                             @test src["type"] isa String
                             @test src["type"] in ["file", "archive", "git", "directory", "builddependency"]
                         end
-                        if haskey(src, "type") && src["type"] == "builddependency"
+                        if version_only
+                            @test length(src) == 1 && haskey(src, "upstream")
+                            upstream = get(src, "upstream", Dict())
+                            @test get(upstream, "provenance", "") == "manual"
+                            @test get(upstream, "version", nothing) isa String
+                        elseif haskey(src, "type") && src["type"] == "builddependency"
                             @test haskey(src, "package")
                             @test src["package"] isa String
                             # TODO: will need to add versioning information
