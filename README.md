@@ -33,6 +33,10 @@ versions as its top-level keys. Each version entry has the following fields:
               `"tag-scheme"` (parsed from a forge release/tag URL), `"git-tag"` (the git commit's tag), `"repository"` (project known from
               the repository, but no version), `"heuristic"` (a guess from the URL) or `"manual"` (entered or corrected by hand)
 
+If shipped binaries identify an upstream version but build metadata is unavailable, record it under
+`artifact_metadata.sources.upstream` with `provenance = "manual"` and describe the evidence in `metadata_source`.
+For these entries, omit `metadata`, `metadata_type`, and `metadata_version`; each source contains only its `upstream` table.
+
 `GeneralMetadata.metadata()` fills in omitted per-entry lists when the version's `artifact_urls` is known.
 Use `GeneralMetadata.metadata(; expand_artifact_urls=false)` to read the stored form without expanding it.
 
