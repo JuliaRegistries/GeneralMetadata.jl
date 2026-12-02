@@ -1,0 +1,26 @@
+["1.0.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.i686-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-02T16:14:11.000Z
+
+    [["1.0.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/39b007aa9781b9a4cbc1a73a530c4e13b4b26210/C/cimCTE/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/cimcte/build_tarballs.jl/39b007aa9781b9a4cbc1a73a530c4e13b4b26210.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.0.0+0".artifact_metadata.sources]]
+        hash = "dbf2abe4841b9dd8a3f1f1864038ac9d60155c5e"
+        type = "git"
+        url = "https://github.com/cimgui/cimCTE.git"
+        [["1.0.0+0".artifact_metadata.sources]]
+        hash = "5d7cc7e12de9a868bbecc00ce2ed74e58d266f1c"
+        type = "git"
+        url = "https://github.com/cimgui/cimgui.git"
+
+            ["1.0.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/cimgui"
+            provenance = "repository"
+        [["1.0.0+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/39b007aa9781b9a4cbc1a73a530c4e13b4b26210/C/cimCTE/bundled"

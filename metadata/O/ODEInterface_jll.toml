@@ -48,3 +48,22 @@ registered = 2026-10-26T21:04:53.000Z
         hash = "987d0e2cffd1d7f2fd8e378b7292bed4bf451c06"
         type = "git"
         url = "https://github.com/luchr/ODEInterface.jl"
+
+["0.0.2+2"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.aarch64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.aarch64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.aarch64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.aarch64-unknown-freebsd-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.armv6l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.armv6l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.armv7l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.armv7l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.i686-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.i686-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.i686-w64-mingw32-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.powerpc64le-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.riscv64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.x86_64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.x86_64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.x86_64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.x86_64-unknown-freebsd-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/ODEInterface_jll.jl/releases/download/ODEInterface-v0.0.2+2/ODEInterface.v0.0.2.x86_64-w64-mingw32-libgfortran5.tar.gz"]
+registered = 2026-12-02T15:47:00.000Z
+
+    [["0.0.2+2".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/d7b257207e5270f13dbb944d883d6321fa14a0b1/O/ODEInterface/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/o/odeinterface/build_tarballs.jl/d7b257207e5270f13dbb944d883d6321fa14a0b1.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.0.2+2".artifact_metadata.sources]]
+        hash = "987d0e2cffd1d7f2fd8e378b7292bed4bf451c06"
+        type = "git"
+        url = "https://github.com/luchr/ODEInterface.jl"
+        [["0.0.2+2".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/d7b257207e5270f13dbb944d883d6321fa14a0b1/O/ODEInterface/bundled"

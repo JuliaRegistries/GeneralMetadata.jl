@@ -26,6 +26,10 @@ registered = 2023-06-14T09:10:49.000Z
         hash = "3089b0b526eed060bc1c0ed582dabe2a06801226"
         type = "git"
         url = "https://github.com/JuliaLang/llvm-project.git"
+
+            ["0.1.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/llvm"
+            provenance = "repository"
         [["0.1.0+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/90850983dd27ebba22eb53ba6949b5c059a4ff9c/A/alive2/bundled"

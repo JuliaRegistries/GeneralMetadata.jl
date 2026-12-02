@@ -1,0 +1,75 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.10"
+lazy_artifacts = false
+name = "cimCTE"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "i686-linux-musl-cxx11", "x86_64-linux-musl-cxx11", "aarch64-linux-musl-cxx11", "armv7l-linux-musleabihf-cxx11", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "i686-w64-mingw32-cxx11", "x86_64-w64-mingw32-cxx11"]
+script = """cd $WORKSPACE/srcdir\ngit -C cimCTE submodule update --init --recursive --depth 1\n\n# Regenerate cimCTE with comments\ncd cimCTE/generator\nbash ./generator.sh -t comments\ncd $WORKSPACE/srcdir\n\nmkdir build && cd build\ncmake .. -DCMAKE_INSTALL_PREFIX=${prefix} \\\n         -DCMAKE_PREFIX_PATH=${prefix} \\\n         -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN} \\\n         -DCMAKE_BUILD_TYPE=Release\nmake -j${nproc}\nmake install\n\n# Copy generator files\ninstall -Dvm 644 ../cimCTE/generator/output/*.json -t ${prefix}/share/cimCTE\n\ninstall_license ../cimCTE/ImGuiColorTextEdit/LICENSE \\\n                ../cimCTE/ImGuiColorTextEdit/example/dejavu.lic \\\n                ../cimCTE/ImGuiColorTextEdit/example/notosans.lic\n"""
+toplevel_block = ""
+version = "v1.0.0"
+
+[build_options]
+compression_format = "\"gzip\""
+preferred_gcc_version = "v\"7.0.0\""
+
+[[dependencies]]
+build_version = "0.14.0"
+compat = "0.14"
+name = "CImGuiPack_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "LuaJIT_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libcimCTE"]
+type = "lib"
+variable_name = "libcimCTE"
+[[products]]
+paths = ["share/cimCTE/definitions.json"]
+type = "file"
+variable_name = "cimCTE_definitions"
+[[products]]
+paths = ["share/cimCTE/structs_and_enums.json"]
+type = "file"
+variable_name = "cimCTE_structs_and_enums"
+[[products]]
+paths = ["share/cimCTE/typedefs_dict.json"]
+type = "file"
+variable_name = "cimCTE_typedefs_dict"
+[[products]]
+paths = ["share/cimCTE/constants.json"]
+type = "file"
+variable_name = "cimCTE_constants"
+
+[[sources]]
+hash = "dbf2abe4841b9dd8a3f1f1864038ac9d60155c5e"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/cimgui/cimCTE.git"
+[[sources]]
+hash = "5d7cc7e12de9a868bbecc00ce2ed74e58d266f1c"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/cimgui/cimgui.git"
+[[sources]]
+follow_symlinks = false
+path = "./bundled"
+target = ""
+type = "directory"

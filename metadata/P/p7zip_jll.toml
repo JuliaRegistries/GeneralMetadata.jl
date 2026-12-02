@@ -27,10 +27,20 @@ registered = 2020-03-04T00:45:24.000Z
         hash = "759aa04d5b03ebeee13ba01df554e8c962ca339c74f56627c8bed6984bb7ef80"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900.exe"
+
+            ["16.2.0+2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.0+2".artifact_metadata.sources]]
         hash = "0f5d4dbbe5e55b7aa31b91e5925ed901fdf46a367491d81381846f05ad54c45e"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900-x64.exe"
+
+            ["16.2.0+2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.0+2".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/0c1a6c722ba317557d2469558d366eb59174c190/P/p7zip/bundled"
@@ -60,10 +70,20 @@ registered = 2020-10-18T22:59:04.000Z
         hash = "759aa04d5b03ebeee13ba01df554e8c962ca339c74f56627c8bed6984bb7ef80"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900.exe"
+
+            ["16.2.0+3".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.0+3".artifact_metadata.sources]]
         hash = "0f5d4dbbe5e55b7aa31b91e5925ed901fdf46a367491d81381846f05ad54c45e"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900-x64.exe"
+
+            ["16.2.0+3".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.0+3".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/0c1a6c722ba317557d2469558d366eb59174c190/P/p7zip/bundled"
@@ -94,10 +114,20 @@ yanked = 2020-10-22T21:23:56.000Z
         hash = "759aa04d5b03ebeee13ba01df554e8c962ca339c74f56627c8bed6984bb7ef80"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900.exe"
+
+            ["16.2.0+4".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.0+4".artifact_metadata.sources]]
         hash = "0f5d4dbbe5e55b7aa31b91e5925ed901fdf46a367491d81381846f05ad54c45e"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900-x64.exe"
+
+            ["16.2.0+4".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.0+4".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/233eaa52bc8657021207ca1e51c93ece94388404/P/p7zip/bundled"
@@ -127,10 +157,20 @@ registered = 2020-11-04T23:13:45.000Z
         hash = "759aa04d5b03ebeee13ba01df554e8c962ca339c74f56627c8bed6984bb7ef80"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900.exe"
+
+            ["16.2.1+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.1+0".artifact_metadata.sources]]
         hash = "0f5d4dbbe5e55b7aa31b91e5925ed901fdf46a367491d81381846f05ad54c45e"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900-x64.exe"
+
+            ["16.2.1+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.1+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/f38aa08d46a9106ea64477ed51dddf02ce4b6e5d/P/p7zip/bundled"
@@ -160,10 +200,20 @@ registered = 2021-02-28T23:41:55.000Z
         hash = "759aa04d5b03ebeee13ba01df554e8c962ca339c74f56627c8bed6984bb7ef80"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900.exe"
+
+            ["16.2.1+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.1+1".artifact_metadata.sources]]
         hash = "0f5d4dbbe5e55b7aa31b91e5925ed901fdf46a367491d81381846f05ad54c45e"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900-x64.exe"
+
+            ["16.2.1+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.1+1".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/5578f14583aeb7db58a3027c2e1f6c8f2190c4a7/P/p7zip/bundled"
@@ -193,10 +243,20 @@ registered = 2021-08-13T16:31:16.000Z
         hash = "759aa04d5b03ebeee13ba01df554e8c962ca339c74f56627c8bed6984bb7ef80"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900.exe"
+
+            ["16.2.1+2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.1+2".artifact_metadata.sources]]
         hash = "0f5d4dbbe5e55b7aa31b91e5925ed901fdf46a367491d81381846f05ad54c45e"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900-x64.exe"
+
+            ["16.2.1+2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "19.00"
         [["16.2.1+2".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/163d506eaf7596304f152b4f47f3a627453ff048/P/p7zip/bundled"
@@ -226,10 +286,20 @@ registered = 2022-05-24T07:20:37.000Z
         hash = "71e94e6038f4d42ed8f0f38c0e6c3846f21d13527139efa9ef8b8f6312ab6c90"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/21.07/7z2107.exe"
+
+            ["17.4.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "21.07"
         [["17.4.0+0".artifact_metadata.sources]]
         hash = "0b461f0a0eccfc4f39733a80d70fd1210fdd69f600fb6b657e03940a734e5fc1"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/21.07/7z2107-x64.exe"
+
+            ["17.4.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "21.07"
 
 ["17.4.0+1"]
 artifact_urls = ["https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.x86_64-linux-gnu-sanitize+memory.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.4.0+1/p7zip.v17.4.0.x86_64-w64-mingw32.tar.gz"]
@@ -256,10 +326,20 @@ registered = 2022-08-25T01:30:57.000Z
         hash = "71e94e6038f4d42ed8f0f38c0e6c3846f21d13527139efa9ef8b8f6312ab6c90"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/21.07/7z2107.exe"
+
+            ["17.4.0+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "21.07"
         [["17.4.0+1".artifact_metadata.sources]]
         hash = "0b461f0a0eccfc4f39733a80d70fd1210fdd69f600fb6b657e03940a734e5fc1"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/21.07/7z2107-x64.exe"
+
+            ["17.4.0+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "21.07"
         [["17.4.0+1".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
@@ -289,10 +369,20 @@ registered = 2023-07-29T06:49:10.000Z
         hash = "71e94e6038f4d42ed8f0f38c0e6c3846f21d13527139efa9ef8b8f6312ab6c90"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/21.07/7z2107.exe"
+
+            ["17.4.0+2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "21.07"
         [["17.4.0+2".artifact_metadata.sources]]
         hash = "0b461f0a0eccfc4f39733a80d70fd1210fdd69f600fb6b657e03940a734e5fc1"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/21.07/7z2107-x64.exe"
+
+            ["17.4.0+2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "21.07"
         [["17.4.0+2".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
@@ -322,10 +412,20 @@ registered = 2024-03-26T02:30:26.000Z
         hash = "9b6682255bed2e415bfa2ef75e7e0888158d1aaf79370defaa2e2a5f2b003a59"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/23.01/7z2301.exe"
+
+            ["17.5.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "23.01"
         [["17.5.0+0".artifact_metadata.sources]]
         hash = "26cb6e9f56333682122fafe79dbcdfd51e9f47cc7217dccd29ac6fc33b5598cd"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/23.01/7z2301-x64.exe"
+
+            ["17.5.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "23.01"
         [["17.5.0+0".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
@@ -355,10 +455,20 @@ registered = 2024-09-15T22:39:08.000Z
         hash = "9b6682255bed2e415bfa2ef75e7e0888158d1aaf79370defaa2e2a5f2b003a59"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/23.01/7z2301.exe"
+
+            ["17.5.0+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "23.01"
         [["17.5.0+1".artifact_metadata.sources]]
         hash = "26cb6e9f56333682122fafe79dbcdfd51e9f47cc7217dccd29ac6fc33b5598cd"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/23.01/7z2301-x64.exe"
+
+            ["17.5.0+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "23.01"
         [["17.5.0+1".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
@@ -388,10 +498,20 @@ registered = 2024-12-24T17:08:03.000Z
         hash = "9b6682255bed2e415bfa2ef75e7e0888158d1aaf79370defaa2e2a5f2b003a59"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/23.01/7z2301.exe"
+
+            ["17.5.0+2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "23.01"
         [["17.5.0+2".artifact_metadata.sources]]
         hash = "26cb6e9f56333682122fafe79dbcdfd51e9f47cc7217dccd29ac6fc33b5598cd"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/23.01/7z2301-x64.exe"
+
+            ["17.5.0+2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "23.01"
         [["17.5.0+2".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
@@ -421,10 +541,20 @@ registered = 2025-08-17T09:41:05.000Z
         hash = "b96831eec5928384f0543d6b57c1f802952a0f2668e662882c0a785a2b52fb3b"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/25.01/7z2501.exe"
+
+            ["17.6.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "25.01"
         [["17.6.0+0".artifact_metadata.sources]]
         hash = "78afa2a1c773caf3cf7edf62f857d2a8a5da55fb0fff5da416074c0d28b2b55f"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/25.01/7z2501-x64.exe"
+
+            ["17.6.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "25.01"
         [["17.6.0+0".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
@@ -454,10 +584,20 @@ registered = 2025-11-09T15:54:43.000Z
         hash = "b96831eec5928384f0543d6b57c1f802952a0f2668e662882c0a785a2b52fb3b"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/25.01/7z2501.exe"
+
+            ["17.6.1+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "25.01"
         [["17.6.1+0".artifact_metadata.sources]]
         hash = "78afa2a1c773caf3cf7edf62f857d2a8a5da55fb0fff5da416074c0d28b2b55f"
         type = "file"
         url = "https://downloads.sourceforge.net/project/sevenzip/7-Zip/25.01/7z2501-x64.exe"
+
+            ["17.6.1+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/7zip"
+            provenance = "url-pattern"
+            version = "25.01"
         [["17.6.1+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/5584498dda1baf7681ff5e590de7f50edef56eea/P/p7zip/p7zip@17.6/bundled"
