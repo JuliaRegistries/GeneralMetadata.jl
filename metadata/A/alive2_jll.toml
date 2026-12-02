@@ -29,7 +29,8 @@ registered = 2023-06-14T09:10:49.000Z
 
             ["0.1.0+0".artifact_metadata.sources.upstream]
             project = "repology.org/project/llvm"
-            provenance = "repository"
+            provenance = "manual"
+            version = "15.0.7"
         [["0.1.0+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/90850983dd27ebba22eb53ba6949b5c059a4ff9c/A/alive2/bundled"
