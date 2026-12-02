@@ -53,3 +53,7 @@ registered = 2026-06-08T03:10:08.000Z
 ["0.5.2"]
 artifact_urls = ["https://github.com/polyanskiy/refractiveindex.info-database/archive/v2026-05-24.tar.gz"]
 registered = 2026-12-01T07:11:02.000Z
+
+["0.6.0"]
+artifact_urls = ["https://github.com/polyanskiy/refractiveindex.info-database/archive/v2026-05-24.tar.gz"]
+registered = 2026-12-02T04:13:14.000Z

@@ -65,3 +65,22 @@ registered = 2026-09-13T14:51:01.000Z
         hash = "21d9192abc95473579b24e5ed8b8ed8cf750bcf0"
         type = "git"
         url = "https://github.com/JuliaGiac/giac.git"
+
+["200.100.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.i686-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v200.100.0+0/GIAC.v200.100.0.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-02T06:17:00.000Z
+
+    [["200.100.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/307b19ecf9fccc361d1b277f2a5ff8b12af2b160/G/GIAC/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/g/giac/build_tarballs.jl/307b19ecf9fccc361d1b277f2a5ff8b12af2b160.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["200.100.0+0".artifact_metadata.sources]]
+        hash = "9f04834a25b23ca5292d0f95794fb5ae5c1ce02b"
+        type = "git"
+        url = "https://github.com/JuliaGiac/giac.git"
+        [["200.100.0+0".artifact_metadata.sources]]
+        package = "Ncurses_jll"
+        type = "builddependency"
