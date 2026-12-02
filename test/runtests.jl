@@ -142,6 +142,23 @@ end
     end
 end
 
+@testset "p7zip bundled Brotli" begin
+    versions = GeneralMetadata.metadata()["p7zip_jll"]
+    for (version, info) in versions
+        brotli = Dict(url => source["upstream"]["version"]
+            for metadata in get(info, "artifact_metadata", [])
+            for source in metadata["sources"]
+            if get(get(source, "upstream", Dict()), "project", "") == "repology.org/project/brotli"
+            for url in metadata["artifact_urls"])
+        if v"17.4.0+0" <= VersionNumber(version) < v"17.7.0+0"
+            @test Set(keys(brotli)) == Set(filter(url -> !endswith(url, "-w64-mingw32.tar.gz"), info["artifact_urls"]))
+            @test Set(values(brotli)) == Set(["1.0.9"])
+        else
+            @test isempty(brotli)
+        end
+    end
+end
+
 @testset "JLLGenerator sources" begin
     contents = """
     format_version = "1.0"
