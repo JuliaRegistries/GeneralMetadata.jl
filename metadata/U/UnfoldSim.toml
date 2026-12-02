@@ -53,3 +53,7 @@ registered = 2025-05-14T07:43:09.000Z
 ["0.5.0"]
 artifact_urls = ["https://gist.github.com/behinger/96973aae77e56a73ddeea83792bc52ad/raw/07d7f285b4fed914b2ab5dc25dae3e108b8ce35e.tar.gz"]
 registered = 2025-11-14T15:37:57.000Z
+
+["0.5.1"]
+artifact_urls = ["https://gist.github.com/behinger/96973aae77e56a73ddeea83792bc52ad/raw/07d7f285b4fed914b2ab5dc25dae3e108b8ce35e.tar.gz"]
+registered = 2026-12-02T15:15:52.000Z
