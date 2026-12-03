@@ -513,7 +513,8 @@ registered = 2024-10-06T14:06:52.000Z
 
             ["1.18.2+1".artifact_metadata.sources.upstream]
             project = "repology.org/project/cairo-graphics-library"
-            provenance = "repository"
+            provenance = "manual"
+            version = "1.18.3"
         [["1.18.2+1".artifact_metadata.sources]]
         package = "Xorg_xorgproto_jll"
         type = "builddependency"
