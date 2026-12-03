@@ -219,7 +219,7 @@ registered = 2026-11-26T07:50:00.000Z
 
             ["14.2.0".artifact_metadata.sources.upstream]
             project = "repology.org/project/glibc"
-            provenance = "repology-url"
+            provenance = "url-pattern"
             version = "2.17"
         [["14.2.0".artifact_metadata.sources]]
         treehash = "3f9625da23e93e58273ff0a70e1886b69ef59149"
@@ -228,7 +228,7 @@ registered = 2026-11-26T07:50:00.000Z
 
             ["14.2.0".artifact_metadata.sources.upstream]
             project = "repology.org/project/glibc"
-            provenance = "heuristic"
+            provenance = "url-pattern"
             version = "2.19"
         [["14.2.0".artifact_metadata.sources]]
         treehash = "9e7dee93c248113d37d533ab7dc62acda7d82012"
@@ -237,7 +237,7 @@ registered = 2026-11-26T07:50:00.000Z
 
             ["14.2.0".artifact_metadata.sources.upstream]
             project = "repology.org/project/glibc"
-            provenance = "heuristic"
+            provenance = "url-pattern"
             version = "2.35"
         [["14.2.0".artifact_metadata.sources]]
         treehash = "7af3adce49a6481ed829f29a0f5e452a4da14eba"

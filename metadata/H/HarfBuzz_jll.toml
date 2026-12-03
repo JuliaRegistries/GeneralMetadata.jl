@@ -404,7 +404,7 @@ registered = 2026-11-26T14:48:22.000Z
 
             ["100.15002.0+0".artifact_metadata.sources.upstream]
             project = "repology.org/project/harfbuzz"
-            provenance = "tag-scheme"
+            provenance = "repology-url"
             version = "15.2.0"
         [["100.15002.0+0".artifact_metadata.sources]]
         type = "directory"
