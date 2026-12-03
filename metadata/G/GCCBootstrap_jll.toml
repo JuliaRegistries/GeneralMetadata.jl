@@ -75,6 +75,11 @@ registered = 2022-04-16T00:55:11.000Z
         hash = "2d3997f588401ea095a0b27227b1d50cdfdd416236f6567b564549d3b46ea2a2"
         type = "file"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.19.tar.xz"
+
+            ["9.4.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.19"
         [["9.4.0+0".artifact_metadata.sources]]
         hash = "9b969322012d796dc23dda27a35866034fa67d8fb67e0e2c45c913c3d43219dd"
         type = "file"

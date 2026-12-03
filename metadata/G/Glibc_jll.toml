@@ -13,6 +13,11 @@ registered = 2022-01-12T22:19:26.000Z
         hash = "0eb4fdf7301a59d3822194f20a2782858955291dd93be264b8b8d4d56f87203f"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.12.2.tar.xz"
+
+            ["2.12.2+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.12.2"
         [["2.12.2+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/e31e28153921be2dcc9b0364d959085e5c0c86e3/G/Glibc/Glibc@2.12.2/bundled"
@@ -33,6 +38,11 @@ registered = 2022-04-21T19:19:09.000Z
         hash = "0eb4fdf7301a59d3822194f20a2782858955291dd93be264b8b8d4d56f87203f"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.12.2.tar.xz"
+
+            ["2.12.2+6".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.12.2"
         [["2.12.2+6".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/3f27e730ef9d55c4d5c8056b1e8bb8745402851b/G/Glibc/Glibc@2.12.2/bundled"
@@ -53,6 +63,11 @@ registered = 2022-01-12T23:51:43.000Z
         hash = "6914e337401e0e0ade23694e1b2c52a5f09e4eda3270c67e7c3ba93a89b5b23e"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.17.tar.xz"
+
+            ["2.17.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.17"
         [["2.17.0+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/64ae55b25990853b58fc5ce98a4850a7b033f309/G/Glibc/Glibc@2.17/bundled"
@@ -76,6 +91,11 @@ registered = 2026-11-07T13:22:20.000Z
         treehash = "7891386e629b8a7b7c702c79f14f4ce5e37ee032"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.17.tar.xz"
+
+            ["2.17.1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.17"
         [["2.17.1".artifact_metadata.sources]]
         path = "G/Glibc/Glibc@2.17/bundled"
         treehash = "27c82da6c6e0c1ba398a4328a56f556dfbe81c22"
@@ -97,6 +117,11 @@ registered = 2022-01-13T00:58:32.000Z
         hash = "2d3997f588401ea095a0b27227b1d50cdfdd416236f6567b564549d3b46ea2a2"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.19.tar.xz"
+
+            ["2.19.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.19"
         [["2.19.0+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/36747ce60807d920ec75d9ecf24f231d412c91b9/G/Glibc/Glibc@2.19/bundled"
@@ -117,6 +142,11 @@ registered = 2022-04-21T19:18:58.000Z
         hash = "2d3997f588401ea095a0b27227b1d50cdfdd416236f6567b564549d3b46ea2a2"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.19.tar.xz"
+
+            ["2.19.0+3".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.19"
         [["2.19.0+3".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/9a52b5c4b8b111e0a842820067eecc4830d12174/G/Glibc/Glibc@2.19/bundled"
@@ -136,6 +166,11 @@ registered = 2026-11-08T00:22:58.000Z
         treehash = "474cd7b41c1a9d48a9e6c8d5e7f606961e4f81e6"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.19.tar.xz"
+
+            ["2.19.1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.19"
         [["2.19.1".artifact_metadata.sources]]
         path = "G/Glibc/Glibc@2.19/bundled"
         treehash = "b44d40dc663092e1972fcfa80e43dc717a3c7f44"
@@ -157,6 +192,11 @@ registered = 2020-08-17T20:16:30.000Z
         hash = "f3eeb8d57e25ca9fc13c2af3dae97754f9f643bc69229546828e3a240e2af04b"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.29.tar.xz"
+
+            ["2.29.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.29"
         [["2.29.0+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/437022eca6832d3148951d89cd0133735dd0e20d/G/Glibc/bundled"
@@ -177,6 +217,11 @@ registered = 2022-01-13T02:18:35.000Z
         hash = "44d26a1fe20b8853a48f470ead01e4279e869ac149b195dda4e44a195d981ab2"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.34.tar.xz"
+
+            ["2.34.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.34"
         [["2.34.0+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/4da39b5352b6e4ac6e0d5043f0ef424fc6282870/G/Glibc/Glibc@2.34/bundled"
@@ -197,6 +242,11 @@ registered = 2026-06-10T04:25:09.000Z
         hash = "44d26a1fe20b8853a48f470ead01e4279e869ac149b195dda4e44a195d981ab2"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.34.tar.xz"
+
+            ["2.34.0+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.34"
         [["2.34.0+1".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/4499d05b352443eabe820f5032215f041293e3ca/G/Glibc/Glibc@2.34/bundled"
@@ -216,6 +266,11 @@ registered = 2026-11-08T00:22:59.000Z
         treehash = "2bf54f25cc2d9e117a3024eea354a6f4b47b1406"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.34.tar.xz"
+
+            ["2.34.1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.34"
         [["2.34.1".artifact_metadata.sources]]
         path = "G/Glibc/Glibc@2.34/bundled"
         treehash = "6e3bb43dc951d502cce48fd4e05c70b7872ff2fe"
@@ -236,6 +291,11 @@ registered = 2026-11-10T23:37:45.000Z
         treehash = "a63761993ba274be7900213e8f56c123fb3d2a59"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.35.tar.xz"
+
+            ["2.35.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.35"
         [["2.35.0".artifact_metadata.sources]]
         path = "G/Glibc/Glibc@2.35/bundled"
         treehash = "6e3bb43dc951d502cce48fd4e05c70b7872ff2fe"

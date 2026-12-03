@@ -14,6 +14,11 @@ registered = 2022-05-24T19:52:49.000Z
         hash = "2e2556000e105dbd57f0b6b2a32ff2cf173bde4f0d85dffccfd8b7e51a0677ff"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.33.tar.xz"
+
+            ["2.33.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.33"
         [["2.33.0+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/d4304d4222b74bf392f87db91ce3164027c32adc/G/Glibc/DebianGlibc@2.33/bundled"
@@ -38,6 +43,11 @@ registered = 2022-05-24T23:41:59.000Z
         hash = "2e2556000e105dbd57f0b6b2a32ff2cf173bde4f0d85dffccfd8b7e51a0677ff"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.33.tar.xz"
+
+            ["2.33.0+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.33"
         [["2.33.0+1".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/6d9aeb26403c42a28e8bacff3a66d2bfbba70c65/G/Glibc/DebianGlibc@2.33/bundled"
@@ -62,6 +72,11 @@ registered = 2024-02-19T17:55:59.000Z
         hash = "fb82998998b2b29965467bc1b69d152e9c307d2cf301c9eafb4555b770ef3fd2"
         type = "archive"
         url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.38.tar.xz"
+
+            ["2.38.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.38"
         [["2.38.0+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/da54da30edeff6022ce3e0241f5c3c64231966c3/G/Glibc/DebianGlibc@2.38/bundled"
