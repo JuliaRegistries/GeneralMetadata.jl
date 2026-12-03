@@ -1249,3 +1249,27 @@ registered = 2026-12-02T19:02:57.000Z
         [["26.35.39758+3".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/03a5d1d9e3a3f5d604e7c69dca01988873ef52f2/N/NEO/bundled"
+
+["26.35.39758+4"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.35.39758+4/NEO.v26.35.39758.x86_64-linux-gnu-cxx11-debug+false.tar.gz", "https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.35.39758+4/NEO.v26.35.39758.x86_64-linux-gnu-cxx11-debug+true.tar.gz"]
+registered = 2026-12-03T08:56:36.000Z
+
+    [["26.35.39758+4".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/aec28f66a9827729d6f5533127e4431809c570d8/N/NEO/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/n/neo/build_tarballs.jl/aec28f66a9827729d6f5533127e4431809c570d8.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["26.35.39758+4".artifact_metadata.sources]]
+        hash = "dfa6faf3d866ea6a22b70df5a7bd2a507aa457bd"
+        type = "git"
+        url = "https://github.com/intel/compute-runtime.git"
+
+            ["26.35.39758+4".artifact_metadata.sources.upstream]
+            project = "repology.org/project/intel-compute-runtime"
+            provenance = "git-tag"
+            version = "26.35.39758.10"
+        [["26.35.39758+4".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/aec28f66a9827729d6f5533127e4431809c570d8/N/NEO/bundled"

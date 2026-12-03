@@ -1,0 +1,23 @@
+["5.6.4+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.x86_64-linux-musl.tar.gz"]
+registered = 2026-12-03T13:59:48.000Z
+
+    [["5.6.4+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/ed5c9cdfc21c317220f86d1e48f9cbe59f76c8cd/L/libkrunfw/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libkrunfw/build_tarballs.jl/ed5c9cdfc21c317220f86d1e48f9cbe59f76c8cd.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["5.6.4+0".artifact_metadata.sources]]
+        hash = "db126ed9775e0f92fc910a90a8b7ff52bdf55644b5edc75977115f81603e48c9"
+        type = "archive"
+        url = "https://github.com/libkrun/libkrunfw/releases/download/v5.6.4/libkrunfw-prebuilt-aarch64.tgz"
+        [["5.6.4+0".artifact_metadata.sources]]
+        hash = "25a5554137dcc11dd71246627264f67539154ee783aa8450acfa79139e802e64"
+        type = "archive"
+        url = "https://github.com/libkrun/libkrunfw/releases/download/v5.6.4/libkrunfw-x86_64.tgz"
+        [["5.6.4+0".artifact_metadata.sources]]
+        hash = "c031d9b582b766b921701e2427c0feb318e63c38207796ef196b613f311de98e"
+        type = "archive"
+        url = "https://github.com/libkrun/libkrunfw/releases/download/v5.6.4/libkrunfw-aarch64.tgz"

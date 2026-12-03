@@ -557,3 +557,7 @@ registered = 2026-09-15T15:08:51.000Z
 ["7.1.0"]
 artifact_urls = ["https://raw.githubusercontent.com/JuliaDynamics/JuliaDynamics/master/artifacts/agents/osm_map_gottingen.json.tar.gz"]
 registered = 2026-10-10T12:49:26.000Z
+
+["7.1.1"]
+artifact_urls = ["https://raw.githubusercontent.com/JuliaDynamics/JuliaDynamics/master/artifacts/agents/osm_map_gottingen.json.tar.gz"]
+registered = 2026-12-03T10:23:11.000Z
