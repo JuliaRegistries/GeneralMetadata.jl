@@ -510,3 +510,19 @@ registered = 2026-11-05T12:59:41.000Z
         hash = "427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285"
         type = "file"
         url = "https://curl.haxx.se/ca/cacert-2026-11-05.pem"
+
+["2026.12.3+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/MozillaCACerts_jll.jl/releases/download/MozillaCACerts-v2026.12.3+0/MozillaCACerts.v2026.12.3.any.tar.gz"]
+registered = 2026-12-03T12:50:28.000Z
+
+    [["2026.12.3+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/82d8c499001a7c2cd1e4bfeac1aff6c79f301727/M/MozillaCACerts/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/m/mozillacacerts/build_tarballs.jl/82d8c499001a7c2cd1e4bfeac1aff6c79f301727.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2026.12.3+0".artifact_metadata.sources]]
+        hash = "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12"
+        type = "file"
+        url = "https://curl.haxx.se/ca/cacert-2026-12-03.pem"

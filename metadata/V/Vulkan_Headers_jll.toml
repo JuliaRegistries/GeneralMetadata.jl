@@ -173,3 +173,24 @@ registered = 2025-07-06T14:51:03.000Z
             project = "repology.org/project/vulkan-headers"
             provenance = "git-tag"
             version = "1.4.321"
+
+["1.4.363+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Vulkan_Headers_jll.jl/releases/download/Vulkan_Headers-v1.4.363+0/Vulkan_Headers.v1.4.363.any.tar.gz"]
+registered = 2026-12-03T09:10:17.000Z
+
+    [["1.4.363+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/35ac52eb28b528e70b6de8ca70692b456964fcd8/V/Vulkan_Headers/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/v/vulkan_headers/build_tarballs.jl/35ac52eb28b528e70b6de8ca70692b456964fcd8.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.4.363+0".artifact_metadata.sources]]
+        hash = "6802bb4733b63ed5efd3adb308a6c885ef180ea1"
+        type = "git"
+        url = "https://github.com/KhronosGroup/Vulkan-Headers.git"
+
+            ["1.4.363+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/vulkan-headers"
+            provenance = "git-tag"
+            version = "1.4.363"

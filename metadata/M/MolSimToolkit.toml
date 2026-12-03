@@ -437,3 +437,7 @@ registered = 2026-11-17T18:30:30.000Z
 ["3.0.1"]
 artifact_urls = ["https://github.com/m3g/MolSimTestFiles/releases/download/molsimtoolkit-v1/molsimtoolkit.tar.gz", "https://github.com/m3g/MolSimTestFiles/releases/download/protein_tmao-v1/protein_tmao.tar.gz"]
 registered = 2026-11-25T15:01:35.000Z
+
+["3.0.2"]
+artifact_urls = ["https://github.com/m3g/MolSimTestFiles/releases/download/molsimtoolkit-v1/molsimtoolkit.tar.gz", "https://github.com/m3g/MolSimTestFiles/releases/download/protein_tmao-v1/protein_tmao.tar.gz"]
+registered = 2026-12-03T11:55:30.000Z

@@ -1,0 +1,37 @@
+augment_platform_block = ""
+dependencies = []
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "libkrunfw"
+platforms = ["x86_64-linux-gnu", "aarch64-linux-gnu", "x86_64-linux-musl", "aarch64-linux-musl", "aarch64-apple-darwin"]
+script = """cd ${WORKSPACE}/srcdir\nmkdir -p ${libdir}\nif [[ \"${target}\" == *-apple-darwin* ]]; then\n    ${CC} -fPIC -O2 -DABI_VERSION=5 -shared -o ${libdir}/libkrunfw.5.${dlext} macos/libkrunfw/kernel.c \\\n        -Wl,-install_name,@rpath/libkrunfw.5.${dlext}\n    ln -s libkrunfw.5.${dlext} ${libdir}/libkrunfw.${dlext}\nelse\n    # The kernel and two functions that return it, without any library dependency, so the\n    # same file serves glibc and musl\n    install -Dvm 755 linux-${target%%-*}/lib/*-linux-gnu/libkrunfw.so.5.6.4 ${libdir}/libkrunfw.so.5.6.4\n    ln -s libkrunfw.so.5.6.4 ${libdir}/libkrunfw.so.5\n    ln -s libkrunfw.so.5 ${libdir}/libkrunfw.so\nfi\ninstall_license macos/libkrunfw/LICENSE-GPL-2.0-only macos/libkrunfw/LICENSE-LGPL-2.1-only\n"""
+toplevel_block = ""
+version = "v5.6.4"
+
+[build_options]
+compression_format = "\"gzip\""
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libkrunfw"]
+type = "lib"
+variable_name = "libkrunfw"
+
+[[sources]]
+hash = "db126ed9775e0f92fc910a90a8b7ff52bdf55644b5edc75977115f81603e48c9"
+type = "archive"
+unpack_target = "macos"
+url = "https://github.com/libkrun/libkrunfw/releases/download/v5.6.4/libkrunfw-prebuilt-aarch64.tgz"
+[[sources]]
+hash = "25a5554137dcc11dd71246627264f67539154ee783aa8450acfa79139e802e64"
+type = "archive"
+unpack_target = "linux-x86_64"
+url = "https://github.com/libkrun/libkrunfw/releases/download/v5.6.4/libkrunfw-x86_64.tgz"
+[[sources]]
+hash = "c031d9b582b766b921701e2427c0feb318e63c38207796ef196b613f311de98e"
+type = "archive"
+unpack_target = "linux-aarch64"
+url = "https://github.com/libkrun/libkrunfw/releases/download/v5.6.4/libkrunfw-aarch64.tgz"
