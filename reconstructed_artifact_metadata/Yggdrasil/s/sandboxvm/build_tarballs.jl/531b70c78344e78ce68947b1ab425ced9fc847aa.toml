@@ -1,0 +1,54 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "SandboxVM"
+platforms = ["aarch64-apple-darwin"]
+script = """cd ${WORKSPACE}/srcdir/Sandbox.jl/deps\n# libkrun_jll needs macOS 14\nexport MACOSX_DEPLOYMENT_TARGET=14.0\nmkdir -p ${bindir}\nmake bindir=${bindir} libkrun=${prefix} ${bindir}/sandbox_vm\n# Creating a VM takes the hypervisor entitlement, which BinaryBuilder's audit would drop\n# when it signs the helper again with ldid, and which macOS doesn't honour in an ldid\n# signature: sign it here, and skip the audit.\n${host_bindir}/rcodesign sign --entitlements-xml-file sandbox_vm.entitlements ${bindir}/sandbox_vm\nfor f in sandbox sandbox_init mke2fs; do\n    install -Dvm 755 ${WORKSPACE}/srcdir/guest/bin/${f} ${prefix}/share/sandbox_vm/guest/${f}\ndone\ninstall_license ${WORKSPACE}/srcdir/Sandbox.jl/LICENSE.md ${WORKSPACE}/srcdir/guest/share/licenses/UserNSSandbox/*\n"""
+toplevel_block = ""
+version = "v2026.12.5"
+
+[build_options]
+compression_format = "\"gzip\""
+skip_audit = "true"
+
+[[dependencies]]
+build_version = "1.19.8"
+compat = "1.19.8"
+name = "libkrun_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "rcodesign_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+binnames = ["sandbox_vm"]
+type = "exe"
+variable_name = "sandbox_vm"
+[[products]]
+paths = ["share/sandbox_vm/guest"]
+type = "file"
+variable_name = "guest"
+
+[[sources]]
+hash = "1867ee88fe927cae1c82e84c258b2998344428bf"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/JuliaContainerization/Sandbox.jl.git"
+[[sources]]
+hash = "7abe932930061fb6a8339fd8ca560468dc268f145f6682dc8f3e309d6b14670c"
+type = "archive"
+unpack_target = "guest"
+url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.1/UserNSSandbox.v2026.12.1.aarch64-linux-musl.tar.gz"

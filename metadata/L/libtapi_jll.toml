@@ -17,3 +17,18 @@ registered = 2026-11-17T08:51:33.000Z
         hash = "b8c5ac40267aa5f6004dd38cc2b2cd84f2d9d555"
         type = "git"
         url = "https://github.com/tpoechtrager/apple-libtapi"
+
+["1300.6.2"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-build_log.v1300.6.2.aarch64-apple-darwin20.tar.gz", "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-build_log.v1300.6.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-build_log.v1300.6.2.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-extract_log.v1300.6.2.aarch64-apple-darwin20.tar.gz", "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-extract_log.v1300.6.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-extract_log.v1300.6.2.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi.v1300.6.2.aarch64-apple-darwin20.tar.gz", "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi.v1300.6.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi.v1300.6.2.x86_64-linux-gnu.tar.gz"]
+registered = 2026-12-03T21:55:00.000Z
+
+    [["1300.6.2".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/libtapi_jll.jl/a69d9c3591dc7b634fa3237313e215939a5141f4/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["1300.6.2".artifact_metadata.sources]]
+        hash = "b8c5ac40267aa5f6004dd38cc2b2cd84f2d9d555"
+        type = "git"
+        url = "https://github.com/tpoechtrager/apple-libtapi"

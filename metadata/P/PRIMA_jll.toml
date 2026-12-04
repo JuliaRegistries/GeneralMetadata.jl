@@ -48,3 +48,19 @@ registered = 2023-09-22T03:09:22.000Z
         hash = "af58422ee307f6401a560454c696f229ae8e9bdf"
         type = "git"
         url = "https://github.com/libprima/prima.git"
+
+["0.7.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.aarch64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.aarch64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.aarch64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.aarch64-unknown-freebsd-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.armv6l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.armv6l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.armv7l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.armv7l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.i686-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.i686-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.i686-w64-mingw32-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.powerpc64le-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.riscv64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.x86_64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.x86_64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.x86_64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.x86_64-unknown-freebsd-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/PRIMA_jll.jl/releases/download/PRIMA-v0.7.2+0/PRIMA.v0.7.2.x86_64-w64-mingw32-libgfortran5.tar.gz"]
+registered = 2026-12-03T23:20:58.000Z
+
+    [["0.7.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/a57180571e02ac2966b3417d8d5a6f03646e22d9/P/PRIMA/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/p/prima/build_tarballs.jl/a57180571e02ac2966b3417d8d5a6f03646e22d9.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.7.2+0".artifact_metadata.sources]]
+        hash = "e1169927f10fea330c1aae60f12e1a32c45ef5f4"
+        type = "git"
+        url = "https://github.com/libprima/prima.git"
