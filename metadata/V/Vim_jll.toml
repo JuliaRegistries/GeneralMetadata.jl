@@ -22,3 +22,27 @@ registered = 2025-04-05T02:33:12.000Z
         [["9.1.0+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/5ca249ca28f40e44cec630de1ee09323963218fa/V/Vim/bundled"
+
+["9.2.847+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Vim_jll.jl/releases/download/Vim-v9.2.847+0/Vim.v9.2.847.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-05T02:55:18.000Z
+
+    [["9.2.847+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/6903dde3971af5add57440e8a9103033029ab97f/V/Vim/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/v/vim/build_tarballs.jl/6903dde3971af5add57440e8a9103033029ab97f.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["9.2.847+0".artifact_metadata.sources]]
+        hash = "581a2f3ac9c6f96a26324f6b2c8c11415fd0d452"
+        type = "git"
+        url = "https://github.com/vim/vim.git"
+
+            ["9.2.847+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/vim"
+            provenance = "git-tag"
+            version = "9.2.0847"
+        [["9.2.847+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/6903dde3971af5add57440e8a9103033029ab97f/V/Vim/bundled"

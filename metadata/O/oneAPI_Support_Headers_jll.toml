@@ -218,3 +218,19 @@ registered = 2026-09-16T21:49:31.000Z
         hash = "e2ed8aec7531613c908086d542539548397482afc765528dbdbe913752566298"
         type = "file"
         url = "https://files.pythonhosted.org/packages/5e/2b/5ecba7eebf0a14eb394d5d5c36aa3469e1b3dd4eb9e9898a2ed22a9d87b4/onemkl_sycl_include-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl"
+
+["2026.2.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/oneAPI_Support_Headers_jll.jl/releases/download/oneAPI_Support_Headers-v2026.2.2+0/oneAPI_Support_Headers.v2026.2.2.any.tar.gz"]
+registered = 2026-12-05T14:02:09.000Z
+
+    [["2026.2.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/ccd8efc46ee1b4522a9690588c734c53aaf2d763/O/oneAPI_Support_Headers/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/o/oneapi_support_headers/build_tarballs.jl/ccd8efc46ee1b4522a9690588c734c53aaf2d763.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2026.2.2+0".artifact_metadata.sources]]
+        hash = "1a1475894b57297f7249fa3ef294327ecf3f6c6c8e6581ff468914ff9d59e64e"
+        type = "file"
+        url = "https://files.pythonhosted.org/packages/14/f5/284b985f75edf64a6eb21d5c460beaf013558ac9cf3615c0e7317ae28ecd/onemkl_sycl_include-2026.2.2-py2.py3-none-manylinux_2_28_x86_64.whl"

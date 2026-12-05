@@ -737,3 +737,7 @@ registered = 2026-11-13T16:49:29.000Z
 ["4.3.0"]
 artifact_urls = ["https://github.com/m3g/MolSimTestFiles/releases/download/packmol_zika-v2/packmol_zika.tar.gz", "https://github.com/m3g/MolSimTestFiles/releases/download/pdbtools-v3/pdbtools.tar.gz", "https://github.com/m3g/MolSimTestFiles/releases/download/pdbtools_extra-v1/pdbtools_extra.tar.gz"]
 registered = 2026-12-04T18:39:33.000Z
+
+["4.4.0"]
+artifact_urls = ["https://github.com/m3g/MolSimTestFiles/releases/download/packmol_zika-v2/packmol_zika.tar.gz", "https://github.com/m3g/MolSimTestFiles/releases/download/pdbtools-v3/pdbtools.tar.gz", "https://github.com/m3g/MolSimTestFiles/releases/download/pdbtools_extra-v1/pdbtools_extra.tar.gz"]
+registered = 2026-12-05T12:34:59.000Z

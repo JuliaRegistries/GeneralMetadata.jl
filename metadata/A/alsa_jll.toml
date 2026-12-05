@@ -170,3 +170,24 @@ registered = 2026-03-25T00:28:22.000Z
             project = "repology.org/project/alsa-lib"
             provenance = "repology-url"
             version = "1.2.15.3"
+
+["1.2.16+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.x86_64-linux-musl.tar.gz"]
+registered = 2026-12-05T02:54:30.000Z
+
+    [["1.2.16+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/0d1c70fc5a2988433cda5b0f24d10845067c8348/A/alsa/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/a/alsa/build_tarballs.jl/0d1c70fc5a2988433cda5b0f24d10845067c8348.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.2.16+0".artifact_metadata.sources]]
+        hash = "f740db7f488255944ffd4428416ee3390a96742856916433df468c281436480e"
+        type = "archive"
+        url = "https://www.alsa-project.org/files/pub/lib/alsa-lib-1.2.16.1.tar.bz2"
+
+            ["1.2.16+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/alsa-lib"
+            provenance = "repology-url"
+            version = "1.2.16.1"

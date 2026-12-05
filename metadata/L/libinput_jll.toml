@@ -41,3 +41,24 @@ registered = 2025-06-11T22:08:28.000Z
             project = "repology.org/project/libinput"
             provenance = "git-tag"
             version = "1.28.1"
+
+["1.30.4+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libinput_jll.jl/releases/download/libinput-v1.30.4+0/libinput.v1.30.4.x86_64-linux-musl.tar.gz"]
+registered = 2026-12-05T02:55:02.000Z
+
+    [["1.30.4+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/09898f52797cede0040369d63bd2dac1db163b79/L/libinput/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libinput/build_tarballs.jl/09898f52797cede0040369d63bd2dac1db163b79.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.30.4+0".artifact_metadata.sources]]
+        hash = "7ad8b37ffcc71aceb8eb4d079d22490e87168f49"
+        type = "git"
+        url = "https://gitlab.freedesktop.org/libinput/libinput"
+
+            ["1.30.4+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/libinput"
+            provenance = "git-tag"
+            version = "1.30.4"
