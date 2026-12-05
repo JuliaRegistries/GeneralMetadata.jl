@@ -638,3 +638,24 @@ registered = 2026-09-10T20:01:46.000Z
             project = "repology.org/project/xz"
             provenance = "git-tag"
             version = "5.8.4"
+
+["5.8.5+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/XZ_jll.jl/releases/download/XZ-v5.8.5+0/XZ.v5.8.5.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-04T15:58:05.000Z
+
+    [["5.8.5+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/fe80dd21b52c09fdda4616b5158028c5883ccbb9/X/XZ/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/x/xz/build_tarballs.jl/fe80dd21b52c09fdda4616b5158028c5883ccbb9.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["5.8.5+0".artifact_metadata.sources]]
+        hash = "4ff438ec456af147cd881dc2e168c7d555ef5b51"
+        type = "git"
+        url = "https://github.com/tukaani-project/xz"
+
+            ["5.8.5+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/xz"
+            provenance = "git-tag"
+            version = "5.8.5"

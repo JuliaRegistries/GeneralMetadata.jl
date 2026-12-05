@@ -14,3 +14,22 @@ registered = 2025-04-15T15:01:39.000Z
         hash = "d6287b5afc2406b398de42f74eba432f2123b937"
         type = "git"
         url = "https://github.com/mozilla/libdmg-hfsplus.git"
+
+["0.5.1+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-04T22:05:54.000Z
+
+    [["0.5.1+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/ed70dbf6af71352c8e2bd668c8c74eba7f3fb1e8/L/libdmg_hfsplus/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libdmg_hfsplus/build_tarballs.jl/ed70dbf6af71352c8e2bd668c8c74eba7f3fb1e8.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.5.1+0".artifact_metadata.sources]]
+        hash = "e18579b391950589b9ed16ee630c54ce4319bb29"
+        type = "git"
+        url = "https://github.com/mozilla/libdmg-hfsplus.git"
+        [["0.5.1+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/ed70dbf6af71352c8e2bd668c8c74eba7f3fb1e8/L/libdmg_hfsplus/bundled"

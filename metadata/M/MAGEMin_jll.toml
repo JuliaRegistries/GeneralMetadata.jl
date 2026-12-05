@@ -1680,3 +1680,19 @@ registered = 2026-10-28T15:09:11.000Z
         hash = "129845602aa559731b6b0146e4581bd0e75a2642"
         type = "git"
         url = "https://github.com/ComputationalThermodynamics/MAGEMin"
+
+["2.1.1+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.aarch64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.aarch64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.aarch64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.armv6l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.armv6l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.armv7l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.armv7l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.i686-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.i686-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.i686-w64-mingw32-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.powerpc64le-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-unknown-freebsd-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MAGEMin_jll.jl/releases/download/MAGEMin-v2.1.1+0/MAGEMin.v2.1.1.x86_64-w64-mingw32-libgfortran5.tar.gz"]
+registered = 2026-12-04T11:44:25.000Z
+
+    [["2.1.1+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/d1fe5622810276a84418b7845190dd40defd2285/M/MAGEMin/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/m/magemin/build_tarballs.jl/d1fe5622810276a84418b7845190dd40defd2285.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2.1.1+0".artifact_metadata.sources]]
+        hash = "d173111225ed9859a998de023a4e73d856af3f88"
+        type = "git"
+        url = "https://github.com/ComputationalThermodynamics/MAGEMin"
