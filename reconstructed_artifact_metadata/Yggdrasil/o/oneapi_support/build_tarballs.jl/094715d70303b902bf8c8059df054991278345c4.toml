@@ -1,0 +1,129 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.10"
+lazy_artifacts = false
+name = "oneAPI_Support"
+platforms = ["x86_64-linux-gnu-cxx11"]
+script = """cd ${WORKSPACE}/srcdir\n\n# a .conda package is a zip file holding a zstd-compressed tarball with the contents\nmkdir -p oneapi\nfor package in *.conda; do\n    unzip -q -o ${package} 'pkg-*.tar.zst' -d ${package%.conda}\n    LD_LIBRARY_PATH=${host_libdir} ${host_bindir}/zstd -dc ${package%.conda}/pkg-*.tar.zst | tar -x -C oneapi\n    # the packages ship their license as info/licenses/license.txt, which we keep apart\n    mv oneapi/info/licenses/license.txt ${package%.conda}/license.txt\ndone\n\n# the libraries we need at run time, keeping their symlinks\nmkdir -p ${libdir}\nfor lib in sycl ur_loader ur_adapter_level_zero ur_adapter_level_zero_v2 umf \\\n           svml irng imf intlc \\\n           mkl_sycl_blas mkl_sycl_lapack mkl_sycl_sparse mkl_sycl_dft \\\n           mkl_core mkl_intel_ilp64 mkl_sequential mkl_def mkl_avx2 mkl_avx512 mkl_avx10; do\n    cp -av oneapi/lib/lib${lib}.so* ${libdir}\ndone\nrm -f ${libdir}/*-gdb.py\n\ncd oneAPI.jl/deps\ncmake -B build -S . -GNinja \\\n      -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN} \\\n      -DCMAKE_BUILD_TYPE=RelWithDebInfo \\\n      -DCMAKE_INSTALL_PREFIX=${prefix} \\\n      -DCMAKE_CXX_FLAGS=\"-isystem ${WORKSPACE}/srcdir/oneapi/include\" \\\n      -DCMAKE_SHARED_LINKER_FLAGS=\"-L${libdir}\"\nninja -C build -j ${nproc} install\n\n# the toolkit's components are distributed under different licenses\ncd ${WORKSPACE}/srcdir\ncp intel-sycl-rt/license.txt Intel-EULA-Developer-Tools.txt\ncp mkl/license.txt Intel-Simplified-Software-License.txt\ncp umf/license.txt UMF-Apache-2.0.txt\ninstall_license oneAPI.jl/LICENSE.md Intel-EULA-Developer-Tools.txt \\\n                Intel-Simplified-Software-License.txt UMF-Apache-2.0.txt\n"""
+toplevel_block = ""
+version = "v0.12.0"
+
+[build_options]
+compression_format = "\"gzip\""
+preferred_gcc_version = "v\"8.0.0\""
+
+[[dependencies]]
+compat = ""
+name = "Zstd_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "oneAPI_Level_Zero_Headers_jll"
+platforms = ["any"]
+top_level = false
+type = "builddependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "OpenCL_Headers_jll"
+platforms = ["any"]
+top_level = false
+type = "builddependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "oneAPI_Level_Zero_Loader_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "Hwloc_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["liboneapi_support"]
+type = "lib"
+variable_name = "liboneapi_support"
+
+[[sources]]
+hash = "5ce9046df9592d289c2660df45d2e6ea4920fed8"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/JuliaGPU/oneAPI.jl"
+[[sources]]
+filename = "intel-sycl-rt.conda"
+hash = "2adad39e2c186ff3c52fee0db971364a6c725c65f454bdc4fda64d2c4fd7ade5"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/intel-sycl-rt-2026.2.1-intel_990.conda"
+[[sources]]
+filename = "intel-cmplr-lib-ur.conda"
+hash = "dd26c5e04711bb2741a00b9abb0313424ca997529ae0923b7abfaea3af6170ce"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/intel-cmplr-lib-ur-2026.2.1-intel_990.conda"
+[[sources]]
+filename = "intel-cmplr-lib-rt.conda"
+hash = "e29e1526193fea698ea3c9122b79450deae0ddb398e6430df22455f28aa32e4e"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/intel-cmplr-lib-rt-2026.2.1-intel_990.conda"
+[[sources]]
+filename = "umf.conda"
+hash = "c03620790e30221f2087fbc843c7a40c2bbe38c1c3ffb6b48b997b8607d1807b"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/umf-1.2.0-intel_116.conda"
+[[sources]]
+filename = "mkl.conda"
+hash = "3334fae14991807a47e09dc2184004b9b22cd44d46b12aa6fa2b3a3d3b797122"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/mkl-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "mkl-include.conda"
+hash = "ceb93cd0c455cdc9ac7b58a3a77a3170eefd47710db38af8857cfe52a367656e"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/mkl-include-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-include.conda"
+hash = "73f31056f9a228906d0f7ada4172e77181c5f6fd8df32b73767bc97f7be24351"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-include-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-blas.conda"
+hash = "765e9254bbde3fcf06f75f428c04591d84fcd9cceb7031b0a3af8ad7f6a0e8b8"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-blas-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-lapack.conda"
+hash = "4c02171d5435c70bf186cbd61ad85e85f8d946faaf1b0952a5a0c4635f6274db"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-lapack-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-sparse.conda"
+hash = "d5a8f9bc4694852941d84d113b3e38243d250579af114e7ec21c9e41d9f24c1a"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-sparse-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-dft.conda"
+hash = "6690fce4b30a5fa1d4d0eaae0f26a9cdf509d4817fca76126e3747b06d2a40e1"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-dft-2026.2.2-intel_7.conda"

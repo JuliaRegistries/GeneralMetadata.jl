@@ -14,3 +14,19 @@ registered = 2026-11-11T16:43:39.000Z
         hash = "bc15e09b42b93e8003b0089c8f2d17b1c6e245c1"
         type = "git"
         url = "https://github.com/c-vision/Primal.git"
+
+["0.1.8+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/PrimalSolver_jll.jl/releases/download/PrimalSolver-v0.1.8+0/PrimalSolver.v0.1.8.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-05T16:32:46.000Z
+
+    [["0.1.8+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/3e7a4ac85abceb1f459deeab8c5190f1d970104b/P/PrimalSolver/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/p/primalsolver/build_tarballs.jl/3e7a4ac85abceb1f459deeab8c5190f1d970104b.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.1.8+0".artifact_metadata.sources]]
+        hash = "1c689aa9ce042eb4321564aa2cb0d039ef45665b"
+        type = "git"
+        url = "https://github.com/c-vision/Primal.git"

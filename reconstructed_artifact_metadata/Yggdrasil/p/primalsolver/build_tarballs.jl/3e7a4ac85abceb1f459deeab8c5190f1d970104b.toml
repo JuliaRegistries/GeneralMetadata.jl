@@ -1,0 +1,28 @@
+augment_platform_block = ""
+dependencies = []
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "PrimalSolver"
+platforms = ["i686-linux-gnu", "x86_64-linux-gnu", "aarch64-linux-gnu", "armv6l-linux-gnueabihf", "armv7l-linux-gnueabihf", "powerpc64le-linux-gnu", "riscv64-linux-gnu", "i686-linux-musl", "x86_64-linux-musl", "aarch64-linux-musl", "armv6l-linux-musleabihf", "armv7l-linux-musleabihf", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd", "i686-w64-mingw32", "x86_64-w64-mingw32"]
+script = """cd ${WORKSPACE}/srcdir/Primal\nmake CC=\"${CC}\" SHLIBEXT=\"${dlext}\" shared\ninstall -Dvm 755 \"out/libprimal.${dlext}\" \"${libdir}/libprimal.${dlext}\"\ninstall -Dvm 644 primal.h \"${includedir}/primal.h\"\ninstall_license LICENSE\n"""
+toplevel_block = ""
+version = "v0.1.8"
+
+[build_options]
+compression_format = "\"gzip\""
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libprimal"]
+type = "lib"
+variable_name = "libprimal"
+
+[[sources]]
+hash = "1c689aa9ce042eb4321564aa2cb0d039ef45665b"
+tag = "v0.1.8"
+type = "git"
+unpack_target = ""
+url = "https://github.com/c-vision/Primal.git"

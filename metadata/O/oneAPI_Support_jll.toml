@@ -2661,3 +2661,69 @@ registered = 2026-12-05T14:02:25.000Z
         [["0.11.1+0".artifact_metadata.sources]]
         package = "oneAPI_Support_Headers_jll"
         type = "builddependency"
+
+["0.12.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/oneAPI_Support_jll.jl/releases/download/oneAPI_Support-v0.12.0+0/oneAPI_Support.v0.12.0.x86_64-linux-gnu-cxx11.tar.gz"]
+registered = 2026-12-05T21:31:26.000Z
+
+    [["0.12.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/094715d70303b902bf8c8059df054991278345c4/O/oneAPI_Support/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/o/oneapi_support/build_tarballs.jl/094715d70303b902bf8c8059df054991278345c4.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "5ce9046df9592d289c2660df45d2e6ea4920fed8"
+        type = "git"
+        url = "https://github.com/JuliaGPU/oneAPI.jl"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "2adad39e2c186ff3c52fee0db971364a6c725c65f454bdc4fda64d2c4fd7ade5"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/intel-sycl-rt-2026.2.1-intel_990.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "dd26c5e04711bb2741a00b9abb0313424ca997529ae0923b7abfaea3af6170ce"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/intel-cmplr-lib-ur-2026.2.1-intel_990.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "e29e1526193fea698ea3c9122b79450deae0ddb398e6430df22455f28aa32e4e"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/intel-cmplr-lib-rt-2026.2.1-intel_990.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "c03620790e30221f2087fbc843c7a40c2bbe38c1c3ffb6b48b997b8607d1807b"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/umf-1.2.0-intel_116.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "3334fae14991807a47e09dc2184004b9b22cd44d46b12aa6fa2b3a3d3b797122"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/mkl-2026.2.2-intel_7.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "ceb93cd0c455cdc9ac7b58a3a77a3170eefd47710db38af8857cfe52a367656e"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/mkl-include-2026.2.2-intel_7.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "73f31056f9a228906d0f7ada4172e77181c5f6fd8df32b73767bc97f7be24351"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-include-2026.2.2-intel_7.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "765e9254bbde3fcf06f75f428c04591d84fcd9cceb7031b0a3af8ad7f6a0e8b8"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-blas-2026.2.2-intel_7.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "4c02171d5435c70bf186cbd61ad85e85f8d946faaf1b0952a5a0c4635f6274db"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-lapack-2026.2.2-intel_7.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "d5a8f9bc4694852941d84d113b3e38243d250579af114e7ec21c9e41d9f24c1a"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-sparse-2026.2.2-intel_7.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "6690fce4b30a5fa1d4d0eaae0f26a9cdf509d4817fca76126e3747b06d2a40e1"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-dft-2026.2.2-intel_7.conda"
+        [["0.12.0+0".artifact_metadata.sources]]
+        package = "oneAPI_Level_Zero_Headers_jll"
+        type = "builddependency"
+        [["0.12.0+0".artifact_metadata.sources]]
+        package = "OpenCL_Headers_jll"
+        type = "builddependency"

@@ -388,3 +388,19 @@ registered = 2026-11-11T13:19:08.000Z
         hash = "ac404cbc1cced268b4742ec40a01169ec41d0c08"
         type = "git"
         url = "https://github.com/darnstrom/daqp.git"
+
+["0.12.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/DAQP_jll.jl/releases/download/DAQP-v0.12.0+0/DAQP.v0.12.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-05T23:20:11.000Z
+
+    [["0.12.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/223f721344bfdbc9966eb9bcf5798d44a14cbccd/D/DAQP/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/d/daqp/build_tarballs.jl/223f721344bfdbc9966eb9bcf5798d44a14cbccd.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.12.0+0".artifact_metadata.sources]]
+        hash = "f15cfdd2d2e2168c2766ad468231fa6bc68eb953"
+        type = "git"
+        url = "https://github.com/darnstrom/daqp.git"

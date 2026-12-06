@@ -1,0 +1,18 @@
+["3.0.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/JLCS_jll.jl/releases/download/JLCS-v3.0.2+0/JLCS.v3.0.2.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/JLCS_jll.jl/releases/download/JLCS-v3.0.2+0/JLCS.v3.0.2.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/JLCS_jll.jl/releases/download/JLCS-v3.0.2+0/JLCS.v3.0.2.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/JLCS_jll.jl/releases/download/JLCS-v3.0.2+0/JLCS.v3.0.2.x86_64-linux-musl-cxx11.tar.gz"]
+registered = 2026-12-05T22:38:50.000Z
+
+    [["3.0.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/cdde4f8d2b37e9059de03df8f1c8aeb819fea9a8/J/JLCS/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/j/jlcs/build_tarballs.jl/cdde4f8d2b37e9059de03df8f1c8aeb819fea9a8.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["3.0.2+0".artifact_metadata.sources]]
+        hash = "b2573898043a04f31f272fff77fab11b2139ca9b"
+        type = "git"
+        url = "https://github.com/obsidianjulua/RepliBuild.jl.git"
+        [["3.0.2+0".artifact_metadata.sources]]
+        package = "LLVM_full_jll"
+        type = "builddependency"

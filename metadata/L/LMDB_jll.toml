@@ -160,3 +160,27 @@ registered = 2026-10-22T13:15:21.000Z
         [["1.0.3+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/3525033c783e7433391648cc7036a77e6bef921f/L/LMDB/bundled"
+
+["1.0.4+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-05T14:44:22.000Z
+
+    [["1.0.4+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/19cf2801c324bbf7b40cc91a173146b1b65c31ae/L/LMDB/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/lmdb/build_tarballs.jl/19cf2801c324bbf7b40cc91a173146b1b65c31ae.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.0.4+0".artifact_metadata.sources]]
+        hash = "a2a8fb6c51ecbabae051ed2bf0c0230cc3bf9e5a"
+        type = "git"
+        url = "https://git.openldap.org/openldap/openldap.git"
+
+            ["1.0.4+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/lmdb"
+            provenance = "git-tag"
+            version = "1.0.4"
+        [["1.0.4+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/19cf2801c324bbf7b40cc91a173146b1b65c31ae/L/LMDB/bundled"

@@ -573,3 +573,11 @@ registered = 2025-03-28T22:54:26.000Z
 ["7.10.3"]
 artifact_urls = []
 registered = 2026-03-07T16:29:51.000Z
+
+["7.11.0"]
+artifact_urls = []
+registered = 2026-12-05T19:17:37.000Z
+
+["7.12.0"]
+artifact_urls = []
+registered = 2026-12-05T20:56:56.000Z

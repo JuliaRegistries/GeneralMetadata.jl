@@ -1,0 +1,77 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.10"
+lazy_artifacts = false
+name = "JLCS"
+platforms = ["x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "x86_64-linux-musl-cxx11", "aarch64-linux-musl-cxx11"]
+script = """cd ${WORKSPACE}/srcdir/RepliBuild.jl/src/mlir\n\n# JLCS_STATIC_LLVM links LLVM's and MLIR's archives in and exports only the\n# library's C API, so it loads beside Julia's own libLLVM, of another version,\n# sharing no symbol with it.\n# MLIR's CMake package names its own mlir-tblgen as the generator, and that is\n# a target binary; JLCS_MLIR_TABLEGEN names the host's, which runs here.\ncmake -S . -B ${WORKSPACE}/jlcs-build -GNinja \\\n    -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN} \\\n    -DCMAKE_BUILD_TYPE=Release \\\n    -DCMAKE_INSTALL_PREFIX=${prefix} \\\n    -DLLVM_DIR=${prefix}/lib/cmake/llvm \\\n    -DMLIR_DIR=${prefix}/lib/cmake/mlir \\\n    -DJLCS_MLIR_TABLEGEN=${host_prefix}/tools/mlir-tblgen \\\n    -DJLCS_STATIC_LLVM=ON\ncmake --build ${WORKSPACE}/jlcs-build -j${nproc}\ncmake --install ${WORKSPACE}/jlcs-build\n\ninstall_license ${WORKSPACE}/srcdir/RepliBuild.jl/LICENSE\n# LLVM and MLIR are linked in\ninstall_license ${prefix}/share/licenses/LLVM_full/LICENSE.TXT\n"""
+toplevel_block = ""
+version = "v3.0.2"
+
+[build_options]
+compression_format = "\"gzip\""
+preferred_gcc_version = "v\"10.0.0\""
+
+[[dependencies]]
+compat = ""
+name = "LLVM_full_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 23
+version-minor = 1
+version-patch = 4
+[[dependencies]]
+compat = ""
+name = "LLVM_full_jll"
+platforms = ["any"]
+top_level = false
+type = "builddependency"
+version-major = 23
+version-minor = 1
+version-patch = 4
+[[dependencies]]
+build_version = "1.0.5"
+compat = "1.0.5"
+name = "CompilerSupportLibraries_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "1.2.12"
+compat = "1.2.12"
+name = "Zlib_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "1.5.7"
+compat = "1.5.7"
+name = "Zstd_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libJLCS"]
+type = "lib"
+variable_name = "libJLCS"
+
+[[sources]]
+hash = "b2573898043a04f31f272fff77fab11b2139ca9b"
+tag = "jlcs-v3.0.2"
+type = "git"
+unpack_target = ""
+url = "https://github.com/obsidianjulua/RepliBuild.jl.git"
