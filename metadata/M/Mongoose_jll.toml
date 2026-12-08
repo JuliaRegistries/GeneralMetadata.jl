@@ -166,3 +166,27 @@ registered = 2026-10-07T01:21:56.000Z
         [["7.23.1+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/adc976e2b34eb7dc787b383727a11ff3e8093138/M/Mongoose/bundled"
+
+["7.24.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Mongoose_jll.jl/releases/download/Mongoose-v7.24.0+0/Mongoose.v7.24.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-07T17:00:43.000Z
+
+    [["7.24.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/4159cdd64a89412749e512a0924fa7bc37c8d0fc/M/Mongoose/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/m/mongoose/build_tarballs.jl/4159cdd64a89412749e512a0924fa7bc37c8d0fc.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["7.24.0+0".artifact_metadata.sources]]
+        hash = "91b87a6bd8568f101680d4fc0db3d8773f74eb6c"
+        type = "git"
+        url = "https://github.com/cesanta/mongoose.git"
+
+            ["7.24.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mongoose-web-server"
+            provenance = "git-tag"
+            version = "7.24"
+        [["7.24.0+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/4159cdd64a89412749e512a0924fa7bc37c8d0fc/M/Mongoose/bundled"

@@ -19,3 +19,27 @@ registered = 2025-03-11T19:00:05.000Z
             project = "repology.org/project/libfabric"
             provenance = "git-tag"
             version = "1.22.0"
+
+["2.7.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-07T14:05:11.000Z
+
+    [["2.7.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/942722b57dd591320b74542e94f0d3d8b4c5034f/L/libfabric/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libfabric/build_tarballs.jl/942722b57dd591320b74542e94f0d3d8b4c5034f.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2.7.0+0".artifact_metadata.sources]]
+        hash = "9011331bb34bb90b38a7aad53857df4430c5db45"
+        type = "git"
+        url = "https://github.com/ofiwg/libfabric"
+
+            ["2.7.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/libfabric"
+            provenance = "git-tag"
+            version = "2.7.0"
+        [["2.7.0+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/942722b57dd591320b74542e94f0d3d8b4c5034f/L/libfabric/bundled"

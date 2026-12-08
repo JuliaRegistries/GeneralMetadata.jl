@@ -235,3 +235,19 @@ registered = 2026-09-26T04:44:53.000Z
         hash = "e5b15008643f85144e940676f278035441a58f13"
         type = "git"
         url = "https://github.com/ralna/GALAHAD.git"
+
+["5.5.5+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.aarch64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.aarch64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.powerpc64le-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.riscv64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.x86_64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.x86_64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.x86_64-unknown-freebsd-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/GALAHAD_jll.jl/releases/download/GALAHAD-v5.5.5+0/GALAHAD.v5.5.5.x86_64-w64-mingw32-libgfortran5.tar.gz"]
+registered = 2026-12-07T14:32:18.000Z
+
+    [["5.5.5+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/5ff7edd884d53a74e2f7f992a5cf06e5743bd70d/G/GALAHAD/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/g/galahad/build_tarballs.jl/5ff7edd884d53a74e2f7f992a5cf06e5743bd70d.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["5.5.5+0".artifact_metadata.sources]]
+        hash = "1b489d0e723bdea27f480058dbcfd090c078057e"
+        type = "git"
+        url = "https://github.com/ralna/GALAHAD.git"

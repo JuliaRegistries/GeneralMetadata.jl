@@ -30,3 +30,19 @@ registered = 2026-12-03T03:31:25.000Z
         hash = "baa9857aaf7f5abaa36321f8af470b5e38c61a8a"
         type = "git"
         url = "https://github.com/jolars/datamonger.git"
+
+["0.7.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Datamonger_jll.jl/releases/download/Datamonger-v0.7.0+0/Datamonger.v0.7.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-07T03:40:47.000Z
+
+    [["0.7.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/9b8af54940c496a916a83dbfded20590ef610391/D/Datamonger/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/d/datamonger/build_tarballs.jl/9b8af54940c496a916a83dbfded20590ef610391.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.7.0+0".artifact_metadata.sources]]
+        hash = "137b43dd2aaaf27e04a86e1e61f724465e2c1c61"
+        type = "git"
+        url = "https://github.com/jolars/datamonger.git"

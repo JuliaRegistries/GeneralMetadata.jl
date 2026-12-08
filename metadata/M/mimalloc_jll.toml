@@ -154,3 +154,24 @@ registered = 2026-11-12T19:43:46.000Z
             project = "repology.org/project/mimalloc"
             provenance = "git-tag"
             version = "3.5.3"
+
+["3.7.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/mimalloc_jll.jl/releases/download/mimalloc-v3.7.2+0/mimalloc.v3.7.2.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-07T19:54:44.000Z
+
+    [["3.7.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/66342c83946e45037d77036e2cce456c365ca68d/M/mimalloc/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/m/mimalloc/build_tarballs.jl/66342c83946e45037d77036e2cce456c365ca68d.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["3.7.2+0".artifact_metadata.sources]]
+        hash = "d152301e379fd5040408a9a1f60b4b0db9811ab4"
+        type = "git"
+        url = "https://github.com/microsoft/mimalloc.git"
+
+            ["3.7.2+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mimalloc"
+            provenance = "git-tag"
+            version = "3.7.2"
