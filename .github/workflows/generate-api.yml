@@ -2,8 +2,11 @@ name: Generate and Deploy API
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron:  '0 4 * * *'
+  # Regenerate whenever the metadata on main has been updated
+  workflow_run:
+    workflows: ["Update metadata"]
+    types: [completed]
+    branches: [main]
   push:
     branches:
       - main
@@ -15,8 +18,19 @@ on:
       - '.github/workflows/generate-api.yml'
       - 'scripts/generate_api.jl'
 
+# Never run two Pages deployments at once; queue rather than cancel mid-deploy
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.ref || 'pages' }}
+  cancel-in-progress: false
+
 jobs:
   generate-api:
+    # Skip when the triggering metadata update failed (or was itself a PR run)
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event != 'pull_request')
+
     permissions:
       contents: read
 
