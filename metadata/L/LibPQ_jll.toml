@@ -231,3 +231,28 @@ registered = 2026-06-05T16:52:10.000Z
         hash = "37e9ed8427f5d3521c22fc58e293cbfb043d70eedf1003870b33f363f61ca344"
         type = "archive"
         url = "https://data.iana.org/time-zones/releases/tzcode2026b.tar.gz"
+
+["16.16.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.16.0+0/LibPQ.v16.16.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-08T06:15:55.000Z
+
+    [["16.16.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/3d5d4645effbe29e3d4962c5ad77337eebe4882c/L/LibPQ/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libpq/build_tarballs.jl/3d5d4645effbe29e3d4962c5ad77337eebe4882c.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["16.16.0+0".artifact_metadata.sources]]
+        hash = "c0534eb02de050ac1035ad7b3ad7c3f02980f153"
+        type = "git"
+        url = "https://github.com/postgres/postgres.git"
+
+            ["16.16.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/postgresql"
+            provenance = "git-tag"
+            version = "16.16"
+        [["16.16.0+0".artifact_metadata.sources]]
+        hash = "37e9ed8427f5d3521c22fc58e293cbfb043d70eedf1003870b33f363f61ca344"
+        type = "archive"
+        url = "https://data.iana.org/time-zones/releases/tzcode2026b.tar.gz"

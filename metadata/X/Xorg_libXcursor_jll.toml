@@ -167,3 +167,30 @@ registered = 2025-04-22T20:36:39.000Z
         [["1.2.4+0".artifact_metadata.sources]]
         package = "Xorg_util_macros_jll"
         type = "builddependency"
+
+["1.2.4+1"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libXcursor_jll.jl/releases/download/Xorg_libXcursor-v1.2.4+1/Xorg_libXcursor.v1.2.4.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-08T11:18:59.000Z
+
+    [["1.2.4+1".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/2e9b4c8a522c64c065e69fffcbeed121fdf32e53/X/Xorg_libXcursor/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/x/xorg_libxcursor/build_tarballs.jl/2e9b4c8a522c64c065e69fffcbeed121fdf32e53.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.2.4+1".artifact_metadata.sources]]
+        hash = "74e72da27e61cc2cfd2e267c14f500ea47775850048ee0b00362a55c9b60ee9b"
+        type = "archive"
+        url = "https://www.x.org/archive/individual/lib/libXcursor-1.2.3.tar.gz"
+
+            ["1.2.4+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/libxcursor"
+            provenance = "repology-url"
+            version = "1.2.3"
+        [["1.2.4+1".artifact_metadata.sources]]
+        package = "Xorg_xorgproto_jll"
+        type = "builddependency"
+        [["1.2.4+1".artifact_metadata.sources]]
+        package = "Xorg_util_macros_jll"
+        type = "builddependency"
