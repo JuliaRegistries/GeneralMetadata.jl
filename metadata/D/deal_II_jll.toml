@@ -21,3 +21,23 @@ registered = 2026-06-16T15:25:14.000Z
         hash = "4a31565fd2644d1aec23da3829977f83632a20985561a2038e198681e7e7bf49"
         type = "file"
         url = "https://github.com/roblabla/MacOSX-SDKs/releases/download/macosx14.0/MacOSX14.0.sdk.tar.xz"
+
+["9.8.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.aarch64-apple-darwin-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.aarch64-apple-darwin-mpi+mpitrampoline.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.aarch64-linux-gnu-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.aarch64-linux-gnu-mpi+mpitrampoline.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.aarch64-linux-musl-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.aarch64-unknown-freebsd-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.aarch64-unknown-freebsd-mpi+mpitrampoline.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.x86_64-apple-darwin-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.x86_64-apple-darwin-mpi+mpitrampoline.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.x86_64-linux-gnu-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.x86_64-linux-gnu-mpi+mpitrampoline.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.x86_64-linux-musl-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.x86_64-unknown-freebsd-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/deal_II_jll.jl/releases/download/deal_II-v9.8.0+0/deal_II.v9.8.0.x86_64-unknown-freebsd-mpi+mpitrampoline.tar.gz"]
+registered = 2026-12-09T11:33:53.000Z
+
+    [["9.8.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/350d85867c18f971edcb2ea4aff9faf37e22fd14/D/deal_II/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/d/deal_ii/build_tarballs.jl/350d85867c18f971edcb2ea4aff9faf37e22fd14.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["9.8.0+0".artifact_metadata.sources]]
+        hash = "d8d66aac57baad145a752d3f11cf72cfa9457e3f99ae09e5c8d5c9259a83aee1"
+        type = "archive"
+        url = "https://dealii.org/downloads/dealii-9.8.0.tar.gz"
+        [["9.8.0+0".artifact_metadata.sources]]
+        hash = "4a31565fd2644d1aec23da3829977f83632a20985561a2038e198681e7e7bf49"
+        type = "file"
+        url = "https://github.com/roblabla/MacOSX-SDKs/releases/download/macosx14.0/MacOSX14.0.sdk.tar.xz"
