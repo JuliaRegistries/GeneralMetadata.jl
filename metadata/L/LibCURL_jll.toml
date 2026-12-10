@@ -1477,3 +1477,33 @@ registered = 2026-10-14T15:54:34.000Z
         [["8.23.0+0".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
+
+["8.24.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.x86_64-linux-gnu-sanitize+memory.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LibCURL_jll.jl/releases/download/LibCURL-v8.24.0+0/LibCURL.v8.24.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-09T23:05:32.000Z
+
+    [["8.24.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/1ada09c448649bacfb0a3574cdbd3bc451c44318/L/LibCURL/LibCURL@8/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libcurl/libcurl@8/build_tarballs.jl/1ada09c448649bacfb0a3574cdbd3bc451c44318.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["8.24.0+0".artifact_metadata.sources]]
+        hash = "879678355aba249bff88332d297dae28c606dbd435720faa52d166c2abf15ef4"
+        type = "archive"
+        url = "https://curl.se/download/curl-8.24.0.tar.gz"
+
+            ["8.24.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/curl"
+            provenance = "heuristic"
+            version = "8.24.0"
+        [["8.24.0+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/1ada09c448649bacfb0a3574cdbd3bc451c44318/L/LibCURL/patches"
+        [["8.24.0+0".artifact_metadata.sources]]
+        package = "LLVMCompilerRT_jll"
+        type = "builddependency"
+        [["8.24.0+0".artifact_metadata.sources]]
+        package = "Zstd_jll"
+        type = "builddependency"
