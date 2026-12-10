@@ -804,6 +804,10 @@ registered = 2026-09-26T06:20:09.000Z
 artifact_urls = []
 registered = 2026-10-02T09:40:45.000Z
 
+["2.10.1"]
+artifact_urls = []
+registered = 2026-12-10T07:40:14.000Z
+
 ["2.11.0"]
 artifact_urls = []
 registered = 2026-10-03T07:55:13.000Z
@@ -923,3 +927,7 @@ registered = 2026-11-27T13:36:11.000Z
 ["2.26.0"]
 artifact_urls = []
 registered = 2026-12-03T05:47:35.000Z
+
+["2.27.0"]
+artifact_urls = []
+registered = 2026-12-10T08:04:19.000Z
