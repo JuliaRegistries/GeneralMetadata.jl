@@ -176,6 +176,30 @@ registered = 2026-11-08T00:22:58.000Z
         treehash = "b44d40dc663092e1972fcfa80e43dc717a3c7f44"
         type = "directory"
 
+["2.19.2"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.x86_64-linux-gnu.tar.gz"]
+registered = 2026-12-10T11:59:53.000Z
+
+    [["2.19.2".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/Glibc_jll.jl/5f01ae1871261948168eb87783f19d04e10be36f/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["2.19.2".artifact_metadata.sources]]
+        treehash = "474cd7b41c1a9d48a9e6c8d5e7f606961e4f81e6"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.19.tar.xz"
+
+            ["2.19.2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.19"
+        [["2.19.2".artifact_metadata.sources]]
+        path = "G/Glibc/Glibc@2.19/bundled"
+        treehash = "b44d40dc663092e1972fcfa80e43dc717a3c7f44"
+        type = "directory"
+
 ["2.29.0+0"]
 artifact_urls = ["https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.29.0+0/Glibc.v2.29.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.29.0+0/Glibc.v2.29.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.29.0+0/Glibc.v2.29.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.29.0+0/Glibc.v2.29.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.29.0+0/Glibc.v2.29.0.x86_64-linux-gnu.tar.gz"]
 registered = 2020-08-17T20:16:30.000Z
@@ -297,6 +321,30 @@ registered = 2026-11-10T23:37:45.000Z
             provenance = "url-pattern"
             version = "2.35"
         [["2.35.0".artifact_metadata.sources]]
+        path = "G/Glibc/Glibc@2.35/bundled"
+        treehash = "6e3bb43dc951d502cce48fd4e05c70b7872ff2fe"
+        type = "directory"
+
+["2.35.1"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-build_log.v2.35.1.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-build_log.v2.35.1.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-build_log.v2.35.1.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-build_log.v2.35.1.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-build_log.v2.35.1.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-build_log.v2.35.1.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-build_log.v2.35.1.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-extract_log.v2.35.1.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-extract_log.v2.35.1.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-extract_log.v2.35.1.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-extract_log.v2.35.1.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-extract_log.v2.35.1.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-extract_log.v2.35.1.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc-extract_log.v2.35.1.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc.v2.35.1.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc.v2.35.1.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc.v2.35.1.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc.v2.35.1.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc.v2.35.1.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc.v2.35.1.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.1/Glibc.v2.35.1.x86_64-linux-gnu.tar.gz"]
+registered = 2026-12-10T11:59:53.000Z
+
+    [["2.35.1".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/Glibc_jll.jl/f294edac9b8f766c3049a81fdbc081364e92bc9d/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["2.35.1".artifact_metadata.sources]]
+        treehash = "a63761993ba274be7900213e8f56c123fb3d2a59"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/glibc/glibc-2.35.tar.xz"
+
+            ["2.35.1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/glibc"
+            provenance = "url-pattern"
+            version = "2.35"
+        [["2.35.1".artifact_metadata.sources]]
         path = "G/Glibc/Glibc@2.35/bundled"
         treehash = "6e3bb43dc951d502cce48fd4e05c70b7872ff2fe"
         type = "directory"

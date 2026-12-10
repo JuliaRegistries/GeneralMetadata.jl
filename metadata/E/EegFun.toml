@@ -29,3 +29,7 @@ registered = 2026-08-07T15:41:29.000Z
 ["0.8.0"]
 artifact_urls = []
 registered = 2026-11-12T14:24:22.000Z
+
+["0.9.0"]
+artifact_urls = ["https://github.com/igmmgi/EegFun.jl/releases/download/data-v1/data_bdf.tar.gz", "https://github.com/igmmgi/EegFun.jl/releases/download/data-v1/data_brainvision.tar.gz", "https://github.com/igmmgi/EegFun.jl/releases/download/data-v1/data_edf.tar.gz", "https://github.com/igmmgi/EegFun.jl/releases/download/data-v1/data_eeglab.tar.gz", "https://github.com/igmmgi/EegFun.jl/releases/download/data-v1/data_fieldtrip.tar.gz", "https://github.com/igmmgi/EegFun.jl/releases/download/data-v1/data_fif.tar.gz", "https://github.com/igmmgi/EegFun.jl/releases/download/data-v1/data_julia_erps.tar.gz", "https://github.com/igmmgi/EegFun.jl/releases/download/data-v1/data_julia_tf.tar.gz", "https://github.com/igmmgi/EegFun.jl/releases/download/data-v1/data_xdf.tar.gz"]
+registered = 2026-12-10T14:34:56.000Z

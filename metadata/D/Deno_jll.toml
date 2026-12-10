@@ -1424,3 +1424,68 @@ registered = 2026-10-22T13:15:38.000Z
             project = "repology.org/project/deno"
             provenance = "repology-url"
             version = "2.9.8"
+
+["2.9.9"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-build_log.v2.9.9.x86_64-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno-extract_log.v2.9.9.x86_64-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Deno_jll.jl/releases/download/Deno-v2.9.9/Deno.v2.9.9.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-10T15:20:37.000Z
+
+    [["2.9.9".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/Deno_jll.jl/390b3d09b788105fa94f5140780aafc0569e19dc/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["2.9.9".artifact_metadata.sources]]
+        treehash = "0453076a849625e1ad2f461588cc3a889ce13600"
+        type = "archive"
+        url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip"
+
+            ["2.9.9".artifact_metadata.sources.upstream]
+            project = "repology.org/project/deno"
+            provenance = "url-pattern"
+            version = "2.9.9"
+        [["2.9.9".artifact_metadata.sources]]
+        treehash = "a729d13e2ba6e5f38206518f63691a0edb38b64c"
+        type = "archive"
+        url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip"
+
+            ["2.9.9".artifact_metadata.sources.upstream]
+            project = "repology.org/project/deno"
+            provenance = "url-pattern"
+            version = "2.9.9"
+        [["2.9.9".artifact_metadata.sources]]
+        treehash = "d9632376925e519eb7902c811f1093ea6a68724b"
+        type = "archive"
+        url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip"
+
+            ["2.9.9".artifact_metadata.sources.upstream]
+            project = "repology.org/project/deno"
+            provenance = "url-pattern"
+            version = "2.9.9"
+        [["2.9.9".artifact_metadata.sources]]
+        treehash = "3d6b108e99835d1a0bf0214caf8813a0ba4edd76"
+        type = "archive"
+        url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip"
+
+            ["2.9.9".artifact_metadata.sources.upstream]
+            project = "repology.org/project/deno"
+            provenance = "url-pattern"
+            version = "2.9.9"
+        [["2.9.9".artifact_metadata.sources]]
+        treehash = "7b58158623a7229029119db73a933a36e5a1288c"
+        type = "archive"
+        url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip"
+
+            ["2.9.9".artifact_metadata.sources.upstream]
+            project = "repology.org/project/deno"
+            provenance = "url-pattern"
+            version = "2.9.9"
+        [["2.9.9".artifact_metadata.sources]]
+        treehash = "749c1e584df24b69da6a46c03a7816c0696c500b"
+        type = "archive"
+        url = "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz"
+
+            ["2.9.9".artifact_metadata.sources.upstream]
+            project = "repology.org/project/deno"
+            provenance = "tag-scheme"
+            version = "2.9.9"

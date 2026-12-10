@@ -181,3 +181,25 @@ registered = 2026-04-11T17:30:27.000Z
         [["2.5.1+0".artifact_metadata.sources]]
         package = "CUDA_SDK_static_jll"
         type = "builddependency"
+
+["2.6.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.4.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.5.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.6.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.8.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+12.9.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.0.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.1.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.2.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.3.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.4.tar.gz", "https://github.com/JuliaBinaryWrappers/cufinufft_jll.jl/releases/download/cufinufft-v2.6.0+0/cufinufft.v2.6.0.x86_64-linux-gnu-cxx11-cuda+13.5.tar.gz"]
+registered = 2026-12-10T11:38:45.000Z
+
+    [["2.6.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/c3c3b2bc69c9eaea7778141918d035cee021a1cf/C/cufinufft/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/cufinufft/build_tarballs.jl/c3c3b2bc69c9eaea7778141918d035cee021a1cf.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2.6.0+0".artifact_metadata.sources]]
+        hash = "dba30cc661af060250d1720f79e7828f0489976a"
+        type = "git"
+        url = "https://github.com/flatironinstitute/finufft.git"
+        [["2.6.0+0".artifact_metadata.sources]]
+        package = "CUDA_SDK_jll"
+        type = "builddependency"
+        [["2.6.0+0".artifact_metadata.sources]]
+        package = "CUDA_SDK_static_jll"
+        type = "builddependency"

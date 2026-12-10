@@ -40,3 +40,22 @@ registered = 2026-12-10T07:29:52.000Z
         path = "C/CCTools/bundled"
         treehash = "67078c5b6dc288b3142fb7e9629501fa7765bb0e"
         type = "directory"
+
+["986.0.3"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-build_log.v986.0.3.aarch64-apple-darwin20-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-build_log.v986.0.3.aarch64-apple-darwin20-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-build_log.v986.0.3.aarch64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-build_log.v986.0.3.aarch64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-build_log.v986.0.3.x86_64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-build_log.v986.0.3.x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-extract_log.v986.0.3.aarch64-apple-darwin20-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-extract_log.v986.0.3.aarch64-apple-darwin20-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-extract_log.v986.0.3.aarch64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-extract_log.v986.0.3.aarch64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-extract_log.v986.0.3.x86_64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools-extract_log.v986.0.3.x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools.v986.0.3.aarch64-apple-darwin20-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools.v986.0.3.aarch64-apple-darwin20-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools.v986.0.3.aarch64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools.v986.0.3.aarch64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools.v986.0.3.x86_64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CCTools_jll.jl/releases/download/CCTools-v986.0.3/CCTools.v986.0.3.x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz"]
+registered = 2026-12-10T08:34:33.000Z
+
+    [["986.0.3".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/CCTools_jll.jl/b43375d82db996bcf0fc83710e1a4828f8f22318/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["986.0.3".artifact_metadata.sources]]
+        hash = "2a3e1c2a6ff54a30f898b70cfb9ba1692a55fad7"
+        type = "git"
+        url = "https://github.com/tpoechtrager/cctools-port"
+        [["986.0.3".artifact_metadata.sources]]
+        path = "C/CCTools/bundled"
+        treehash = "67078c5b6dc288b3142fb7e9629501fa7765bb0e"
+        type = "directory"
