@@ -37,3 +37,22 @@ registered = 2026-11-13T03:41:19.000Z
         treehash = "82bf29badee10525460cc55cb6711ddf9cd5286e"
         type = "archive"
         url = "http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/amd64/14.1-RELEASE/base.txz"
+
+["14.1.2"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-build_log.v14.1.2.aarch64-unknown-freebsd14.1.tar.gz", "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-build_log.v14.1.2.x86_64-unknown-freebsd14.1.tar.gz", "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-extract_log.v14.1.2.aarch64-unknown-freebsd14.1.tar.gz", "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-extract_log.v14.1.2.x86_64-unknown-freebsd14.1.tar.gz", "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot.v14.1.2.aarch64-unknown-freebsd14.1.tar.gz", "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot.v14.1.2.x86_64-unknown-freebsd14.1.tar.gz"]
+registered = 2026-12-11T00:33:50.000Z
+
+    [["14.1.2".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/c56d96477b02016f1c1641053676f2e956731d6c/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["14.1.2".artifact_metadata.sources]]
+        treehash = "883c05e1c24d459c1a7c4401ec5e5c824cb05006"
+        type = "archive"
+        url = "http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/arm64/14.1-RELEASE/base.txz"
+        [["14.1.2".artifact_metadata.sources]]
+        treehash = "82bf29badee10525460cc55cb6711ddf9cd5286e"
+        type = "archive"
+        url = "http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/amd64/14.1-RELEASE/base.txz"
