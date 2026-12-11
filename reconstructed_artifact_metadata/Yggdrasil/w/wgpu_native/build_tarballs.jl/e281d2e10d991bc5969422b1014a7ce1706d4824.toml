@@ -1,0 +1,35 @@
+augment_platform_block = ""
+dependencies = []
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "wgpu_native"
+platforms = ["i686-linux-gnu", "x86_64-linux-gnu", "aarch64-linux-gnu", "armv6l-linux-gnueabihf", "armv7l-linux-gnueabihf", "powerpc64le-linux-gnu", "riscv64-linux-gnu", "i686-linux-musl", "x86_64-linux-musl", "aarch64-linux-musl", "armv6l-linux-musleabihf", "armv7l-linux-musleabihf", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd", "i686-w64-mingw32", "x86_64-w64-mingw32"]
+script = """export WGPU_NATIVE_VERSION=v29.0.1.1\ncd ${WORKSPACE}/srcdir/wgpu-native\nrmdir -v ffi/webgpu-headers\nmv -v ../webgpu-headers ffi/\n\n# `build.rs` runs `bindgen`, which `dlopen`s libclang. Build scripts are compiled\n# for the musl host, statically by default, and static musl can't `dlopen`.\n# So link host artifacts dynamically, against the rootfs musl (the one in the\n# toolchain sysroot is too old for the Rust standard library).\nmkdir -pv ${WORKSPACE}/host-libc\nln -sv /lib/libc.musl-x86_64.so.1 ${WORKSPACE}/host-libc/libc.so\ncat > ${WORKSPACE}/host-rustc-wrapper <<EOF\n#!/bin/bash\nrustc=\"\\$1\"; shift\nif [[ \" \\$* \" == *\" --target \"* || \" \\$* \" == *\" --target=\"* ]]; then\n    exec \"\\$rustc\" \"\\$@\"\nelse\n    exec \"\\$rustc\" \"\\$@\" -C target-feature=-crt-static -L native=${WORKSPACE}/host-libc\nfi\nEOF\nchmod -v +x ${WORKSPACE}/host-rustc-wrapper\nexport RUSTC_WRAPPER=${WORKSPACE}/host-rustc-wrapper\nexport LIBCLANG_PATH=/opt/${MACHTYPE}/lib\nexport BINDGEN_EXTRA_CLANG_ARGS=\"--sysroot=/opt/${target}/${target}/sys-root\"\n\n# `build.rs` passes `-isysroot $(xcrun --sdk macosx --show-sdk-path)` to clang, but\n# BinaryBuilder's `xcrun` prints `macosx` there instead of a path. Bindgen appends\n# the extra arguments, and the last `-isysroot` wins.\nif [[ \"${target}\" == *-apple-* ]]; then\n    export BINDGEN_EXTRA_CLANG_ARGS=\"${BINDGEN_EXTRA_CLANG_ARGS} -isysroot ${SDKROOT}\"\nfi\n\n# Needed to build a shared library on musl, https://github.com/rust-lang/cargo/issues/8607\nif [[ \"${target}\" == *-musl* ]]; then\n    export RUSTFLAGS=\"-C target-feature=-crt-static\"\nfi\n\ncargo build --release --locked\n\ninstall -Dvm 0644 ffi/webgpu-headers/webgpu.h ffi/wgpu.h -t ${includedir}/webgpu\ninstall -Dvm 0755 target/${rust_target}/release/*wgpu_native.${dlext} -t ${libdir}\ninstall_license LICENSE.APACHE LICENSE.MIT ffi/webgpu-headers/LICENSE\n"""
+toplevel_block = ""
+version = "v29.0.101"
+
+[build_options]
+compilers = "[:c, :rust]"
+compression_format = "\"gzip\""
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libwgpu_native", "wgpu_native"]
+type = "lib"
+variable_name = "libwgpu_native"
+
+[[sources]]
+hash = "6aed50955d934ac36049ba8d002034841633ae02"
+tag = "v29.0.1.1"
+type = "git"
+unpack_target = ""
+url = "https://github.com/gfx-rs/wgpu-native.git"
+[[sources]]
+hash = "673658bc2bd70ec39fc55ebe6bb0173cf6d0a603"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/webgpu-native/webgpu-headers.git"

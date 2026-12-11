@@ -1,0 +1,24 @@
+["29.0.101+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-11T02:34:08.000Z
+
+    [["29.0.101+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/e281d2e10d991bc5969422b1014a7ce1706d4824/W/wgpu_native/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/w/wgpu_native/build_tarballs.jl/e281d2e10d991bc5969422b1014a7ce1706d4824.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["29.0.101+0".artifact_metadata.sources]]
+        hash = "6aed50955d934ac36049ba8d002034841633ae02"
+        type = "git"
+        url = "https://github.com/gfx-rs/wgpu-native.git"
+
+            ["29.0.101+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/wgpu-native"
+            provenance = "git-tag"
+            version = "29.0.1.1"
+        [["29.0.101+0".artifact_metadata.sources]]
+        hash = "673658bc2bd70ec39fc55ebe6bb0173cf6d0a603"
+        type = "git"
+        url = "https://github.com/webgpu-native/webgpu-headers.git"

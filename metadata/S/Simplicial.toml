@@ -1,3 +1,7 @@
 ["0.1.1"]
 artifact_urls = []
 registered = 2021-05-03T22:08:20.000Z
+
+["0.4.0"]
+artifact_urls = ["https://github.com/nebneuron/Simplicial.jl/releases/download/oat-native-0.2.0/SimplicialOAT.v0.2.0.aarch64-linux-gnu.tar.gz", "https://github.com/nebneuron/Simplicial.jl/releases/download/oat-native-0.2.0/SimplicialOAT.v0.2.0.x86_64-linux-gnu.tar.gz", "https://github.com/nebneuron/Simplicial.jl/releases/download/oat-native-0.2.0/simplicial_oat-aarch64-macos.tar.gz", "https://github.com/nebneuron/Simplicial.jl/releases/download/oat-native-0.2.0/simplicial_oat-x86_64-macos.tar.gz"]
+registered = 2026-12-11T05:23:10.000Z

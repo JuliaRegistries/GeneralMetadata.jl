@@ -1,0 +1,239 @@
+["6.5.0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.aarch64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.aarch64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.armv6l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.armv6l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.armv7l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.armv7l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.i686-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.i686-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.i686-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.powerpc64le-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-apple-darwin14-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.aarch64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.aarch64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.armv6l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.armv6l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.armv7l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.armv7l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.i686-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.i686-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.i686-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.powerpc64le-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-apple-darwin14-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.aarch64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.aarch64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.armv6l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.armv6l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.armv7l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.armv7l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.i686-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.i686-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.i686-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.powerpc64le-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-apple-darwin14-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-w64-mingw32-libgfortran3.tar.gz"]
+registered = 2026-12-11T06:18:09.000Z
+
+    [["6.5.0".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/LibGFortran_jll.jl/1211b1b6a95755cdeba2ad86554584df8099ed06/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["6.5.0".artifact_metadata.sources]]
+        treehash = "7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/gcc/gcc-6.5.0/gcc-6.5.0.tar.xz"
+
+            ["6.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gcc"
+            provenance = "heuristic"
+            version = "6.5.0"
+        [["6.5.0".artifact_metadata.sources]]
+        treehash = "8c086182975f9d43dda7de913053a0b085f69ea4"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/mpfr/mpfr-3.1.4.tar.xz"
+
+            ["6.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mpfr"
+            provenance = "heuristic"
+            version = "3.1.4"
+        [["6.5.0".artifact_metadata.sources]]
+        treehash = "310d6f34171ad0bc9be53614925c3484f2cd6373"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/mpc/mpc-1.0.3.tar.gz"
+
+            ["6.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gnumpc"
+            provenance = "heuristic"
+            version = "1.0.3"
+        [["6.5.0".artifact_metadata.sources]]
+        treehash = "e909ff71ef43c2920d121174f1c6eede5e675bfa"
+        type = "archive"
+        url = "https://gcc.gnu.org/pub/gcc/infrastructure/isl-0.16.1.tar.bz2"
+
+            ["6.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/isl"
+            provenance = "heuristic"
+            version = "0.16.1"
+        [["6.5.0".artifact_metadata.sources]]
+        treehash = "722365600fa91e39f11ac8ca7cf7e5de555f60c6"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/gmp/gmp-6.1.0.tar.xz"
+
+            ["6.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gmp"
+            provenance = "heuristic"
+            version = "6.1.0"
+        [["6.5.0".artifact_metadata.sources]]
+        path = "G/GFortran/GFortran@6/bundled"
+        treehash = "d0368022c95873cacbe07dff94ef82c2e59f7826"
+        type = "directory"
+
+["6.5.1"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.aarch64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.aarch64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.armv6l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.armv6l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.armv7l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.armv7l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.i686-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.i686-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.i686-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.powerpc64le-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-apple-darwin14-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.aarch64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.aarch64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.armv6l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.armv6l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.armv7l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.armv7l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.i686-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.i686-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.i686-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.powerpc64le-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-apple-darwin14-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.aarch64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.aarch64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.armv6l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.armv6l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.armv7l-linux-gnueabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.armv7l-linux-musleabihf-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.i686-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.i686-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.i686-w64-mingw32-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.powerpc64le-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-apple-darwin14-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-linux-gnu-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-linux-musl-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-w64-mingw32-libgfortran3.tar.gz"]
+registered = 2026-12-11T06:35:51.000Z
+
+    [["6.5.1".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/LibGFortran_jll.jl/02e73b841cfe4af6c8119f58b07e1b1fa5a8069c/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["6.5.1".artifact_metadata.sources]]
+        treehash = "7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/gcc/gcc-6.5.0/gcc-6.5.0.tar.xz"
+
+            ["6.5.1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gcc"
+            provenance = "heuristic"
+            version = "6.5.0"
+        [["6.5.1".artifact_metadata.sources]]
+        treehash = "8c086182975f9d43dda7de913053a0b085f69ea4"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/mpfr/mpfr-3.1.4.tar.xz"
+
+            ["6.5.1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mpfr"
+            provenance = "heuristic"
+            version = "3.1.4"
+        [["6.5.1".artifact_metadata.sources]]
+        treehash = "310d6f34171ad0bc9be53614925c3484f2cd6373"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/mpc/mpc-1.0.3.tar.gz"
+
+            ["6.5.1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gnumpc"
+            provenance = "heuristic"
+            version = "1.0.3"
+        [["6.5.1".artifact_metadata.sources]]
+        treehash = "e909ff71ef43c2920d121174f1c6eede5e675bfa"
+        type = "archive"
+        url = "https://gcc.gnu.org/pub/gcc/infrastructure/isl-0.16.1.tar.bz2"
+
+            ["6.5.1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/isl"
+            provenance = "heuristic"
+            version = "0.16.1"
+        [["6.5.1".artifact_metadata.sources]]
+        treehash = "722365600fa91e39f11ac8ca7cf7e5de555f60c6"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/gmp/gmp-6.1.0.tar.xz"
+
+            ["6.5.1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gmp"
+            provenance = "heuristic"
+            version = "6.1.0"
+        [["6.5.1".artifact_metadata.sources]]
+        path = "G/GFortran/GFortran@6/bundled"
+        treehash = "d0368022c95873cacbe07dff94ef82c2e59f7826"
+        type = "directory"
+
+["7.5.0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.aarch64-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.aarch64-linux-musl-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.aarch64-unknown-freebsd14.1-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.armv6l-linux-gnueabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.armv6l-linux-musleabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.armv7l-linux-gnueabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.armv7l-linux-musleabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.i686-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.i686-linux-musl-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.i686-w64-mingw32-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.powerpc64le-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.riscv64-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.x86_64-apple-darwin14-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.x86_64-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.x86_64-linux-musl-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.x86_64-unknown-freebsd14.1-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-build_log.v7.5.0.x86_64-w64-mingw32-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.aarch64-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.aarch64-linux-musl-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.aarch64-unknown-freebsd14.1-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.armv6l-linux-gnueabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.armv6l-linux-musleabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.armv7l-linux-gnueabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.armv7l-linux-musleabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.i686-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.i686-linux-musl-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.i686-w64-mingw32-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.powerpc64le-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.riscv64-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.x86_64-apple-darwin14-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.x86_64-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.x86_64-linux-musl-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.x86_64-unknown-freebsd14.1-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran-extract_log.v7.5.0.x86_64-w64-mingw32-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.aarch64-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.aarch64-linux-musl-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.aarch64-unknown-freebsd14.1-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.armv6l-linux-gnueabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.armv6l-linux-musleabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.armv7l-linux-gnueabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.armv7l-linux-musleabihf-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.i686-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.i686-linux-musl-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.i686-w64-mingw32-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.powerpc64le-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.riscv64-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.x86_64-apple-darwin14-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.x86_64-linux-gnu-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.x86_64-linux-musl-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.x86_64-unknown-freebsd14.1-libgfortran4.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v7.5.0/LibGFortran.v7.5.0.x86_64-w64-mingw32-libgfortran4.tar.gz"]
+registered = 2026-12-11T06:35:51.000Z
+
+    [["7.5.0".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/LibGFortran_jll.jl/702ac97a7364f3c1bd9ad293c036e206c4e2fdd8/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["7.5.0".artifact_metadata.sources]]
+        treehash = "0d3031000f9c849cca410df719a0544281a3f609"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/gcc/gcc-7.5.0/gcc-7.5.0.tar.xz"
+
+            ["7.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gcc"
+            provenance = "heuristic"
+            version = "7.5.0"
+        [["7.5.0".artifact_metadata.sources]]
+        treehash = "c09ac7c1ace239f0eed385db2dd1d64a18b6736c"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/mpfr/mpfr-4.1.0.tar.xz"
+
+            ["7.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mpfr"
+            provenance = "heuristic"
+            version = "4.1.0"
+        [["7.5.0".artifact_metadata.sources]]
+        treehash = "0368784a00a0b6be2f3a6443059158097d3b6b7d"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/mpc/mpc-1.2.1.tar.gz"
+
+            ["7.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gnumpc"
+            provenance = "heuristic"
+            version = "1.2.1"
+        [["7.5.0".artifact_metadata.sources]]
+        treehash = "f8f09232805fd55a38f1a24d9a1f361d299541e6"
+        type = "archive"
+        url = "https://gcc.gnu.org/pub/gcc/infrastructure/isl-0.18.tar.bz2"
+
+            ["7.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/isl"
+            provenance = "repology-url"
+            version = "0.18"
+        [["7.5.0".artifact_metadata.sources]]
+        treehash = "b22c1e4e2413d9a0ec828a92c0b6efd29ecdafa5"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/gmp/gmp-6.2.1.tar.xz"
+
+            ["7.5.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gmp"
+            provenance = "repology-url"
+            version = "6.2.1"
+        [["7.5.0".artifact_metadata.sources]]
+        path = "G/GFortran/GFortran@7/bundled"
+        treehash = "17cc414235eb5c5056ce0430e5d76ed224459895"
+        type = "directory"
+
+["14.4.0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.aarch64-apple-darwin20-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.aarch64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.aarch64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.aarch64-unknown-freebsd14.1-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.armv6l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.armv6l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.armv7l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.armv7l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.i686-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.i686-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.i686-w64-mingw32-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.powerpc64le-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.riscv64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.x86_64-apple-darwin14-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.x86_64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.x86_64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.x86_64-unknown-freebsd14.1-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-build_log.v14.4.0.x86_64-w64-mingw32-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.aarch64-apple-darwin20-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.aarch64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.aarch64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.aarch64-unknown-freebsd14.1-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.armv6l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.armv6l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.armv7l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.armv7l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.i686-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.i686-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.i686-w64-mingw32-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.powerpc64le-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.riscv64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.x86_64-apple-darwin14-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.x86_64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.x86_64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.x86_64-unknown-freebsd14.1-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran-extract_log.v14.4.0.x86_64-w64-mingw32-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.aarch64-apple-darwin20-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.aarch64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.aarch64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.aarch64-unknown-freebsd14.1-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.armv6l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.armv6l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.armv7l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.armv7l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.i686-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.i686-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.i686-w64-mingw32-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.powerpc64le-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.riscv64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.x86_64-apple-darwin14-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.x86_64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.x86_64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.x86_64-unknown-freebsd14.1-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.0/LibGFortran.v14.4.0.x86_64-w64-mingw32-libgfortran5.tar.gz"]
+registered = 2026-12-11T06:35:52.000Z
+
+    [["14.4.0".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/LibGFortran_jll.jl/469f88e8ddb440a402fa6f3f1c8f8f8082a9080c/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["14.4.0".artifact_metadata.sources]]
+        treehash = "d5c051ef9b53ad7f0406b5e64ff7d97f2c390343"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz"
+
+            ["14.4.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gcc"
+            provenance = "repology-url"
+            version = "14.4.0"
+        [["14.4.0".artifact_metadata.sources]]
+        treehash = "c09ac7c1ace239f0eed385db2dd1d64a18b6736c"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/mpfr/mpfr-4.1.0.tar.xz"
+
+            ["14.4.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mpfr"
+            provenance = "heuristic"
+            version = "4.1.0"
+        [["14.4.0".artifact_metadata.sources]]
+        treehash = "0368784a00a0b6be2f3a6443059158097d3b6b7d"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/mpc/mpc-1.2.1.tar.gz"
+
+            ["14.4.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gnumpc"
+            provenance = "heuristic"
+            version = "1.2.1"
+        [["14.4.0".artifact_metadata.sources]]
+        treehash = "a1684fcd774f877bac6f8694f712180e19eca5b0"
+        type = "archive"
+        url = "https://gcc.gnu.org/pub/gcc/infrastructure/isl-0.24.tar.bz2"
+
+            ["14.4.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/isl"
+            provenance = "heuristic"
+            version = "0.24"
+        [["14.4.0".artifact_metadata.sources]]
+        treehash = "b22c1e4e2413d9a0ec828a92c0b6efd29ecdafa5"
+        type = "archive"
+        url = "https://mirrors.kernel.org/gnu/gmp/gmp-6.2.1.tar.xz"
+
+            ["14.4.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gmp"
+            provenance = "repology-url"
+            version = "6.2.1"
+        [["14.4.0".artifact_metadata.sources]]
+        path = "G/GFortran/GFortran@14/bundled"
+        treehash = "511bb335b55e16cf2fd7c34b3390a16bde41d8be"
+        type = "directory"
