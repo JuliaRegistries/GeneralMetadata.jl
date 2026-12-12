@@ -2342,7 +2342,8 @@ registered = 2026-12-05T10:24:33.000Z
 
             ["20.1.8+4".artifact_metadata.sources.upstream]
             project = "repology.org/project/llvm"
-            provenance = "repository"
+            provenance = "manual"
+            version = "20.1.8"
         [["20.1.8+4".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/5a2a5074751254c5c112f39dae167917622bb623/L/LLVM/LLVM_full_assert@20/bundled"
@@ -2883,7 +2884,8 @@ registered = 2026-12-08T11:09:39.000Z
 
             ["23.1.4+3".artifact_metadata.sources.upstream]
             project = "repology.org/project/llvm"
-            provenance = "repository"
+            provenance = "manual"
+            version = "23.1.4"
         [["23.1.4+3".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/82657d94837500d882d8c964b05b9eaa27a70ccc/L/LLVM/LLVM_full_assert@23/bundled"
