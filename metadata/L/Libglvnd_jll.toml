@@ -208,3 +208,27 @@ registered = 2025-04-19T09:21:12.000Z
         [["1.7.1+1".artifact_metadata.sources]]
         package = "Xorg_xorgproto_jll"
         type = "builddependency"
+
+["1.7.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Libglvnd_jll.jl/releases/download/Libglvnd-v1.7.2+0/Libglvnd.v1.7.2.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-12T15:37:37.000Z
+
+    [["1.7.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/a8d4a5cbc9ccb33bbb79a4e3e399a152b5d87187/L/Libglvnd/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libglvnd/build_tarballs.jl/a8d4a5cbc9ccb33bbb79a4e3e399a152b5d87187.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.7.2+0".artifact_metadata.sources]]
+        hash = "35e2829c5ade9191a27b11eb152c61ea7886fbb7b6ea76e46a88dd9dcc32b34a"
+        type = "archive"
+        url = "https://gitlab.freedesktop.org/glvnd/libglvnd/-/archive/v1.7.1/libglvnd-v1.7.1.tar.gz"
+
+            ["1.7.2+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/libglvnd"
+            provenance = "heuristic"
+            version = "1.7.1"
+        [["1.7.2+0".artifact_metadata.sources]]
+        package = "Xorg_xorgproto_jll"
+        type = "builddependency"
