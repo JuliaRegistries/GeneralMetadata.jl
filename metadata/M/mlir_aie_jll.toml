@@ -23,3 +23,30 @@ registered = 2026-07-21T20:03:25.000Z
             project = "repology.org/project/rocm-llvm"
             provenance = "git-tag"
             version = "7.14"
+
+["1.5.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/mlir_aie_jll.jl/releases/download/mlir_aie-v1.5.0+0/mlir_aie.v1.5.0.x86_64-linux-gnu-cxx11.tar.gz"]
+registered = 2026-12-11T23:17:14.000Z
+
+    [["1.5.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/988dd2687a482e5c98116e44d5c3d125a7848dcc/M/mlir_aie/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/m/mlir_aie/build_tarballs.jl/988dd2687a482e5c98116e44d5c3d125a7848dcc.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.5.0+0".artifact_metadata.sources]]
+        hash = "a08e3aba76a1232724acee81e4436e57110f695f"
+        type = "git"
+        url = "https://github.com/Xilinx/mlir-aie.git"
+        [["1.5.0+0".artifact_metadata.sources]]
+        hash = "22f299a62c1e91f23bef9aad84e4ff23ea5a393b"
+        type = "git"
+        url = "https://github.com/ROCm/llvm-project.git"
+
+            ["1.5.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/rocm-llvm"
+            provenance = "repository"
+        [["1.5.0+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/988dd2687a482e5c98116e44d5c3d125a7848dcc/M/mlir_aie/bundled"

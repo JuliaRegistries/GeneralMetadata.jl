@@ -183,3 +183,35 @@ registered = 2026-07-25T17:23:06.000Z
         [["2.26.0+1".artifact_metadata.sources]]
         package = "OpenCL_Headers_jll"
         type = "builddependency"
+
+["2.28.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/xrt_jll.jl/releases/download/xrt-v2.28.0+0/xrt.v2.28.0.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/xrt_jll.jl/releases/download/xrt-v2.28.0+0/xrt.v2.28.0.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-11T21:28:36.000Z
+
+    [["2.28.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/52aae43040325800c9e5ecbc60a5cb07566e6bac/X/xrt/xrt@2.28/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/x/xrt/xrt@2.28/build_tarballs.jl/52aae43040325800c9e5ecbc60a5cb07566e6bac.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2.28.0+0".artifact_metadata.sources]]
+        hash = "157ff0a5e0904bc78fbebc210d368782a968bc89"
+        type = "git"
+        url = "https://github.com/Xilinx/XRT.git"
+        [["2.28.0+0".artifact_metadata.sources]]
+        hash = "92eef497bf6fefe93926adffa130db1cd001f88d"
+        type = "git"
+        url = "https://github.com/amd/xdna-driver.git"
+        [["2.28.0+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/52aae43040325800c9e5ecbc60a5cb07566e6bac/X/xrt/xrt@2.28/bundled"
+        [["2.28.0+0".artifact_metadata.sources]]
+        package = "boost_jll"
+        type = "builddependency"
+        [["2.28.0+0".artifact_metadata.sources]]
+        package = "ELFIO_jll"
+        type = "builddependency"
+        [["2.28.0+0".artifact_metadata.sources]]
+        package = "OpenCL_Headers_jll"
+        type = "builddependency"
