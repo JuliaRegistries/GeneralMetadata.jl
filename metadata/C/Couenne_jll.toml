@@ -56,3 +56,22 @@ registered = 2025-09-24T04:24:57.000Z
         [["0.500.802+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/056c7be0b102fe81087b902e5303ac7cb1b745d6/C/Coin-OR/Couenne/bundled"
+
+["0.500.803+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Couenne_jll.jl/releases/download/Couenne-v0.500.803+0/Couenne.v0.500.803.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-13T00:11:19.000Z
+
+    [["0.500.803+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/6809da72723be11e174ee90be91d422b2cb0b503/C/Coin-OR/Couenne/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/coin-or/couenne/build_tarballs.jl/6809da72723be11e174ee90be91d422b2cb0b503.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.500.803+0".artifact_metadata.sources]]
+        hash = "7154f7a9b3cd84be378d02b483d090b76fc79ce8"
+        type = "git"
+        url = "https://github.com/coin-or/Couenne.git"
+        [["0.500.803+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/6809da72723be11e174ee90be91d422b2cb0b503/C/Coin-OR/Couenne/bundled"

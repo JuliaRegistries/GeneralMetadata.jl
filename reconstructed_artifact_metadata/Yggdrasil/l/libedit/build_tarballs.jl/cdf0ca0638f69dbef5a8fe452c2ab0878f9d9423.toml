@@ -1,0 +1,37 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "libedit"
+platforms = ["i686-linux-gnu", "x86_64-linux-gnu", "aarch64-linux-gnu", "armv6l-linux-gnueabihf", "armv7l-linux-gnueabihf", "powerpc64le-linux-gnu", "riscv64-linux-gnu", "i686-linux-musl", "x86_64-linux-musl", "aarch64-linux-musl", "armv6l-linux-musleabihf", "armv7l-linux-musleabihf", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd"]
+script = """cd ${WORKSPACE}/srcdir/libedit-*/\n# Ncurses_jll has its headers in a subdirectory, and they include each other from above it\nexport CPPFLAGS=\"-I${includedir} -I${includedir}/ncursesw\"\n./configure --prefix=${prefix} --build=${MACHTYPE} --host=${target} \\\n    --disable-static \\\n    --disable-examples\nmake -j${nproc}\nmake install\ninstall_license COPYING\n"""
+toplevel_block = ""
+version = "v3.1.20260512"
+
+[build_options]
+compression_format = "\"gzip\""
+
+[[dependencies]]
+build_version = "6.5.1"
+compat = "6.5.1"
+name = "Ncurses_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libedit"]
+type = "lib"
+variable_name = "libedit"
+
+[[sources]]
+hash = "432d5e7ea8b0116dd39f2eca7bc11d0eed77faa6b77ea526ace89907c23ea4a0"
+type = "archive"
+unpack_target = ""
+url = "https://thrysoee.dk/editline/libedit-20260512-3.1.tar.gz"

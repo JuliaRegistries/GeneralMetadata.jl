@@ -1,0 +1,20 @@
+["3.1.20260512+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/libedit_jll.jl/releases/download/libedit-v3.1.20260512+0/libedit.v3.1.20260512.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-12T18:48:48.000Z
+
+    [["3.1.20260512+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/cdf0ca0638f69dbef5a8fe452c2ab0878f9d9423/L/libedit/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libedit/build_tarballs.jl/cdf0ca0638f69dbef5a8fe452c2ab0878f9d9423.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["3.1.20260512+0".artifact_metadata.sources]]
+        hash = "432d5e7ea8b0116dd39f2eca7bc11d0eed77faa6b77ea526ace89907c23ea4a0"
+        type = "archive"
+        url = "https://thrysoee.dk/editline/libedit-20260512-3.1.tar.gz"
+
+            ["3.1.20260512+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/libedit"
+            provenance = "repology-url"
+            version = "20260512-3.1"
