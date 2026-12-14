@@ -121,3 +121,15 @@ registered = 2026-10-20T08:11:52.000Z
 ["3.8.2"]
 artifact_urls = []
 registered = 2026-11-04T12:35:42.000Z
+
+["3.9.0"]
+artifact_urls = []
+registered = 2026-12-13T17:36:03.000Z
+
+["3.10.0"]
+artifact_urls = []
+registered = 2026-12-13T20:56:11.000Z
+
+["3.10.1"]
+artifact_urls = []
+registered = 2026-12-13T22:02:52.000Z
