@@ -1205,3 +1205,69 @@ registered = 2026-10-11T11:39:28.000Z
             project = "repology.org/project/cutensor"
             provenance = "url-pattern"
             version = "2.8.1.0"
+
+["2.9.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.aarch64-linux-gnu-cuda+13.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.x86_64-linux-gnu-cuda+12.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.x86_64-linux-gnu-cuda+13.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.x86_64-w64-mingw32-cuda+12.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.x86_64-w64-mingw32-cuda+13.0.tar.gz"]
+registered = 2026-12-14T07:20:49.000Z
+
+    [["2.9.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/999546bd16f48387e49e4a45dbf54588872f8329/C/CUDA/CUTENSOR/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/cuda/cutensor/build_tarballs.jl/999546bd16f48387e49e4a45dbf54588872f8329.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2.9.0+0".artifact_metadata.sources]]
+        hash = "f2beabafdbc4e7a62d5aeaad959224d26c410d4c43ddc85c08dbaeac3e4437b7"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/linux-x86_64/libcutensor-linux-x86_64-2.9.0.5_cuda12-archive.tar.xz"
+
+            ["2.9.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/cutensor"
+            provenance = "url-pattern"
+            version = "2.9.0.5"
+        [["2.9.0+0".artifact_metadata.sources]]
+        hash = "ae2d91ac86092a4f12414de5acbf662d850a1cfed6a478ed00ac4a32b682bf3c"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/linux-sbsa/libcutensor-linux-sbsa-2.9.0.5_cuda12-archive.tar.xz"
+
+            ["2.9.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/cutensor"
+            provenance = "url-pattern"
+            version = "2.9.0.5"
+        [["2.9.0+0".artifact_metadata.sources]]
+        hash = "e5a5c2d72b81b1fcb8dbf6ea88e67fad5234b7233c99bd7028df444a1ee47f0d"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/windows-x86_64/libcutensor-windows-x86_64-2.9.0.5_cuda12-archive.zip"
+
+            ["2.9.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/cutensor"
+            provenance = "url-pattern"
+            version = "2.9.0.5"
+        [["2.9.0+0".artifact_metadata.sources]]
+        hash = "599abc0813f6df370142afab548bb221700b5556af43a5acaca54a7a6e9fcde3"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/linux-x86_64/libcutensor-linux-x86_64-2.9.0.5_cuda13-archive.tar.xz"
+
+            ["2.9.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/cutensor"
+            provenance = "url-pattern"
+            version = "2.9.0.5"
+        [["2.9.0+0".artifact_metadata.sources]]
+        hash = "91c8931e6cc4caf0990f5f7a91fd50277bafa5288463074376c05eaa78622e48"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/linux-sbsa/libcutensor-linux-sbsa-2.9.0.5_cuda13-archive.tar.xz"
+
+            ["2.9.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/cutensor"
+            provenance = "url-pattern"
+            version = "2.9.0.5"
+        [["2.9.0+0".artifact_metadata.sources]]
+        hash = "583e235bda685445556ef567d6fead2ea8ce39d0629f3cdb0db3ccd40a39d49d"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/windows-x86_64/libcutensor-windows-x86_64-2.9.0.5_cuda13-archive.zip"
+
+            ["2.9.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/cutensor"
+            provenance = "url-pattern"
+            version = "2.9.0.5"

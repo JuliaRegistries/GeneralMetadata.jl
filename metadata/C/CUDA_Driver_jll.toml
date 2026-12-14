@@ -1464,3 +1464,34 @@ registered = 2026-12-11T12:14:05.000Z
         hash = "c03fe18b9d23881f068ac97b45001a47778f83d2361728427a3f92b551b1c898"
         type = "archive"
         url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_compat/linux-aarch64/cuda_compat-linux-aarch64-12.9.40580548-archive.tar.xz"
+
+["13.5.1+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/CUDA_Driver_jll.jl/releases/download/CUDA_Driver-v13.5.1+0/CUDA_Driver.v13.5.1.aarch64-linux-gnu-tegra+35.tar.gz", "https://github.com/JuliaBinaryWrappers/CUDA_Driver_jll.jl/releases/download/CUDA_Driver-v13.5.1+0/CUDA_Driver.v13.5.1.aarch64-linux-gnu-tegra+36.tar.gz", "https://github.com/JuliaBinaryWrappers/CUDA_Driver_jll.jl/releases/download/CUDA_Driver-v13.5.1+0/CUDA_Driver.v13.5.1.aarch64-linux-gnu-tegra+none.tar.gz", "https://github.com/JuliaBinaryWrappers/CUDA_Driver_jll.jl/releases/download/CUDA_Driver-v13.5.1+0/CUDA_Driver.v13.5.1.x86_64-linux-gnu-tegra+none.tar.gz"]
+registered = 2026-12-14T07:04:17.000Z
+
+    [["13.5.1+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/c02845651d25df5071c5a63b3da0d46396602b32/C/CUDA/CUDA_Driver/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/cuda/cuda_driver/build_tarballs.jl/c02845651d25df5071c5a63b3da0d46396602b32.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "103b8788dced53b16701fd10b2037ac9fa4c6de3a6e672dc95ee731f55d45a07"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/nvidia-driver/redist/cuda_compat/linux-x86_64/cuda_compat-linux-x86_64-620.70.10_cuda13.5-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/c02845651d25df5071c5a63b3da0d46396602b32/C/CUDA/CUDA_Driver/src"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "7cb88c8a2db8a7394efe612f06c60f828dd6d2e93106de1a4268a74c92187d2b"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/nvidia-driver/redist/cuda_compat/linux-sbsa/cuda_compat-linux-sbsa-620.70.10_cuda13.5-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "fd59f6c5f6c670a62b7bac75d74db29a26f3e3703f0e5035cf30f7b6cfd5a74d"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_compat/linux-aarch64/cuda_compat-linux-aarch64-12.2.34086590-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "c03fe18b9d23881f068ac97b45001a47778f83d2361728427a3f92b551b1c898"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_compat/linux-aarch64/cuda_compat-linux-aarch64-12.9.40580548-archive.tar.xz"

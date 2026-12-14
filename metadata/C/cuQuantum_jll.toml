@@ -531,3 +531,31 @@ registered = 2026-09-22T15:54:20.000Z
         hash = "5698f5a97572e35653d55d87fc15428ea4a10911e711b82e0d5162efc152db67"
         type = "archive"
         url = "https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-sbsa/cuquantum-linux-sbsa-26.09.0.8_cuda13-archive.tar.xz"
+
+["26.11.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.11.0+0/cuQuantum.v26.11.0.aarch64-linux-gnu-cuda+13.0.tar.gz", "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.11.0+0/cuQuantum.v26.11.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz", "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.11.0+0/cuQuantum.v26.11.0.x86_64-linux-gnu-cuda+13.0.tar.gz", "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.11.0+0/cuQuantum.v26.11.0.x86_64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"]
+registered = 2026-12-14T07:04:33.000Z
+
+    [["26.11.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/6ab3ad1a3349f27aee87e9e92fdbac9fbe6a6e81/C/CUDA/cuQuantum/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/cuda/cuquantum/build_tarballs.jl/6ab3ad1a3349f27aee87e9e92fdbac9fbe6a6e81.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["26.11.0+0".artifact_metadata.sources]]
+        hash = "adcbdc26e6407d799e484a0a6690bf6835737df41a9a8fd5e6d58dda970903a1"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-x86_64/cuquantum-linux-x86_64-26.11.0.4_cuda12-archive.tar.xz"
+        [["26.11.0+0".artifact_metadata.sources]]
+        hash = "c7bc76516898188bb1867669b50fee9cff674c6ec324551d14fec654665c4193"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-sbsa/cuquantum-linux-sbsa-26.11.0.4_cuda12-archive.tar.xz"
+        [["26.11.0+0".artifact_metadata.sources]]
+        hash = "ba3fad12993c9dc2725b41b10d9794885920e520c8486564ffe664423e1c7256"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-x86_64/cuquantum-linux-x86_64-26.11.0.4_cuda13-archive.tar.xz"
+        [["26.11.0+0".artifact_metadata.sources]]
+        hash = "be1a540fd0870ea3bc7e8f69f6f35d0cf404c8ae4c6cc67211504ae2e930c0f6"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-sbsa/cuquantum-linux-sbsa-26.11.0.4_cuda13-archive.tar.xz"

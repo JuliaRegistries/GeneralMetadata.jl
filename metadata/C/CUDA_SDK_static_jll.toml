@@ -17308,3 +17308,267 @@ registered = 2026-11-05T08:41:45.000Z
         hash = "33b31a28db58aff9bd0a60a53e8424086b65da0684dade8f3c81ff2ff6f6a563"
         type = "archive"
         url = "https://developer.download.nvidia.com/compute/cuda/redist/cccl/windows-x86_64/cccl-windows-x86_64-13.3.5.0.6-archive.zip"
+
+["13.5.1+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/CUDA_SDK_static_jll.jl/releases/download/CUDA_SDK_static-v13.5.1+0/CUDA_SDK_static.v13.5.1.aarch64-linux-gnu.tar.xz", "https://github.com/JuliaBinaryWrappers/CUDA_SDK_static_jll.jl/releases/download/CUDA_SDK_static-v13.5.1+0/CUDA_SDK_static.v13.5.1.x86_64-linux-gnu.tar.xz", "https://github.com/JuliaBinaryWrappers/CUDA_SDK_static_jll.jl/releases/download/CUDA_SDK_static-v13.5.1+0/CUDA_SDK_static.v13.5.1.x86_64-w64-mingw32.tar.xz"]
+registered = 2026-12-14T07:21:53.000Z
+
+    [["13.5.1+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/cf8b414f2cd9eaa2a657fe027f4775bd6a8180e0/C/CUDA/CUDA_SDK_static@13.5/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/cuda/cuda_sdk_static@13.5/build_tarballs.jl/cf8b414f2cd9eaa2a657fe027f4775bd6a8180e0.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "f1d6e5fa74d91c7c18ebeeb13d0067530ad288b6b173b643167a97b8870a3826"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cudart/linux-x86_64/cuda_cudart-linux-x86_64-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "f99aec216ff53cf22a0bee107dc990589274f5c315fd99e79ac8d72967bf0a7b"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cuobjdump/linux-x86_64/cuda_cuobjdump-linux-x86_64-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "3687e304bc656c7e0217caa3fa4cefd2c7f8ad11cb37132f7419ecbadba56baa"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cupti/linux-x86_64/cuda_cupti-linux-x86_64-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "76d11137cd996c32fbc81e6100625767101d6134a7f0a8d53ed6cbe8cb92b98d"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvcc/linux-x86_64/cuda_nvcc-linux-x86_64-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "109cec9ca8341cccfab4c02310bcc5dd715a7f397dd37ab8c90bbef01f01231b"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvdisasm/linux-x86_64/cuda_nvdisasm-linux-x86_64-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "a96426198501cf22fb63b84a689cc6cfbd906fb6b869dfcfdab309201bb8c7df"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvml_dev/linux-x86_64/cuda_nvml_dev-linux-x86_64-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "2449943a952e81266ac6ff8bedea64b6dc44446a3ef85bea54eebafc343c69e1"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvprune/linux-x86_64/cuda_nvprune-linux-x86_64-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "cbca98465aca0b57ff78c9c0020143dea77aa49d948f889a7bc5917470e65613"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvrtc/linux-x86_64/cuda_nvrtc-linux-x86_64-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "4309177d99a9a925e7b759a2f17b965e701c44c249f2a48b3bdebac416f143b1"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_sanitizer_api/linux-x86_64/cuda_sanitizer_api-linux-x86_64-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "ac479efa183ae2e7913b4fe13299ad5c093613b525f88e55433d9c7ffda04ed1"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcublas/linux-x86_64/libcublas-linux-x86_64-13.11.0.59-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "62ae0032784ab7f9288269ad6816952660c1ebd4374191df7286e0d20277efa4"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcufft/linux-x86_64/libcufft-linux-x86_64-12.5.0.65-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "a0032471a9f3ea7b8c04b29c4666fb0e6c4139198334c5ba15943a86806d15cc"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcurand/linux-x86_64/libcurand-linux-x86_64-10.4.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "6d082851398f05b23c79f40eb43135e23e2bc324ccd9751d9880108294af7623"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcusolver/linux-x86_64/libcusolver-linux-x86_64-12.4.2.4-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "fca039044840c759a22aa4b29dc8dcf090d32f626cfc4afdd2454b2d0d43fe9d"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcusparse/linux-x86_64/libcusparse-linux-x86_64-12.9.8.2-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "a9b1418ac1fcabaa8b7baa613b9dc2b788e140d55b3cff5d8ac57d5bbfe8cfb3"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnpp/linux-x86_64/libnpp-linux-x86_64-13.3.0.6-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "a3f464af85361933d7aabf83eb6852c5c8e5849d999b22ff72b61b50b8e03527"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_profiler_api/linux-x86_64/cuda_profiler_api-linux-x86_64-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "a1e42017fcf530e351613c1a736e0e439685dd0dfb5731e19882cf428640d3f0"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnvjitlink/linux-x86_64/libnvjitlink-linux-x86_64-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "88277e2bfbb3ef1e58c841c376d395bae62d33037053a524a7d3a8914a71d6e7"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnvjpeg/linux-x86_64/libnvjpeg-linux-x86_64-13.3.3.94-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "4112b29757a19e88b2a3e580575f067b16e2699d331b4323967ee1951bc7be5c"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_crt/linux-x86_64/cuda_crt-linux-x86_64-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "00f710d7596767458b8fb40ed184d7649ec6861e88666cd96288b5daa46ec130"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnvvm/linux-x86_64/libnvvm-linux-x86_64-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "5139f641e72df6b0c64ee9e68cabaeafa9a5e36a4b1f7d370a1dc0dac62dd72f"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cccl/linux-x86_64/cccl-linux-x86_64-13.3.5.0.6-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "42f1947f492108f78810b4e8c02cab1325724f5739218f2f5406f0a036992c88"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cudart/linux-sbsa/cuda_cudart-linux-sbsa-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "c4434b280912e8a7e921acce67d2808e3afe37e5f641844c96fd1e9a90726ba2"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cuobjdump/linux-sbsa/cuda_cuobjdump-linux-sbsa-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "a666212fcbcaaed5e1b5e6b35b3bd811f56697dfb48c561ce1e6b736a03b3a3b"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cupti/linux-sbsa/cuda_cupti-linux-sbsa-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "604d9e5eaaa0b6e299a7a34ea7ab12ef96a13d93ad0328c4c1c40d8457a04028"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvcc/linux-sbsa/cuda_nvcc-linux-sbsa-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "6c080df93455076dce3394b80db27082519d7c53e8cd6c524795fb5dba83db7e"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvdisasm/linux-sbsa/cuda_nvdisasm-linux-sbsa-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "f503d225f3971549488e4d921ad66e17cd86bbbcae47020e54ae50ef70f8de09"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvml_dev/linux-sbsa/cuda_nvml_dev-linux-sbsa-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "ed2ca27421d844a713b5cc491ac1bab53a8b18346a308551f355f7fcee3351e8"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvprune/linux-sbsa/cuda_nvprune-linux-sbsa-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "fb994c69edaf5748103899a97ba2fe88fad80be36c379963b09d860514deca9b"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvrtc/linux-sbsa/cuda_nvrtc-linux-sbsa-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "ec739f33663bad96bb8d5cdf2c2473b32ffb2ab314b7b440fcdc09d33f9609c8"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_sanitizer_api/linux-sbsa/cuda_sanitizer_api-linux-sbsa-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "098ae392605094a4eefef012fe39b1dabdb8df9e92639e1d997c946d6f1b3d20"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcublas/linux-sbsa/libcublas-linux-sbsa-13.11.0.59-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "c04fe9d3b8f69e350c8312f49ddf113e256420a0c21ceb42bb31217d45b8a905"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcufft/linux-sbsa/libcufft-linux-sbsa-12.5.0.65-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "1a06c1aee1ea6421698917274337a2819eb61c567cf646088464891bea3e872b"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcurand/linux-sbsa/libcurand-linux-sbsa-10.4.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "973e0a1bbfec60d8d9b3baacdb1ced037591dc308622242de04f201fd32486fd"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcusolver/linux-sbsa/libcusolver-linux-sbsa-12.4.2.4-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "3cbba11987d05c3ba9fed2d1d924a1e6c4ff5de4ae6228a331f4c2ce1af565a4"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcusparse/linux-sbsa/libcusparse-linux-sbsa-12.9.8.2-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "f830e440a4a419277112048e23dac4c9644ba52b023d6138da9a61a85986ecde"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnpp/linux-sbsa/libnpp-linux-sbsa-13.3.0.6-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "ae4a1508b5910e0f5be24b545d4302105d9db15d0a8e848a666efd6e448bd3c2"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_profiler_api/linux-sbsa/cuda_profiler_api-linux-sbsa-13.5.76-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "b579a1ffe53b7d948d5466789dd871f57085aec985c5af04e65710e379e865f9"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnvjitlink/linux-sbsa/libnvjitlink-linux-sbsa-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "7a8508d96257a3e4ce4c35a815137c2865f087397196b51d0d8cf49627115204"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnvjpeg/linux-sbsa/libnvjpeg-linux-sbsa-13.3.3.94-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "8fbdf0f620f8a899afb39f4b6f246f4c27e68cdf1c6658fade3e019fe29ffb82"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_crt/linux-sbsa/cuda_crt-linux-sbsa-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "57c0e48c681259a15d28dbb9c7693e5ffa119f3e19db1eb590f1a9c2e2bf0fac"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnvvm/linux-sbsa/libnvvm-linux-sbsa-13.5.79-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "c308969d8ad6de704c3f8be9ccf5ff2c9b40dd6e23b43b6e4057d255779d5ada"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cccl/linux-sbsa/cccl-linux-sbsa-13.3.5.0.6-archive.tar.xz"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "63e35198e7eb0a07d109dd57806eeadc35df4234b18a0005e95243268a6309fa"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cudart/windows-x86_64/cuda_cudart-windows-x86_64-13.5.76-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "e12226a285f4bdab436b2cb2b127716bf5c5ab901a4f7ee6ea6bf6314484050c"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cuobjdump/windows-x86_64/cuda_cuobjdump-windows-x86_64-13.5.76-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "0dfacffb56eb44a316f9ca30c78a7d018806e19f356f8f4940ba867cb586eea8"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_cupti/windows-x86_64/cuda_cupti-windows-x86_64-13.5.76-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "e65a7099659847ab60ab585a476a9650de67b5a62db1c54a29e628f171073090"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvcc/windows-x86_64/cuda_nvcc-windows-x86_64-13.5.79-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "2f9f13a7aaf49fd25ad6e803adce34d7adb1a938f7518b73e97d01e231f617ea"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvdisasm/windows-x86_64/cuda_nvdisasm-windows-x86_64-13.5.76-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "e140976f60cb702418db9a878b3b1d0d89dd04ccb554e5408fe3c3f58e499381"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvml_dev/windows-x86_64/cuda_nvml_dev-windows-x86_64-13.5.79-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "99c962562e2a3c758f591655a75c0d4d36355f326ef456be6f564df93cc0410c"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvprune/windows-x86_64/cuda_nvprune-windows-x86_64-13.5.76-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "0cba2291b38b84a7ef9b848ef55a31505694ad5df34391867cd5105d50c0c910"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_nvrtc/windows-x86_64/cuda_nvrtc-windows-x86_64-13.5.79-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "6736a055d22dbfd5df6f922443e8f037fa01fe9929730ecff103ab3b6f6c3f4f"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_sanitizer_api/windows-x86_64/cuda_sanitizer_api-windows-x86_64-13.5.76-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "4519f1f5e6db7659b2b586cdfbdffa27a1f67366b47f62adbf31a41b8c088ee8"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcublas/windows-x86_64/libcublas-windows-x86_64-13.11.0.59-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "473c90ed27ae6602731632e68074c5ed46c45bdc714fb8636686d0385e69f5f9"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcufft/windows-x86_64/libcufft-windows-x86_64-12.5.0.65-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "6c5bc46f237bc05386e620c6db850ddf6abc01e53fe4a8a381508401e1fd3284"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcurand/windows-x86_64/libcurand-windows-x86_64-10.4.5.76-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "9c0b22ab5dc3ab37162267a637ceb27b9664840e297d7994c2d0365ebd2d1ae3"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcusolver/windows-x86_64/libcusolver-windows-x86_64-12.4.2.4-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "1ddb0a8e2ed990f5e23efff70f780f04a1da833c3db5d276092ce7a5b70860c3"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libcusparse/windows-x86_64/libcusparse-windows-x86_64-12.9.8.2-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "aa1ef831135c98d2c3f643788f8cff7441baae7075fb8b2127f836dcd4819865"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnpp/windows-x86_64/libnpp-windows-x86_64-13.3.0.6-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "c7eeb37aa10774bc47806fc9f269e3791bda0c633d8698d0c802e423ac40c87e"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_profiler_api/windows-x86_64/cuda_profiler_api-windows-x86_64-13.5.76-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "2a729f00bcee33e10ed0951d27a1d3da93fab573d3b4a292f8b8fed9628546e2"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnvjitlink/windows-x86_64/libnvjitlink-windows-x86_64-13.5.79-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "425af407073779ba54c30fcd38cc83893da3defe3a5972982647d966aedd9092"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnvjpeg/windows-x86_64/libnvjpeg-windows-x86_64-13.3.3.94-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "e4e5bd6e8cdacc935e85c82c26fca462cbfdd13eb73b6b4928e96c3f1cadcde9"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cuda_crt/windows-x86_64/cuda_crt-windows-x86_64-13.5.79-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "b2181535fdbcb91887c3aa12db7d4decbc851b0d0d400b83994dc5dc036fc74b"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/libnvvm/windows-x86_64/libnvvm-windows-x86_64-13.5.79-archive.zip"
+        [["13.5.1+0".artifact_metadata.sources]]
+        hash = "33b31a28db58aff9bd0a60a53e8424086b65da0684dade8f3c81ff2ff6f6a563"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cuda/redist/cccl/windows-x86_64/cccl-windows-x86_64-13.3.5.0.6-archive.zip"

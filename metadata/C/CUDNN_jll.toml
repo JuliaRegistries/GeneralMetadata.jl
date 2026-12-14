@@ -1804,3 +1804,48 @@ registered = 2026-11-05T08:54:07.000Z
         hash = "b1da81fc9b1e6196205a13ca59cba7b3a321d907c03e90a19d9665867d762137"
         type = "archive"
         url = "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.28.0.42_cuda13-archive.zip"
+
+["9.29.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.29.0+0/CUDNN.v9.29.0.aarch64-linux-gnu-cuda+13.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.29.0+0/CUDNN.v9.29.0.aarch64-linux-gnu-cuda_platform+jetson-cuda+12.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.29.0+0/CUDNN.v9.29.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.29.0+0/CUDNN.v9.29.0.x86_64-linux-gnu-cuda+12.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.29.0+0/CUDNN.v9.29.0.x86_64-linux-gnu-cuda+13.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.29.0+0/CUDNN.v9.29.0.x86_64-w64-mingw32-cuda+12.0.tar.gz", "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.29.0+0/CUDNN.v9.29.0.x86_64-w64-mingw32-cuda+13.0.tar.gz"]
+registered = 2026-12-14T07:21:06.000Z
+
+    [["9.29.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/cc1bfbdf8e4a94d5e8c6b94161a31135f2d947bb/C/CUDA/CUDNN@9/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/cuda/cudnn@9/build_tarballs.jl/cc1bfbdf8e4a94d5e8c6b94161a31135f2d947bb.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["9.29.0+0".artifact_metadata.sources]]
+        hash = "d941ed10c4e61ad05e6d13d6047bb5bba5d2be0d2385acc38bf238ae870f3226"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-x86_64/cudnn-linux-x86_64-9.29.0.40_cuda12-archive.tar.xz"
+
+            ["9.29.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/cudnn"
+            provenance = "heuristic"
+            version = "9.29.0.40"
+        [["9.29.0+0".artifact_metadata.sources]]
+        hash = "2f1c76f71cc8b161e1d4cc39aa50a191cdf07d666b154d330efeeb91631aa744"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-sbsa/cudnn-linux-sbsa-9.29.0.40_cuda12-archive.tar.xz"
+        [["9.29.0+0".artifact_metadata.sources]]
+        hash = "f7329baaed1fcbd950ac3375574c0ce6c540d71abe7895073920a0517b6c7e2d"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.29.0.40_cuda12-archive.zip"
+        [["9.29.0+0".artifact_metadata.sources]]
+        hash = "fd324c6923aa4f45a60413665e0b68bb34a7779d0861849e02d2711ff8efb9a4"
+        type = "archive"
+        url = "http://www.winimage.com/zLibDll/zlib123dllx64.zip"
+        [["9.29.0+0".artifact_metadata.sources]]
+        hash = "2d3bd3b2a0eea4ac499f6c42004d14c38bb485bb771f7df1c445baf0352cb9c6"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-x86_64/cudnn-linux-x86_64-9.29.0.40_cuda13-archive.tar.xz"
+        [["9.29.0+0".artifact_metadata.sources]]
+        hash = "1898267b3cd5e8349d2c6b078348c5eba8c99c1b954c14ac2abe2304bf038518"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-sbsa/cudnn-linux-sbsa-9.29.0.40_cuda13-archive.tar.xz"
+        [["9.29.0+0".artifact_metadata.sources]]
+        hash = "45ef0ef560be027d3d3febacf6c1025a055766ff029f585bdd80481ec6078e3a"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.29.0.40_cuda13-archive.zip"

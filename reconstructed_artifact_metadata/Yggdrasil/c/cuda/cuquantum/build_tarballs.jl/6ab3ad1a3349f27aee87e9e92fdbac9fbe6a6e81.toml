@@ -1,0 +1,89 @@
+augment_platform_block = """using Base.BinaryPlatforms\n\ntry\n    using CUDA_Runtime_jll\ncatch\n    # during initial package installation, CUDA_Runtime_jll may not be available.\nend\n\n# every other tag that artifacts are selected on must be set before calling this\nfunction augment_cuda_tag!(platform::Platform)\n    if @isdefined(CUDA_Runtime_jll) && isdefined(CUDA_Runtime_jll, :augment_dependent!)\n        # both Pkg and the JLL module include this file from the JLL's `.pkg` directory\n        artifacts_toml = joinpath(@__DIR__, \"..\", \"Artifacts.toml\")\n        CUDA_Runtime_jll.augment_dependent!(platform, artifacts_toml)\n    elseif !haskey(platform, \"cuda\")\n        # CUDA_Runtime_jll is missing during initial installation, or briefly older than\n        # our compat bound while Pkg changes the environment. select the CPU build, if\n        # any; without the tag, Pkg would select any build.\n        platform[\"cuda\"] = \"none\"\n    end\n    return platform\nend\n\nfunction augment_platform!(platform::Platform)\n    augment_cuda_tag!(platform)\nend"""
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = true
+name = "cuQuantum"
+platforms = ["x86_64-linux-gnu-cuda_platform+sbsa-cuda+12.0", "aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0", "x86_64-linux-gnu-cuda+13.0", "aarch64-linux-gnu-cuda+13.0"]
+script = """mkdir -p ${libdir} ${prefix}/include\n\ncd ${WORKSPACE}/srcdir/cuquantum-*\ninstall_license LICENSE\n\nmv lib/*.so* ${libdir}\nmv include/* ${prefix}/include\n"""
+toplevel_block = ""
+version = "v26.11.0"
+
+[build_options]
+compression_format = "\"gzip\""
+dont_dlopen = "true"
+
+[[dependencies]]
+compat = "0.26.1 - 0"
+name = "CUDA_Runtime_jll"
+platforms = ["any"]
+top_level = false
+type = "runtimedependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = "2.8.1"
+name = "CUTENSOR_jll"
+platforms = ["any"]
+top_level = false
+type = "runtimedependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libcustatevec"]
+type = "lib"
+variable_name = "libcustatevec"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libcutensornet"]
+type = "lib"
+variable_name = "libcutensornet"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libcudensitymat"]
+type = "lib"
+variable_name = "libcudensitymat"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libcupauliprop"]
+type = "lib"
+variable_name = "libcupauliprop"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libcustabilizer"]
+type = "lib"
+variable_name = "libcustabilizer"
+
+[[sources]]
+hash = "adcbdc26e6407d799e484a0a6690bf6835737df41a9a8fd5e6d58dda970903a1"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-x86_64/cuquantum-linux-x86_64-26.11.0.4_cuda12-archive.tar.xz"
+[[sources]]
+hash = "c7bc76516898188bb1867669b50fee9cff674c6ec324551d14fec654665c4193"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-sbsa/cuquantum-linux-sbsa-26.11.0.4_cuda12-archive.tar.xz"
+[[sources]]
+hash = "ba3fad12993c9dc2725b41b10d9794885920e520c8486564ffe664423e1c7256"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-x86_64/cuquantum-linux-x86_64-26.11.0.4_cuda13-archive.tar.xz"
+[[sources]]
+hash = "be1a540fd0870ea3bc7e8f69f6f35d0cf404c8ae4c6cc67211504ae2e930c0f6"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-sbsa/cuquantum-linux-sbsa-26.11.0.4_cuda13-archive.tar.xz"
