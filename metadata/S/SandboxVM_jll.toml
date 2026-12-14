@@ -57,3 +57,23 @@ registered = 2026-12-03T22:26:00.000Z
         hash = "7abe932930061fb6a8339fd8ca560468dc268f145f6682dc8f3e309d6b14670c"
         type = "archive"
         url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.1/UserNSSandbox.v2026.12.1.aarch64-linux-musl.tar.gz"
+
+["2026.12.14+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/SandboxVM_jll.jl/releases/download/SandboxVM-v2026.12.14+0/SandboxVM.v2026.12.14.aarch64-apple-darwin.tar.gz"]
+registered = 2026-12-14T13:06:01.000Z
+
+    [["2026.12.14+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/7c43f6cf70e2db37b2d44a78985119e48fce95c4/S/SandboxVM/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/s/sandboxvm/build_tarballs.jl/7c43f6cf70e2db37b2d44a78985119e48fce95c4.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2026.12.14+0".artifact_metadata.sources]]
+        hash = "13eb8f8e942223afcc844d7a2f02b08aa2fc3495"
+        type = "git"
+        url = "https://github.com/JuliaContainerization/Sandbox.jl.git"
+        [["2026.12.14+0".artifact_metadata.sources]]
+        hash = "7abe932930061fb6a8339fd8ca560468dc268f145f6682dc8f3e309d6b14670c"
+        type = "archive"
+        url = "https://github.com/JuliaBinaryWrappers/UserNSSandbox_jll.jl/releases/download/UserNSSandbox-v2026.12.1/UserNSSandbox.v2026.12.1.aarch64-linux-musl.tar.gz"

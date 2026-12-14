@@ -13,3 +13,11 @@ registered = 2026-08-05T00:45:57.000Z
 ["0.2.0"]
 artifact_urls = ["https://github.com/RemoteSensingTools/AtmosphericAbsorption.jl/releases/download/reference-data-v1/reference_data.tar.gz"]
 registered = 2026-12-08T15:40:23.000Z
+
+["0.2.1"]
+artifact_urls = ["https://github.com/RemoteSensingTools/AtmosphericAbsorption.jl/releases/download/reference-data-v1/reference_data.tar.gz"]
+registered = 2026-12-14T14:29:29.000Z
+
+["0.2.2"]
+artifact_urls = ["https://github.com/RemoteSensingTools/AtmosphericAbsorption.jl/releases/download/reference-data-v1/reference_data.tar.gz"]
+registered = 2026-12-14T14:49:52.000Z
