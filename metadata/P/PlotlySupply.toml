@@ -117,3 +117,7 @@ registered = 2026-12-02T07:51:42.000Z
 ["2.0.1"]
 artifact_urls = ["https://registry.npmjs.org/plotly.js-dist-min/-/plotly.js-dist-min-2.35.2.tgz"]
 registered = 2026-12-03T08:15:46.000Z
+
+["2.1.0"]
+artifact_urls = ["https://registry.npmjs.org/plotly.js-dist-min/-/plotly.js-dist-min-2.35.2.tgz"]
+registered = 2026-12-14T19:36:15.000Z
