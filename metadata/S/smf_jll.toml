@@ -37,3 +37,23 @@ registered = 2026-12-03T03:31:08.000Z
         hash = "9df0293776fdc8a2060281faef929bf2fe1874c1f9368993e7a4ef87b1207f98"
         type = "file"
         url = "https://github.com/joseluisq/MacOSX-SDKs/releases/download/15.0/MacOSX15.0.sdk.tar.xz"
+
+["0.3.4+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.i686-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-15T15:08:22.000Z
+
+    [["0.3.4+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/6f41e0035f6073a5caed9461432a11da3a8f1874/S/smf/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/s/smf/build_tarballs.jl/6f41e0035f6073a5caed9461432a11da3a8f1874.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.3.4+0".artifact_metadata.sources]]
+        hash = "8865e5df82da12fcc5dd242d727ecc2dec2cc6f9"
+        type = "git"
+        url = "https://github.com/danlil240/smf-solver.git"
+        [["0.3.4+0".artifact_metadata.sources]]
+        hash = "9df0293776fdc8a2060281faef929bf2fe1874c1f9368993e7a4ef87b1207f98"
+        type = "file"
+        url = "https://github.com/joseluisq/MacOSX-SDKs/releases/download/15.0/MacOSX15.0.sdk.tar.xz"

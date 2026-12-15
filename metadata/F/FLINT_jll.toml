@@ -978,3 +978,27 @@ registered = 2026-10-25T15:55:27.000Z
         [["301.600.1+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/3c2fa444968e8413e602d7b08a8cf308ede342c2/F/FLINT/bundled"
+
+["301.600.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/FLINT_jll.jl/releases/download/FLINT-v301.600.2+0/FLINT.v301.600.2.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-15T14:16:54.000Z
+
+    [["301.600.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/f296eb7f23ff38b4942645ef0511cdf2bbd33808/F/FLINT/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/f/flint/build_tarballs.jl/f296eb7f23ff38b4942645ef0511cdf2bbd33808.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["301.600.2+0".artifact_metadata.sources]]
+        hash = "b95e2c7792f5eea4a1c8d2d42c4098434756832e57a094b295eb5dfdc9b4c36b"
+        type = "archive"
+        url = "https://github.com/flintlib/flint/releases/download/v3.6.0/flint-3.6.0.tar.gz"
+
+            ["301.600.2+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/flint"
+            provenance = "repology-url"
+            version = "3.6.0"
+        [["301.600.2+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/f296eb7f23ff38b4942645ef0511cdf2bbd33808/F/FLINT/bundled"

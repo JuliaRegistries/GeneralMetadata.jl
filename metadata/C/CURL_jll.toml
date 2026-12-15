@@ -388,3 +388,33 @@ registered = 2026-09-08T12:03:50.000Z
         [["8.22.0+0".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
+
+["8.24.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.x86_64-linux-gnu-sanitize+memory.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.24.0+0/CURL.v8.24.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-15T15:31:35.000Z
+
+    [["8.24.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/600ba0e4f3a9639d8bb854f81e9fa0977000144e/L/LibCURL/CURL/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libcurl/curl/build_tarballs.jl/600ba0e4f3a9639d8bb854f81e9fa0977000144e.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["8.24.0+0".artifact_metadata.sources]]
+        hash = "879678355aba249bff88332d297dae28c606dbd435720faa52d166c2abf15ef4"
+        type = "archive"
+        url = "https://curl.se/download/curl-8.24.0.tar.gz"
+
+            ["8.24.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/curl"
+            provenance = "heuristic"
+            version = "8.24.0"
+        [["8.24.0+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/600ba0e4f3a9639d8bb854f81e9fa0977000144e/L/LibCURL/patches"
+        [["8.24.0+0".artifact_metadata.sources]]
+        package = "LLVMCompilerRT_jll"
+        type = "builddependency"
+        [["8.24.0+0".artifact_metadata.sources]]
+        package = "Zstd_jll"
+        type = "builddependency"
