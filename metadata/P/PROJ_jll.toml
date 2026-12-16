@@ -673,3 +673,28 @@ registered = 2026-10-09T15:25:32.000Z
         hash = "0f03869f72df8705b832910517b47dd5b79eb4e160512602f593ed243b28715f"
         type = "file"
         url = "https://github.com/phracker/MacOSX-SDKs/releases/download/10.15/MacOSX10.14.sdk.tar.xz"
+
+["902.900.100+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.i686-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/PROJ_jll.jl/releases/download/PROJ-v902.900.100+0/PROJ.v902.900.100.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-16T13:28:45.000Z
+
+    [["902.900.100+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/570c50552c0241a3b3f3a78bc822a17fa7c4b486/P/PROJ/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/p/proj/build_tarballs.jl/570c50552c0241a3b3f3a78bc822a17fa7c4b486.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["902.900.100+0".artifact_metadata.sources]]
+        hash = "26b62002f5ab5c8b0ea77172b7dcff32e01a69b080e473f3a3b8bf2de5e23fc6"
+        type = "archive"
+        url = "https://download.osgeo.org/proj/proj-9.9.1.tar.gz"
+
+            ["902.900.100+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/proj"
+            provenance = "heuristic"
+            version = "9.9.1"
+        [["902.900.100+0".artifact_metadata.sources]]
+        hash = "0f03869f72df8705b832910517b47dd5b79eb4e160512602f593ed243b28715f"
+        type = "file"
+        url = "https://github.com/phracker/MacOSX-SDKs/releases/download/10.15/MacOSX10.14.sdk.tar.xz"
