@@ -956,3 +956,24 @@ registered = 2026-12-01T20:59:45.000Z
             project = "repology.org/project/openssl"
             provenance = "url-pattern"
             version = "3.5.10"
+
+["3.5.1001+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-16T17:49:24.000Z
+
+    [["3.5.1001+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/83dbf0b30d0b87f332edd3516856559fd2cc6bf0/O/OpenSSL/OpenSSL@3.5/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/o/openssl/openssl@3.5/build_tarballs.jl/83dbf0b30d0b87f332edd3516856559fd2cc6bf0.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["3.5.1001+0".artifact_metadata.sources]]
+        hash = "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
+        type = "archive"
+        url = "https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz"
+
+            ["3.5.1001+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/openssl"
+            provenance = "url-pattern"
+            version = "3.5.10"

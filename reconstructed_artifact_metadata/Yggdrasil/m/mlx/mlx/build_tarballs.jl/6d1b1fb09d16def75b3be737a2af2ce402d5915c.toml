@@ -1,0 +1,87 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.9"
+lazy_artifacts = false
+name = "MLX"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv6l-linux-gnueabihf-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "riscv64-linux-gnu-cxx11", "i686-linux-musl-cxx11", "x86_64-linux-musl-cxx11", "aarch64-linux-musl-cxx11", "armv6l-linux-musleabihf-cxx11", "armv7l-linux-musleabihf-cxx11", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd", "i686-w64-mingw32-cxx11", "x86_64-w64-mingw32-cxx11"]
+script = """macos_sdk_version=14.0\nmacosx_deployment_target=13.3\n# Move the SDK tarball out of `srcdir` on all platforms: any extra entry\n# in there defeats the automatic installation of license files, which\n# expects `srcdir` to contain a single top-level source directory.\nmv ${WORKSPACE}/srcdir/MacOSX${macos_sdk_version}.sdk.tar.xz ${WORKSPACE}/\nif [[ \"${target}\" == *-apple-darwin* ]]; then\n    # Extract SDK. Also outside of `srcdir`, for the same reason.\n    echo \"Extracting MacOSX${macos_sdk_version}.sdk.tar.xz (this may take a while)\"\n    tar \\\n        --extract \\\n        --file=${WORKSPACE}/MacOSX${macos_sdk_version}.sdk.tar.xz \\\n        --directory=${WORKSPACE} \\\n        --warning=no-unknown-keyword\n    old_sdkroot=${SDKROOT}\n    new_sdkroot=${WORKSPACE}/MacOSX${macos_sdk_version}.sdk\n    # Make sure libc++ header files are available at `usr/include/c++/v1`.\n    # Some SDKs ship their own (e.g. 15.0), which we leave alone; for those\n    # that don't, symlink the ones from the default SDK. Note we symlink\n    # the `v1` subdirectory rather than the whole `c++` directory: some\n    # SDKs (e.g. 10.13) contain `usr/include/c++/4.2.1` (but no `v1`), and\n    # symlinking `c++` onto that existing directory would silently create\n    # a nested `c++/c++` link, so libc++ headers like <new> are not found.\n    if [[ ! -d ${new_sdkroot}/usr/include/c++/v1 ]]; then\n        mkdir -p ${new_sdkroot}/usr/include/c++\n        ln -sT ${old_sdkroot}/usr/include/c++/v1 ${new_sdkroot}/usr/include/c++/v1\n    fi\n    # In the build environment `usr/local` of the default sys-root is a\n    # symlink to the destdir prefix, which puts the header files of the\n    # dependencies on the compilers' default search path. No SDK ships a\n    # `usr/local`, so replicate that symlink in the new SDK. `-T` makes\n    # this fail loudly should some SDK ship a `usr/local` after all,\n    # instead of silently creating a nested `usr/local/local` link.\n    ln -sT ${old_sdkroot}/usr/local ${new_sdkroot}/usr/local\n    # Fix toolchain files\n    sed -i -e \"s+${old_sdkroot}+${new_sdkroot}+\" ${MESON_TARGET_TOOLCHAIN} ${CMAKE_TARGET_TOOLCHAIN}\n    # Fix compiler wrappers\n    sed -i -e \"s+${old_sdkroot}+${new_sdkroot}+\" $(find /opt/bin/${target}* -type f -print)\n    SDKROOT=${new_sdkroot}\n    export MACOSX_DEPLOYMENT_TARGET=${macosx_deployment_target}\nfi\napk del cmake # Need CMake >= 3.30 for BLA_VENDOR=libblastrampoline\n\ncd $WORKSPACE/srcdir/mlx\n\nfor patch in ${WORKSPACE}/srcdir/patches/*.patch; do\n    atomic_patch -p1 $patch\ndone\n\nCMAKE_EXTRA_OPTIONS=()\nif [[ \"$target\" == x86_64-apple-darwin* ]]; then\n    CMAKE_EXTRA_OPTIONS+=(\n        \"-DCMAKE_CXX_FLAGS=-Wno-psabi -Wno-elaborated-enum-base\" # Disabled psabi warnings, due to a lot being produced for mlx/backend/cpu/simd/accelerate_simd.h, and errors for CF_ENUM in the headers of the macOS 14 SDK\n        -DMLX_ENABLE_X64_MAC=ON\n    )\nfi\n\nlibblastrampoline_target=$(echo $bb_full_target | cut -d- -f 1-3)\nif [[ \"$target\" != *-apple-darwin* &&\n      \"$target\" != aarch64-unknown-freebsd* &&\n      \"$libblastrampoline_target\" != armv6l-linux-* ]]; then\n    if [[ \"$target\" == *-freebsd* ]]; then\n        libblastrampoline_target=$rust_target\n    fi\n    CMAKE_EXTRA_OPTIONS+=(\n        -DBLA_VENDOR=libblastrampoline\n        -DBLAS_INCLUDE_DIRS=$includedir/libblastrampoline/LP64/$libblastrampoline_target\n        -DLAPACK_INCLUDE_DIRS=$includedir/libblastrampoline/LP64/$libblastrampoline_target\n    )\nfi\n\nif [[ $bb_full_target == *cuda* ]]; then\n    export TMPDIR=${WORKSPACE}/tmpdir # nvcc exhausts /tmp\n    mkdir -pv ${TMPDIR}\n\n    CMAKE_EXTRA_OPTIONS+=(\n        -DMLX_BUILD_CUDA=ON\n        -DCMAKE_RELEASE_POSTFIX=_cuda # A SONAME of its own, so that libmlx_cuda can be loaded next to libmlx\n        -DMLX_CUDA_ARCHITECTURES=$cuda_archs # Set per platform in MLX_CUDA/build_tarballs.jl\n        -DCMAKE_CUDA_COMPILER=${prefix}/cuda/bin/nvcc\n        -DCMAKE_CUDA_FLAGS=-L${prefix}/cuda/lib\n        -DCUDAToolkit_ROOT=${prefix}/cuda\n        -DCUDNN_INCLUDE_PATH=${includedir}\n        -DCUDNN_LIBRARY_PATH=${libdir}\n    )\nfi\n\nif [[ $bb_full_target == *cuda* && $target == aarch64-* ]]; then\n    export LD_LIBRARY_PATH=\"/usr/lib/csl-musl-x86_64:/usr/lib/csl-glibc-x86_64:${LD_LIBRARY_PATH}\"\n    export NVCC_PREPEND_FLAGS=\"-ccbin=${CXX}\"\n    rm -rfv ${prefix}/cuda/bin ${prefix}/cuda/nvvm/bin ${prefix}/cuda/nvvm/lib64\n    cp -a ${WORKSPACE}/srcdir/cuda_nvcc-linux-x86_64-*-archive/bin ${prefix}/cuda/bin\n    cp -a ${WORKSPACE}/srcdir/*-linux-x86_64-*-archive/nvvm/{bin,lib64} ${prefix}/cuda/nvvm/\nfi\n\ninstall_license LICENSE\n\nif [[ \"$target\" != aarch64-apple-darwin* ]]; then\n    cmake \\\n        --compile-no-warning-as-error \\\n        -B build \\\n        -DCMAKE_BUILD_TYPE=Release \\\n        -DCMAKE_INSTALL_PREFIX=$prefix \\\n        -DCMAKE_TOOLCHAIN_FILE=$CMAKE_TARGET_TOOLCHAIN \\\n        -DMLX_BUILD_TESTS=OFF \\\n        -DMLX_BUILD_EXAMPLES=OFF \\\n        -DMLX_BUILD_METAL=OFF \\\n        -DBUILD_SHARED_LIBS=ON \\\n        -G Ninja \\\n        \"${CMAKE_EXTRA_OPTIONS[@]}\"\n    cmake --build build --parallel $nproc\n    cmake --install build\n    cmake --install build --component headers\nelse\n    cd $WORKSPACE/srcdir\n    unzip -d mlx-$target mlx-$target.whl\n    cd mlx-$target/mlx\n    find lib -type f -name \"*.$dlext\" -exec install -D -m 755 -v {} $prefix/{} \\;\n    find lib -type f -name \"*.metallib\" -exec install -D -m 644 -v {} $prefix/{} \\;\n\n    # MLX includes metal-cpp (in `include/metal-cpp`), which could also be distributed separately, but it is assumed to be present by cmake in MLX_C.\n    find {include,share} -type f -exec install -D -m 644 -v {} $prefix/{} \\;\nfi\n\nif [[ $bb_full_target == *cuda* && $target == aarch64-* ]]; then\n    rm -rfv ${prefix}/cuda\nfi\n"""
+toplevel_block = ""
+version = "v0.32.4"
+
+[build_options]
+compression_format = "\"gzip\""
+preferred_gcc_version = "v\"11.0.0\""
+
+[[dependencies]]
+build_version = "5.4.0"
+compat = "5.4"
+name = "libblastrampoline_jll"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "riscv64-linux-gnu-cxx11", "i686-linux-musl-cxx11", "x86_64-linux-musl-cxx11", "aarch64-linux-musl-cxx11", "armv7l-linux-musleabihf-cxx11", "x86_64-unknown-freebsd", "i686-w64-mingw32-cxx11", "x86_64-w64-mingw32-cxx11"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "0.3.28"
+compat = "0.3.28"
+name = "OpenBLAS32_jll"
+platforms = ["armv6l-linux-gnueabihf-cxx11", "armv6l-linux-musleabihf-cxx11", "aarch64-unknown-freebsd"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "4.1.8"
+compat = "4.1.8, 5"
+name = "OpenMPI_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "CMake_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+paths = ["include/mlx/mlx.h"]
+type = "file"
+variable_name = "mlx_mlx_h"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libmlx", "mlx"]
+type = "lib"
+variable_name = "libmlx"
+
+[[sources]]
+hash = "36969c094354086e15d2a327a9c50feb20b9cf11"
+tag = "v0.32.4"
+type = "git"
+unpack_target = ""
+url = "https://github.com/ml-explore/mlx.git"
+[[sources]]
+filename = "mlx-aarch64-apple-darwin20.whl"
+hash = "8019b2db622599267d66cc168b2f0dbf5af929790a6c3b3913e00eabc42a7947"
+type = "file"
+url = "https://files.pythonhosted.org/packages/77/24/7e5b7ed5d28abacab4577c7a8dd1fca6e9058504f5f95ae4333c09420e2e/mlx_metal-0.32.4-py3-none-macosx_14_0_arm64.whl"
+[[sources]]
+follow_symlinks = false
+path = "/tmp/jl_7CatLT/M/MLX/bundled"
+target = ""
+type = "directory"
+[[sources]]
+filename = "MacOSX14.0.sdk.tar.xz"
+hash = "4a31565fd2644d1aec23da3829977f83632a20985561a2038e198681e7e7bf49"
+type = "file"
+url = "https://github.com/roblabla/MacOSX-SDKs/releases/download/macosx14.0/MacOSX14.0.sdk.tar.xz"

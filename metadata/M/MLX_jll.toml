@@ -329,3 +329,35 @@ registered = 2025-05-01T23:25:47.000Z
         hash = "f2ca5c2f60804bbb3968ee3e087ce4cf5789065f4c927f76b025b3f5f122a63a"
         type = "file"
         url = "https://files.pythonhosted.org/packages/02/1b/7da8f1d224a4287cdd5eda77d878a73ff13c22e2c89097bc6effcc5c318a/mlx-0.25.1-cp313-cp313-macosx_13_0_arm64.whl"
+
+["0.32.4+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.i686-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/MLX_jll.jl/releases/download/MLX-v0.32.4+0/MLX.v0.32.4.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-16T17:33:24.000Z
+
+    [["0.32.4+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/6d1b1fb09d16def75b3be737a2af2ce402d5915c/M/MLX/MLX/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/m/mlx/mlx/build_tarballs.jl/6d1b1fb09d16def75b3be737a2af2ce402d5915c.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.32.4+0".artifact_metadata.sources]]
+        hash = "36969c094354086e15d2a327a9c50feb20b9cf11"
+        type = "git"
+        url = "https://github.com/ml-explore/mlx.git"
+
+            ["0.32.4+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mlx"
+            provenance = "git-tag"
+            version = "0.32.4"
+        [["0.32.4+0".artifact_metadata.sources]]
+        hash = "8019b2db622599267d66cc168b2f0dbf5af929790a6c3b3913e00eabc42a7947"
+        type = "file"
+        url = "https://files.pythonhosted.org/packages/77/24/7e5b7ed5d28abacab4577c7a8dd1fca6e9058504f5f95ae4333c09420e2e/mlx_metal-0.32.4-py3-none-macosx_14_0_arm64.whl"
+        [["0.32.4+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/6d1b1fb09d16def75b3be737a2af2ce402d5915c//M/MLX/bundled"
+        [["0.32.4+0".artifact_metadata.sources]]
+        hash = "4a31565fd2644d1aec23da3829977f83632a20985561a2038e198681e7e7bf49"
+        type = "file"
+        url = "https://github.com/roblabla/MacOSX-SDKs/releases/download/macosx14.0/MacOSX14.0.sdk.tar.xz"
