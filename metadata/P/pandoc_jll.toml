@@ -1151,3 +1151,67 @@ registered = 2026-11-12T13:59:49.000Z
         hash = "3ebfbf9235b049d384cdba5a66a1a3434bb544391e720b76faa8e1b3ee61a4e5"
         type = "file"
         url = "https://raw.githubusercontent.com/jgm/pandoc/3.14/COPYING.md"
+
+["3.15.0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-build_log.v3.15.0.x86_64-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc-extract_log.v3.15.0.x86_64-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/pandoc_jll.jl/releases/download/pandoc-v3.15.0/pandoc.v3.15.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-17T13:36:14.000Z
+
+    [["3.15.0".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/pandoc_jll.jl/9578326bb031a26dcc55b543579f03a11fd22c43/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["3.15.0".artifact_metadata.sources]]
+        treehash = "72d2bb935f8b351deda28b1b59514febeb95c1dc"
+        type = "archive"
+        url = "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz"
+
+            ["3.15.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/pandoc"
+            provenance = "tag-scheme"
+            version = "3.15"
+        [["3.15.0".artifact_metadata.sources]]
+        treehash = "bf050a1e2944d0ce2570ad66118c43ca81fb948c"
+        type = "archive"
+        url = "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-arm64.tar.gz"
+
+            ["3.15.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/pandoc"
+            provenance = "tag-scheme"
+            version = "3.15"
+        [["3.15.0".artifact_metadata.sources]]
+        treehash = "780fa70ad98ca09d90d82acdfd873b81e1b0ee27"
+        type = "archive"
+        url = "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.zip"
+
+            ["3.15.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/pandoc"
+            provenance = "tag-scheme"
+            version = "3.15"
+        [["3.15.0".artifact_metadata.sources]]
+        treehash = "c5d19e1e8482dd88bcd8f9741f0c958f2c63e282"
+        type = "archive"
+        url = "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-arm64-macOS.zip"
+
+            ["3.15.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/pandoc"
+            provenance = "tag-scheme"
+            version = "3.15"
+        [["3.15.0".artifact_metadata.sources]]
+        treehash = "21d6e6ef676d436aa032fd1413c7e1d99c347598"
+        type = "archive"
+        url = "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.zip"
+
+            ["3.15.0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/pandoc"
+            provenance = "tag-scheme"
+            version = "3.15"
+        [["3.15.0".artifact_metadata.sources]]
+        treehash = "2cff18ace174ac014adf882d7802ef4f48873625"
+        type = "file"
+        url = "https://raw.githubusercontent.com/jgm/pandoc/3.15/COPYRIGHT"
+        [["3.15.0".artifact_metadata.sources]]
+        treehash = "9b0a1084e77afd0a8fb5709c70ec416b69dec0f2"
+        type = "file"
+        url = "https://raw.githubusercontent.com/jgm/pandoc/3.15/COPYING.md"

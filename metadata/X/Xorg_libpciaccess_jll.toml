@@ -97,3 +97,27 @@ registered = 2026-04-27T15:35:31.000Z
         [["0.19.0+0".artifact_metadata.sources]]
         package = "Xorg_util_macros_jll"
         type = "builddependency"
+
+["0.19.1+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Xorg_libpciaccess_jll.jl/releases/download/Xorg_libpciaccess-v0.19.1+0/Xorg_libpciaccess.v0.19.1.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-17T13:36:30.000Z
+
+    [["0.19.1+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/e0d59078fe36119f0ad19aa3dd2d5321a4292965/X/Xorg_libpciaccess/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/x/xorg_libpciaccess/build_tarballs.jl/e0d59078fe36119f0ad19aa3dd2d5321a4292965.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.19.1+0".artifact_metadata.sources]]
+        hash = "4fe577ca49bc019a6a7d2250ce17c1b9be50d8e3035959dd51f8c2cf900ebe49"
+        type = "archive"
+        url = "https://xorg.freedesktop.org/releases/individual/lib/libpciaccess-0.19.1.tar.xz"
+
+            ["0.19.1+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/libpciaccess"
+            provenance = "heuristic"
+            version = "0.19.1"
+        [["0.19.1+0".artifact_metadata.sources]]
+        package = "Xorg_util_macros_jll"
+        type = "builddependency"
