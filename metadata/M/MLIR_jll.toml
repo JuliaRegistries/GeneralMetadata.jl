@@ -2160,6 +2160,16 @@ registered = 2026-12-08T23:46:09.000Z
         [["23.1.4+3".artifact_metadata.sources]]
         package = "LLVM_full_jll"
         type = "builddependency"
+
+            ["23.1.4+3".artifact_metadata.sources.upstream]
+            project = "repology.org/project/llvm"
+            provenance = "manual"
+            version = "23.1.4"
         [["23.1.4+3".artifact_metadata.sources]]
         package = "LLVM_full_assert_jll"
         type = "builddependency"
+
+            ["23.1.4+3".artifact_metadata.sources.upstream]
+            project = "repology.org/project/llvm"
+            provenance = "manual"
+            version = "23.1.4"
