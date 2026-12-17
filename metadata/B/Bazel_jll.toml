@@ -101,3 +101,28 @@ registered = 2026-06-29T16:54:44.000Z
             project = "repology.org/project/bazel"
             provenance = "repology-url"
             version = "8.7.0"
+
+["8.8.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Bazel_jll.jl/releases/download/Bazel-v8.8.2+0/Bazel.v8.8.2.x86_64-linux-musl-cxx11.tar.gz"]
+registered = 2026-12-17T04:19:35.000Z
+
+    [["8.8.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/7cd14df0843eddc79e05a81f44991109b121c5c4/B/Bazel/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/b/bazel/build_tarballs.jl/7cd14df0843eddc79e05a81f44991109b121c5c4.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["8.8.2+0".artifact_metadata.sources]]
+        hash = "79ecc4b213d21ae5c389bea13c6ed23ca4804a45b7b076983356c28105580013"
+        type = "archive"
+        url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.7%2B6/OpenJDK21U-jdk_x64_alpine-linux_hotspot_21.0.7_6.tar.gz"
+        [["8.8.2+0".artifact_metadata.sources]]
+        hash = "d14a2e18a02a1d50ef06ba5fdcf636587d595b41e1661903cfce916df43284a0"
+        type = "archive"
+        url = "https://github.com/bazelbuild/bazel/releases/download/8.8.2/bazel-8.8.2-dist.zip"
+
+            ["8.8.2+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/bazel"
+            provenance = "repology-url"
+            version = "8.8.2"
