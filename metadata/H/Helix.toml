@@ -1,3 +1,7 @@
 ["0.1.0"]
 artifact_urls = ["https://github.com/vasudeva-ram/helix-artifacts/releases/download/v0.1.0/helix_saved-b1f277a8d34d.tar.gz", "https://github.com/vasudeva-ram/helix-artifacts/releases/download/v0.1.0/helix_site-adfafdc0ff24.tar.gz"]
 registered = 2026-12-14T23:19:39.000Z
+
+["0.1.1"]
+artifact_urls = ["https://github.com/vasudeva-ram/helix-artifacts/releases/download/v0.1.1/helix_saved-779318fa0473.tar.gz", "https://github.com/vasudeva-ram/helix-artifacts/releases/download/v0.1.1/helix_site-811e92b4e84c.tar.gz"]
+registered = 2026-12-18T04:32:53.000Z
