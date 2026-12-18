@@ -235,3 +235,19 @@ registered = 2026-11-10T11:26:57.000Z
         hash = "4c45134def589b751dc13a49a1c096c42c5ef13e"
         type = "git"
         url = "https://github.com/JuliaGPU/spirv2clc"
+
+["0.2.9+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/spirv2clc_jll.jl/releases/download/spirv2clc-v0.2.9+0/spirv2clc.v0.2.9.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-18T12:23:32.000Z
+
+    [["0.2.9+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/65b2937e06141738997e3abebe5ffaebcf9e8a84/S/spirv2clc/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/s/spirv2clc/build_tarballs.jl/65b2937e06141738997e3abebe5ffaebcf9e8a84.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.2.9+0".artifact_metadata.sources]]
+        hash = "488c1fdb32173055293a3d998d0196a5abf158ed"
+        type = "git"
+        url = "https://github.com/JuliaGPU/spirv2clc"

@@ -1,0 +1,35 @@
+["0.5.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/libmathdx_jll.jl/releases/download/libmathdx-v0.5.0+0/libmathdx.v0.5.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libmathdx_jll.jl/releases/download/libmathdx-v0.5.0+0/libmathdx.v0.5.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/libmathdx_jll.jl/releases/download/libmathdx-v0.5.0+0/libmathdx.v0.5.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-18T08:19:01.000Z
+
+    [["0.5.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/80e7330928ea335b3b9b20696ac7c16cc3f67c5a/C/CUDA/libmathdx/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/cuda/libmathdx/build_tarballs.jl/80e7330928ea335b3b9b20696ac7c16cc3f67c5a.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.5.0+0".artifact_metadata.sources]]
+        hash = "4f85c104aab135ce8e47f1ada7a3625c07f5751a1595b2cf20ec36c069787c94"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/libmathdx/redist/libmathdx/linux-x86_64/libmathdx-linux-x86_64-0.5.0.7-archive.tar.xz"
+        [["0.5.0+0".artifact_metadata.sources]]
+        hash = "82d785609aca926e47d3b44934f1495c9964c26171d985b51ca71cc81928e94f"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/mathdx-tile/redist/mathdx_tile/linux-x86_64/mathdx_tile-linux-x86_64-0.5.0.7-archive.tar.xz"
+        [["0.5.0+0".artifact_metadata.sources]]
+        hash = "ae9f027d8d17c986e689bd177c04eb8d025bd67629687c308174d0c0fd2a977d"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/libmathdx/redist/libmathdx/linux-sbsa/libmathdx-linux-sbsa-0.5.0.7-archive.tar.xz"
+        [["0.5.0+0".artifact_metadata.sources]]
+        hash = "e5017d2eeea9de9b735c26bafc36687334505dfbaaa37ca3ab451bdedf685e48"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/mathdx-tile/redist/mathdx_tile/linux-sbsa/mathdx_tile-linux-sbsa-0.5.0.7-archive.tar.xz"
+        [["0.5.0+0".artifact_metadata.sources]]
+        hash = "e7356200304f617c999c45152565eca5ba019bd628091edc0e92f89b983315ef"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/libmathdx/redist/libmathdx/windows-x86_64/libmathdx-windows-x86_64-0.5.0.7-archive.zip"
+        [["0.5.0+0".artifact_metadata.sources]]
+        hash = "694b88d51a2b03e787b49afe7feb7502f4d7cabea2494061c0e39a29e217bff0"
+        type = "archive"
+        url = "https://developer.download.nvidia.com/compute/mathdx-tile/redist/mathdx_tile/windows-x86_64/mathdx_tile-windows-x86_64-0.5.0.7-archive.zip"

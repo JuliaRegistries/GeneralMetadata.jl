@@ -1,0 +1,68 @@
+augment_platform_block = ""
+dependencies = []
+init_block = ""
+julia_compat = "1.10"
+lazy_artifacts = false
+name = "libmathdx"
+platforms = ["x86_64-linux-gnu", "aarch64-linux-gnu", "x86_64-w64-mingw32"]
+script = """cd ${WORKSPACE}/srcdir\ninstall_license mathdx_tile-*-archive/LICENSE\ninstall -Dvm 644 libmathdx-*-archive/include/* -t ${includedir}\n\ncd mathdx_tile-*-archive\nif [[ ${target} == *-mingw32 ]]; then\n    install -Dvm 755 bin/x64/mathdx64_*.dll bin/x64/*.tilelib -t ${libdir}\nelse\n    install -Dvm 755 lib/libmathdx.so.0 lib/*.tilelib -t ${libdir}\nfi\n"""
+toplevel_block = ""
+version = "v0.5.0"
+
+[build_options]
+compression_format = "\"gzip\""
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = true
+libnames = ["libmathdx", "mathdx64_0"]
+type = "lib"
+variable_name = "libmathdx"
+[[products]]
+paths = ["${libdir}/cublasdx.tilelib"]
+type = "file"
+variable_name = "cublasdx_tilelib"
+[[products]]
+paths = ["${libdir}/cufftdx.tilelib"]
+type = "file"
+variable_name = "cufftdx_tilelib"
+[[products]]
+paths = ["${libdir}/cusolverdx.tilelib"]
+type = "file"
+variable_name = "cusolverdx_tilelib"
+[[products]]
+paths = ["${libdir}/nvcompdx.tilelib"]
+type = "file"
+variable_name = "nvcompdx_tilelib"
+
+[[sources]]
+hash = "4f85c104aab135ce8e47f1ada7a3625c07f5751a1595b2cf20ec36c069787c94"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/libmathdx/redist/libmathdx/linux-x86_64/libmathdx-linux-x86_64-0.5.0.7-archive.tar.xz"
+[[sources]]
+hash = "82d785609aca926e47d3b44934f1495c9964c26171d985b51ca71cc81928e94f"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/mathdx-tile/redist/mathdx_tile/linux-x86_64/mathdx_tile-linux-x86_64-0.5.0.7-archive.tar.xz"
+[[sources]]
+hash = "ae9f027d8d17c986e689bd177c04eb8d025bd67629687c308174d0c0fd2a977d"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/libmathdx/redist/libmathdx/linux-sbsa/libmathdx-linux-sbsa-0.5.0.7-archive.tar.xz"
+[[sources]]
+hash = "e5017d2eeea9de9b735c26bafc36687334505dfbaaa37ca3ab451bdedf685e48"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/mathdx-tile/redist/mathdx_tile/linux-sbsa/mathdx_tile-linux-sbsa-0.5.0.7-archive.tar.xz"
+[[sources]]
+hash = "e7356200304f617c999c45152565eca5ba019bd628091edc0e92f89b983315ef"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/libmathdx/redist/libmathdx/windows-x86_64/libmathdx-windows-x86_64-0.5.0.7-archive.zip"
+[[sources]]
+hash = "694b88d51a2b03e787b49afe7feb7502f4d7cabea2494061c0e39a29e217bff0"
+type = "archive"
+unpack_target = ""
+url = "https://developer.download.nvidia.com/compute/mathdx-tile/redist/mathdx_tile/windows-x86_64/mathdx_tile-windows-x86_64-0.5.0.7-archive.zip"
