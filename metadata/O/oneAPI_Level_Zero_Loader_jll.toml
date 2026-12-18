@@ -762,3 +762,27 @@ registered = 2026-10-15T17:24:19.000Z
         [["1.32.0+0".artifact_metadata.sources]]
         package = "OpenCL_Headers_jll"
         type = "builddependency"
+
+["1.34.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/oneAPI_Level_Zero_Loader_jll.jl/releases/download/oneAPI_Level_Zero_Loader-v1.34.0+0/oneAPI_Level_Zero_Loader.v1.34.0.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/oneAPI_Level_Zero_Loader_jll.jl/releases/download/oneAPI_Level_Zero_Loader-v1.34.0+0/oneAPI_Level_Zero_Loader.v1.34.0.x86_64-linux-musl-cxx11.tar.gz"]
+registered = 2026-12-17T17:19:43.000Z
+
+    [["1.34.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/85c94acc58f49730a55d23fdd47b52e45123656f/O/oneAPI_Level_Zero/oneAPI_Level_Zero_Loader/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/o/oneapi_level_zero/oneapi_level_zero_loader/build_tarballs.jl/85c94acc58f49730a55d23fdd47b52e45123656f.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.34.0+0".artifact_metadata.sources]]
+        hash = "934714b278f850d164627eeaaa043eee02785a9e"
+        type = "git"
+        url = "https://github.com/oneapi-src/level-zero.git"
+
+            ["1.34.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/level-zero"
+            provenance = "git-tag"
+            version = "1.34.0"
+        [["1.34.0+0".artifact_metadata.sources]]
+        package = "OpenCL_Headers_jll"
+        type = "builddependency"

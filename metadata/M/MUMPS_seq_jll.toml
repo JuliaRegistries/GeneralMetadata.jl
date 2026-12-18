@@ -605,3 +605,24 @@ registered = 2026-12-12T21:14:39.000Z
             project = "repology.org/project/mumps-solver"
             provenance = "repology-url"
             version = "5.9.2"
+
+["500.900.200+1"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.aarch64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.aarch64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.aarch64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.aarch64-unknown-freebsd-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.armv6l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.armv6l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.armv7l-linux-gnueabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.armv7l-linux-musleabihf-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.i686-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.i686-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.i686-w64-mingw32-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.powerpc64le-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.riscv64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.x86_64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.x86_64-linux-gnu-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.x86_64-linux-musl-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.x86_64-unknown-freebsd-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/MUMPS_seq_jll.jl/releases/download/MUMPS_seq-v500.900.200+1/MUMPS_seq.v500.900.200.x86_64-w64-mingw32-libgfortran5.tar.gz"]
+registered = 2026-12-17T17:08:55.000Z
+
+    [["500.900.200+1".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/f564269e871e9a3ce3a913a2e3876ad09bc4f4bf/M/MUMPS/MUMPS_seq@5/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/m/mumps/mumps_seq@5/build_tarballs.jl/f564269e871e9a3ce3a913a2e3876ad09bc4f4bf.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["500.900.200+1".artifact_metadata.sources]]
+        hash = "652d28a91c7ff886b4a5ea122df4e5d014bdb2eba0545e581be4d8fa50c0ff19"
+        type = "archive"
+        url = "https://mumps-solver.org/MUMPS_5.9.2.tar.gz"
+
+            ["500.900.200+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mumps-solver"
+            provenance = "repology-url"
+            version = "5.9.2"

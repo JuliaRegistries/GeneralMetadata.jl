@@ -862,3 +862,27 @@ registered = 2026-11-03T15:44:10.000Z
         [["2.9.3+0".artifact_metadata.sources]]
         package = "BQPD_jll"
         type = "builddependency"
+
+["3.0.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.aarch64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.aarch64-linux-gnu-libgfortran5-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.aarch64-linux-musl-libgfortran5-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.armv6l-linux-gnueabihf-libgfortran5-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.armv7l-linux-gnueabihf-libgfortran5-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.i686-linux-gnu-libgfortran5-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.i686-w64-mingw32-libgfortran5-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-apple-darwin-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-linux-gnu-libgfortran5-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-linux-musl-libgfortran5-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-unknown-freebsd-libgfortran5.tar.gz", "https://github.com/JuliaBinaryWrappers/Uno_jll.jl/releases/download/Uno-v3.0.0+0/Uno.v3.0.0.x86_64-w64-mingw32-libgfortran5-cxx11.tar.gz"]
+registered = 2026-12-17T21:26:57.000Z
+
+    [["3.0.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/e612d4a7aaf03d76e177f620d4710f334347222f/U/Uno/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/u/uno/build_tarballs.jl/e612d4a7aaf03d76e177f620d4710f334347222f.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["3.0.0+0".artifact_metadata.sources]]
+        hash = "283f3b15f4150d74c39d3e2e608e38f01c7750dd"
+        type = "git"
+        url = "https://github.com/cvanaret/Uno.git"
+
+            ["3.0.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/python:unopy"
+            provenance = "git-tag"
+            version = "3.0.0"
+        [["3.0.0+0".artifact_metadata.sources]]
+        package = "BQPD_jll"
+        type = "builddependency"

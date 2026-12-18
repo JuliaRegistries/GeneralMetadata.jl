@@ -547,3 +547,24 @@ registered = 2026-10-15T16:45:51.000Z
             project = "repology.org/project/level-zero"
             provenance = "git-tag"
             version = "1.32.0"
+
+["1.19.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/oneAPI_Level_Zero_Headers_jll.jl/releases/download/oneAPI_Level_Zero_Headers-v1.19.0+0/oneAPI_Level_Zero_Headers.v1.19.0.any.tar.gz"]
+registered = 2026-12-17T16:50:10.000Z
+
+    [["1.19.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/dfd36422174b0de7ddd3d9a151f997493b57c066/O/oneAPI_Level_Zero/oneAPI_Level_Zero_Headers/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/o/oneapi_level_zero/oneapi_level_zero_headers/build_tarballs.jl/dfd36422174b0de7ddd3d9a151f997493b57c066.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.19.0+0".artifact_metadata.sources]]
+        hash = "934714b278f850d164627eeaaa043eee02785a9e"
+        type = "git"
+        url = "https://github.com/oneapi-src/level-zero.git"
+
+            ["1.19.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/level-zero"
+            provenance = "git-tag"
+            version = "1.34.0"

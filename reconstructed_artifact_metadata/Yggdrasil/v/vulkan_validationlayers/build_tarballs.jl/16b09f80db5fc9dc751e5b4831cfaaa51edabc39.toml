@@ -1,0 +1,124 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.10"
+lazy_artifacts = false
+name = "Vulkan_ValidationLayers"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv6l-linux-gnueabihf-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "riscv64-linux-gnu-cxx11", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd", "i686-w64-mingw32-cxx11", "x86_64-w64-mingw32-cxx11"]
+script = """# Use CMake_jll instead of the image's older CMake\napk del cmake\n\ncd ${WORKSPACE}/srcdir\n\n# Dependencies are linked statically and must not end up in ${prefix}. The toolchain file\n# sets CMAKE_INSTALL_PREFIX itself, so redirect them at install time instead.\ndeps=${WORKSPACE}/deps\nbuild_dep() {\n    local src=$1\n    shift\n    cmake -S ${src} -B ${src}/build -GNinja \\\n        -DCMAKE_PREFIX_PATH=\"${deps};${prefix}\" \\\n        -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN} \\\n        -DCMAKE_BUILD_TYPE=Release \\\n        -DCMAKE_POSITION_INDEPENDENT_CODE=ON \\\n        \"$@\"\n    ninja -C ${src}/build -j${nproc}\n    cmake --install ${src}/build --prefix ${deps}\n}\nbuild_dep SPIRV-Headers -DSPIRV_HEADERS_ENABLE_TESTS=OFF\nbuild_dep SPIRV-Tools \\\n    -DSPIRV-Headers_SOURCE_DIR=${WORKSPACE}/srcdir/SPIRV-Headers \\\n    -DSPIRV_WERROR=OFF \\\n    -DSPIRV_SKIP_TESTS=ON \\\n    -DSPIRV_SKIP_EXECUTABLES=ON\nbuild_dep Vulkan-Utility-Libraries\n\ncd Vulkan-ValidationLayers\nCMAKE_FLAGS=(\n    -DCMAKE_INSTALL_PREFIX=${prefix}\n    -DCMAKE_PREFIX_PATH=\"${deps};${prefix}\"\n    -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN}\n    -DCMAKE_BUILD_TYPE=Release\n    -DUPDATE_DEPS=OFF\n)\n# glibc before 2.18 defines the PRI* macros in C++ only on request\ncxxflags=\"-D__STDC_FORMAT_MACROS\"\nif [[ \"${target}\" == *-mingw* ]]; then\n    # Code reading BaseDevice::record_guard calls its weak TLS init function, which PE\n    # cannot leave undefined, so the link fails. That thread_local is constant-initialized\n    # (layers/vulkan/generated/validation_object.cpp), so it needs no init call.\n    cxxflags+=\" -fno-extern-tls-init\"\nfi\nCMAKE_FLAGS+=(-DCMAKE_CXX_FLAGS=\"${cxxflags}\")\nif [[ \"${target}\" == *-freebsd* ]]; then\n    CMAKE_FLAGS+=(-DBUILD_WSI_WAYLAND_SUPPORT=OFF)\nfi\ncmake -B build -GNinja \"${CMAKE_FLAGS[@]}\"\nninja -C build -j${nproc} install\n\n# Put the manifest in the same place on every platform, and point it at the library\n# relative to itself so the artifact is relocatable; upstream writes a bare file name on\n# Unix, which the loader would look up on the system library path.\nmanifest_dir=${prefix}/share/vulkan/explicit_layer.d\nif [[ \"${target}\" == *-mingw* ]]; then\n    mkdir -pv ${manifest_dir}\n    mv -v ${bindir}/VkLayer_khronos_validation.json ${manifest_dir}/\n    lib_path='..\\..\\..\\bin\\VkLayer_khronos_validation.dll'\nelse\n    lib_path=../../../lib/libVkLayer_khronos_validation.${dlext}\nfi\npython3 - ${manifest_dir}/VkLayer_khronos_validation.json \"${lib_path}\" <<'PYTHON'\nimport json, sys\nmanifest, lib = sys.argv[1], sys.argv[2]\nwith open(manifest) as f:\n    layer = json.load(f)\nlayer[\"layer\"][\"library_path\"] = lib\nwith open(manifest, \"w\") as f:\n    json.dump(layer, f, indent=4)\nPYTHON\n\ninstall_license LICENSE.txt LICENSES/*\nfor license in Vulkan-Utility-Libraries/LICENSE.md SPIRV-Headers/LICENSE SPIRV-Tools/LICENSE; do\n    install -Dvm 644 ${WORKSPACE}/srcdir/${license} ${prefix}/share/licenses/${SRC_NAME}/${license%%/*}-LICENSE\ndone\n"""
+toplevel_block = ""
+version = "v1.4.363"
+
+[build_options]
+compression_format = "\"gzip\""
+preferred_gcc_version = "v\"11.0.0\""
+
+[[dependencies]]
+compat = ""
+name = "CMake_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 3
+version-minor = 22
+version-patch = 2
+[[dependencies]]
+compat = ""
+name = "Vulkan_Headers_jll"
+platforms = ["any"]
+top_level = false
+type = "builddependency"
+version-major = 1
+version-minor = 4
+version-patch = 363
+[[dependencies]]
+build_version = "1.3.0"
+compat = "1.0.5"
+name = "CompilerSupportLibraries_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "Xorg_libX11_jll"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv6l-linux-gnueabihf-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "riscv64-linux-gnu-cxx11", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd"]
+top_level = false
+type = "builddependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "Xorg_libxcb_jll"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv6l-linux-gnueabihf-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "riscv64-linux-gnu-cxx11", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd"]
+top_level = false
+type = "builddependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "Xorg_libXrandr_jll"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv6l-linux-gnueabihf-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "riscv64-linux-gnu-cxx11", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd"]
+top_level = false
+type = "builddependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "Xorg_xorgproto_jll"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv6l-linux-gnueabihf-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "riscv64-linux-gnu-cxx11", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd"]
+top_level = false
+type = "builddependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "Wayland_jll"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv6l-linux-gnueabihf-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "riscv64-linux-gnu-cxx11"]
+top_level = false
+type = "builddependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libVkLayer_khronos_validation", "VkLayer_khronos_validation"]
+type = "lib"
+variable_name = "libVkLayer_khronos_validation"
+[[products]]
+paths = ["share/vulkan/explicit_layer.d/VkLayer_khronos_validation.json"]
+type = "file"
+variable_name = "VkLayer_khronos_validation_json"
+
+[[sources]]
+hash = "2ea16de84194ced9f7a9fa544f185a1c2717e1b6"
+tag = "v1.4.363"
+type = "git"
+unpack_target = ""
+url = "https://github.com/KhronosGroup/Vulkan-ValidationLayers.git"
+[[sources]]
+hash = "57f01541b3959f2528f769043396e882851a7e75"
+tag = "v1.4.363"
+type = "git"
+unpack_target = ""
+url = "https://github.com/KhronosGroup/Vulkan-Utility-Libraries.git"
+[[sources]]
+hash = "496543121ce6419f23d6fa5d7194ba66c36212d2"
+tag = "vulkan-sdk-1.4.363.0"
+type = "git"
+unpack_target = ""
+url = "https://github.com/KhronosGroup/SPIRV-Headers.git"
+[[sources]]
+hash = "ef96ed763b43b59b33b31b362f09a02b729fa1c9"
+tag = "v2026.4"
+type = "git"
+unpack_target = ""
+url = "https://github.com/KhronosGroup/SPIRV-Tools.git"

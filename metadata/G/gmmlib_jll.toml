@@ -573,3 +573,24 @@ registered = 2026-06-11T08:36:22.000Z
             project = "repology.org/project/gmmlib"
             provenance = "git-tag"
             version = "22.10.0"
+
+["22.10.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.2+0/gmmlib.v22.10.2.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.2+0/gmmlib.v22.10.2.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.2+0/gmmlib.v22.10.2.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.2+0/gmmlib.v22.10.2.x86_64-linux-musl.tar.gz"]
+registered = 2026-12-17T16:49:52.000Z
+
+    [["22.10.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/a9693246b94492d340c5c6a173a7995d85e0c929/G/gmmlib/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/g/gmmlib/build_tarballs.jl/a9693246b94492d340c5c6a173a7995d85e0c929.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["22.10.2+0".artifact_metadata.sources]]
+        hash = "733c91a19baa65c40f4b1cf95a3991cc8c84d866"
+        type = "git"
+        url = "https://github.com/intel/gmmlib.git"
+
+            ["22.10.2+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/gmmlib"
+            provenance = "git-tag"
+            version = "22.10.2"

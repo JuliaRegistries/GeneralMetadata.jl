@@ -1,0 +1,65 @@
+["1.4.363+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Vulkan_ValidationLayers_jll.jl/releases/download/Vulkan_ValidationLayers-v1.4.363+0/Vulkan_ValidationLayers.v1.4.363.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-17T17:39:59.000Z
+
+    [["1.4.363+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/16b09f80db5fc9dc751e5b4831cfaaa51edabc39/V/Vulkan_ValidationLayers/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/v/vulkan_validationlayers/build_tarballs.jl/16b09f80db5fc9dc751e5b4831cfaaa51edabc39.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.4.363+0".artifact_metadata.sources]]
+        hash = "2ea16de84194ced9f7a9fa544f185a1c2717e1b6"
+        type = "git"
+        url = "https://github.com/KhronosGroup/Vulkan-ValidationLayers.git"
+
+            ["1.4.363+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/vulkan-validationlayers"
+            provenance = "git-tag"
+            version = "1.4.363"
+        [["1.4.363+0".artifact_metadata.sources]]
+        hash = "57f01541b3959f2528f769043396e882851a7e75"
+        type = "git"
+        url = "https://github.com/KhronosGroup/Vulkan-Utility-Libraries.git"
+
+            ["1.4.363+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/vulkan-utility-libraries"
+            provenance = "git-tag"
+            version = "1.4.363"
+        [["1.4.363+0".artifact_metadata.sources]]
+        hash = "496543121ce6419f23d6fa5d7194ba66c36212d2"
+        type = "git"
+        url = "https://github.com/KhronosGroup/SPIRV-Headers.git"
+
+            ["1.4.363+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/spirv-headers"
+            provenance = "git-tag"
+            version = "1.4.363.0"
+        [["1.4.363+0".artifact_metadata.sources]]
+        hash = "ef96ed763b43b59b33b31b362f09a02b729fa1c9"
+        type = "git"
+        url = "https://github.com/KhronosGroup/SPIRV-Tools.git"
+
+            ["1.4.363+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/spirv-tools"
+            provenance = "git-tag"
+            version = "2026.4"
+        [["1.4.363+0".artifact_metadata.sources]]
+        package = "Vulkan_Headers_jll"
+        type = "builddependency"
+        [["1.4.363+0".artifact_metadata.sources]]
+        package = "Xorg_libX11_jll"
+        type = "builddependency"
+        [["1.4.363+0".artifact_metadata.sources]]
+        package = "Xorg_libxcb_jll"
+        type = "builddependency"
+        [["1.4.363+0".artifact_metadata.sources]]
+        package = "Xorg_libXrandr_jll"
+        type = "builddependency"
+        [["1.4.363+0".artifact_metadata.sources]]
+        package = "Xorg_xorgproto_jll"
+        type = "builddependency"
+        [["1.4.363+0".artifact_metadata.sources]]
+        package = "Wayland_jll"
+        type = "builddependency"
