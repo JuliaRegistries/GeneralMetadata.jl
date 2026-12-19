@@ -1,0 +1,524 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.10"
+lazy_artifacts = false
+name = "oneAPI_Support"
+platforms = ["x86_64-linux-gnu-cxx11", "x86_64-w64-mingw32"]
+script = ["""cd ${WORKSPACE}/srcdir\n\n# a .conda package is a zip file holding a zstd-compressed tarball with the contents\nmkdir -p oneapi\nfor package in *.conda; do\n    unzip -q -o ${package} 'pkg-*.tar.zst' -d ${package%.conda}\n    LD_LIBRARY_PATH=${host_libdir} ${host_bindir}/zstd -dc ${package%.conda}/pkg-*.tar.zst | tar -x -C oneapi\n    # the packages ship their license and third-party notices in info/licenses, which we\n    # keep apart\n    mv oneapi/info/licenses/license.txt oneapi/info/licenses/tpp.txt ${package%.conda}/\ndone\n\nif [[ \"${target}\" == *-mingw* ]]; then\n    oneapi=${WORKSPACE}/srcdir/oneapi/Library\n    export CXXFLAGS=\"${CXXFLAGS} -I${oneapi}/include -I${includedir} -DSYCL_DISABLE_FSYCL_SYCLHPP_WARNING\"\n    export LDFLAGS=\"${LDFLAGS} /libpath:${oneapi}/lib\"\n\n    cd oneAPI.jl/deps\n    cmake -B build -S . -GNinja \\\n          -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN} \\\n          -DCMAKE_BUILD_TYPE=Release \\\n          -DCMAKE_INSTALL_PREFIX=${prefix}\n    ninja -C build -j ${nproc} install\n\n    # the libraries we need at run time; see the Windows products for how they're loaded.\n    # Hwloc_jll provides libhwloc-15.dll, so we don't ship Intel's copy.\n    cd ${oneapi}/bin\n    install -m 755 libmmd.dll umf.dll tcm.dll tbb12.dll \\\n                   sycl9.dll ur_win_proxy_loader.dll \\\n                   ur_adapter_level_zero.dll ur_adapter_level_zero_v2.dll \\\n                   mkl_sycl_blas.6.dll mkl_sycl_lapack.6.dll mkl_sycl_sparse.6.dll mkl_sycl_dft.6.dll \\\n                   mkl_core.3.dll mkl_sequential.3.dll mkl_tbb_thread.3.dll \\\n                   mkl_def.3.dll mkl_avx2.3.dll mkl_avx512.3.dll mkl_avx10.3.dll \\\n                   mkl_vml_def.3.dll mkl_vml_avx2.3.dll mkl_vml_avx512.3.dll mkl_vml_avx10.3.dll \\\n                   ${bindir}\nelse\n    # the libraries we need at run time, keeping their symlinks\n    mkdir -p ${libdir}\n    for lib in sycl ur_loader ur_adapter_level_zero ur_adapter_level_zero_v2 umf \\\n               svml irng imf intlc \\\n               mkl_sycl_blas mkl_sycl_lapack mkl_sycl_sparse mkl_sycl_dft \\\n               mkl_core mkl_intel_ilp64 mkl_sequential mkl_def mkl_avx2 mkl_avx512 mkl_avx10; do\n        cp -av oneapi/lib/lib${lib}.so* ${libdir}\n    done\n    rm -f ${libdir}/*-gdb.py\n\n    cd oneAPI.jl/deps\n    cmake -B build -S . -GNinja \\\n          -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN} \\\n          -DCMAKE_BUILD_TYPE=RelWithDebInfo \\\n          -DCMAKE_INSTALL_PREFIX=${prefix} \\\n          -DCMAKE_CXX_FLAGS=\"-isystem ${WORKSPACE}/srcdir/oneapi/include\" \\\n          -DCMAKE_SHARED_LINKER_FLAGS=\"-L${libdir}\"\n    ninja -C build -j ${nproc} install\nfi\n\n# the toolkit's components are distributed under different licenses: the compiler\n# runtime and Unified Runtime packages under the EULA, oneMKL (and on Windows oneTBB and\n# TCM) under the Simplified Software License, UMF under Apache 2.0. Each of those\n# components comes with its own notices for the third-party code it contains.\ncd ${WORKSPACE}/srcdir\ncp intel-sycl-rt/license.txt Intel-EULA-Developer-Tools.txt\ncp mkl/license.txt Intel-Simplified-Software-License.txt\ncp umf/license.txt UMF-Apache-2.0.txt\ncp intel-sycl-rt/tpp.txt third-party-programs-compiler-runtime.txt\ncp mkl/tpp.txt third-party-programs-oneMKL.txt\ncp umf/tpp.txt third-party-programs-UMF.txt\ninstall_license oneAPI.jl/LICENSE.md Intel-EULA-Developer-Tools.txt \\\n                Intel-Simplified-Software-License.txt UMF-Apache-2.0.txt \\\n                third-party-programs-*.txt\nif [[ \"${target}\" == *-mingw* ]]; then\n    cp tbb/tpp.txt third-party-programs-oneTBB.txt\n    cp tcm/tpp.txt third-party-programs-TCM.txt\n    install_license third-party-programs-oneTBB.txt third-party-programs-TCM.txt\nfi\n""", """if [[ \"${target}\" != x86_64-w64-mingw32 ]]; then\n    echo \"The MSVC toolchain only supports x86_64-w64-mingw32\" >&2\n    exit 1\nfi\n\ncd ${WORKSPACE}/srcdir\n# unpack Microsoft's headers and import libraries, without network access, by\n# putting the payloads where xwin caches its downloads\nfor payload in msvc-*; do\n    path=${payload#msvc-}\n    install -D -m 644 ${payload} xwin-cache/dl/${path//--//}\ndone\n# (one thread: xwin's parallel unpacking races on creating the same symlinks)\nRAYON_NUM_THREADS=1 xwin-*/xwin --accept-license --manifest vs-channel.json --cache-dir xwin-cache \\\n            splat --output ${WORKSPACE}/msvc\nmsvc=${WORKSPACE}/msvc\n\n# Bypass the MinGW compiler wrappers. llvm-mt lacks libxml2, so disable\n# manifest embedding for DLLs.\nCMAKE_TARGET_TOOLCHAIN=${WORKSPACE}/msvc.cmake\ncat > ${CMAKE_TARGET_TOOLCHAIN} <<EOF\nset(CMAKE_SYSTEM_NAME Windows)\nset(CMAKE_SYSTEM_PROCESSOR AMD64)\nset(CMAKE_C_COMPILER_TARGET x86_64-pc-windows-msvc)\nset(CMAKE_CXX_COMPILER_TARGET x86_64-pc-windows-msvc)\nset(CMAKE_C_COMPILER /opt/${MACHTYPE}/bin/clang-cl)\nset(CMAKE_CXX_COMPILER /opt/${MACHTYPE}/bin/clang-cl)\nset(CMAKE_LINKER /opt/${MACHTYPE}/bin/lld-link)\nset(CMAKE_AR /opt/${MACHTYPE}/bin/llvm-lib)\nset(CMAKE_RC_COMPILER /opt/${MACHTYPE}/bin/llvm-rc)\nset(CMAKE_MT /opt/${MACHTYPE}/bin/llvm-mt)\nset(CMAKE_C_FLAGS_INIT \"/imsvc${msvc}/crt/include /imsvc${msvc}/sdk/include/ucrt /imsvc${msvc}/sdk/include/um /imsvc${msvc}/sdk/include/shared\")\nset(CMAKE_CXX_FLAGS_INIT \"\\${CMAKE_C_FLAGS_INIT}\")\nset(CMAKE_EXE_LINKER_FLAGS_INIT \"/libpath:${msvc}/crt/lib/x86_64 /libpath:${msvc}/sdk/lib/um/x86_64 /libpath:${msvc}/sdk/lib/ucrt/x86_64\")\nset(CMAKE_SHARED_LINKER_FLAGS_INIT \"\\${CMAKE_EXE_LINKER_FLAGS_INIT} /MANIFEST:NO\")\nset(CMAKE_MODULE_LINKER_FLAGS_INIT \"\\${CMAKE_SHARED_LINKER_FLAGS_INIT}\")\nset(CMAKE_TRY_COMPILE_TARGET_TYPE STATIC_LIBRARY)\nEOF\ncd ${WORKSPACE}/srcdir\n\n# a .conda package is a zip file holding a zstd-compressed tarball with the contents\nmkdir -p oneapi\nfor package in *.conda; do\n    unzip -q -o ${package} 'pkg-*.tar.zst' -d ${package%.conda}\n    LD_LIBRARY_PATH=${host_libdir} ${host_bindir}/zstd -dc ${package%.conda}/pkg-*.tar.zst | tar -x -C oneapi\n    # the packages ship their license and third-party notices in info/licenses, which we\n    # keep apart\n    mv oneapi/info/licenses/license.txt oneapi/info/licenses/tpp.txt ${package%.conda}/\ndone\n\nif [[ \"${target}\" == *-mingw* ]]; then\n    oneapi=${WORKSPACE}/srcdir/oneapi/Library\n    export CXXFLAGS=\"${CXXFLAGS} -I${oneapi}/include -I${includedir} -DSYCL_DISABLE_FSYCL_SYCLHPP_WARNING\"\n    export LDFLAGS=\"${LDFLAGS} /libpath:${oneapi}/lib\"\n\n    cd oneAPI.jl/deps\n    cmake -B build -S . -GNinja \\\n          -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN} \\\n          -DCMAKE_BUILD_TYPE=Release \\\n          -DCMAKE_INSTALL_PREFIX=${prefix}\n    ninja -C build -j ${nproc} install\n\n    # the libraries we need at run time; see the Windows products for how they're loaded.\n    # Hwloc_jll provides libhwloc-15.dll, so we don't ship Intel's copy.\n    cd ${oneapi}/bin\n    install -m 755 libmmd.dll umf.dll tcm.dll tbb12.dll \\\n                   sycl9.dll ur_win_proxy_loader.dll \\\n                   ur_adapter_level_zero.dll ur_adapter_level_zero_v2.dll \\\n                   mkl_sycl_blas.6.dll mkl_sycl_lapack.6.dll mkl_sycl_sparse.6.dll mkl_sycl_dft.6.dll \\\n                   mkl_core.3.dll mkl_sequential.3.dll mkl_tbb_thread.3.dll \\\n                   mkl_def.3.dll mkl_avx2.3.dll mkl_avx512.3.dll mkl_avx10.3.dll \\\n                   mkl_vml_def.3.dll mkl_vml_avx2.3.dll mkl_vml_avx512.3.dll mkl_vml_avx10.3.dll \\\n                   ${bindir}\nelse\n    # the libraries we need at run time, keeping their symlinks\n    mkdir -p ${libdir}\n    for lib in sycl ur_loader ur_adapter_level_zero ur_adapter_level_zero_v2 umf \\\n               svml irng imf intlc \\\n               mkl_sycl_blas mkl_sycl_lapack mkl_sycl_sparse mkl_sycl_dft \\\n               mkl_core mkl_intel_ilp64 mkl_sequential mkl_def mkl_avx2 mkl_avx512 mkl_avx10; do\n        cp -av oneapi/lib/lib${lib}.so* ${libdir}\n    done\n    rm -f ${libdir}/*-gdb.py\n\n    cd oneAPI.jl/deps\n    cmake -B build -S . -GNinja \\\n          -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN} \\\n          -DCMAKE_BUILD_TYPE=RelWithDebInfo \\\n          -DCMAKE_INSTALL_PREFIX=${prefix} \\\n          -DCMAKE_CXX_FLAGS=\"-isystem ${WORKSPACE}/srcdir/oneapi/include\" \\\n          -DCMAKE_SHARED_LINKER_FLAGS=\"-L${libdir}\"\n    ninja -C build -j ${nproc} install\nfi\n\n# the toolkit's components are distributed under different licenses: the compiler\n# runtime and Unified Runtime packages under the EULA, oneMKL (and on Windows oneTBB and\n# TCM) under the Simplified Software License, UMF under Apache 2.0. Each of those\n# components comes with its own notices for the third-party code it contains.\ncd ${WORKSPACE}/srcdir\ncp intel-sycl-rt/license.txt Intel-EULA-Developer-Tools.txt\ncp mkl/license.txt Intel-Simplified-Software-License.txt\ncp umf/license.txt UMF-Apache-2.0.txt\ncp intel-sycl-rt/tpp.txt third-party-programs-compiler-runtime.txt\ncp mkl/tpp.txt third-party-programs-oneMKL.txt\ncp umf/tpp.txt third-party-programs-UMF.txt\ninstall_license oneAPI.jl/LICENSE.md Intel-EULA-Developer-Tools.txt \\\n                Intel-Simplified-Software-License.txt UMF-Apache-2.0.txt \\\n                third-party-programs-*.txt\nif [[ \"${target}\" == *-mingw* ]]; then\n    cp tbb/tpp.txt third-party-programs-oneTBB.txt\n    cp tcm/tpp.txt third-party-programs-TCM.txt\n    install_license third-party-programs-oneTBB.txt third-party-programs-TCM.txt\nfi\n"""]
+toplevel_block = ""
+version = "v0.12.1"
+
+[[build_options]]
+compression_format = "\"gzip\""
+preferred_gcc_version = "v\"8.0.0\""
+[[build_options]]
+compression_format = "\"gzip\""
+preferred_llvm_version = "v\"19.0.0\""
+
+[[dependencies]]
+compat = ""
+name = "Zstd_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "oneAPI_Level_Zero_Headers_jll"
+platforms = ["any"]
+top_level = false
+type = "builddependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "OpenCL_Headers_jll"
+platforms = ["any"]
+top_level = false
+type = "builddependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "1.32.0"
+compat = "1.32"
+name = "oneAPI_Level_Zero_Loader_jll"
+platforms = ["x86_64-linux-gnu-cxx11"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "2.5.0"
+compat = "2.5"
+name = "Hwloc_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = "14.51.36247"
+name = "MSVCRuntime_jll"
+platforms = ["x86_64-w64-mingw32"]
+top_level = false
+type = "runtimedependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["liboneapi_support"]
+type = "lib"
+variable_name = "liboneapi_support"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libmmd"]
+type = "lib"
+variable_name = "libmmd"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["umf"]
+type = "lib"
+variable_name = "libumf"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["tcm"]
+type = "lib"
+variable_name = "libtcm"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["tbb12"]
+type = "lib"
+variable_name = "libtbb"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["mkl_core.3"]
+type = "lib"
+variable_name = "libmkl_core"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["mkl_sequential.3"]
+type = "lib"
+variable_name = "libmkl_sequential"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["mkl_tbb_thread.3"]
+type = "lib"
+variable_name = "libmkl_tbb_thread"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["ur_win_proxy_loader"]
+type = "lib"
+variable_name = "libur_win_proxy_loader"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["sycl9"]
+type = "lib"
+variable_name = "libsycl"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["mkl_sycl_blas.6"]
+type = "lib"
+variable_name = "libmkl_sycl_blas"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["mkl_sycl_lapack.6"]
+type = "lib"
+variable_name = "libmkl_sycl_lapack"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["mkl_sycl_sparse.6"]
+type = "lib"
+variable_name = "libmkl_sycl_sparse"
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["mkl_sycl_dft.6"]
+type = "lib"
+variable_name = "libmkl_sycl_dft"
+
+[[sources]]
+hash = "161590ec60652e76414df004b2d38f28b5c16c52"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/JuliaGPU/oneAPI.jl"
+[[sources]]
+filename = "intel-sycl-rt.conda"
+hash = "2adad39e2c186ff3c52fee0db971364a6c725c65f454bdc4fda64d2c4fd7ade5"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/intel-sycl-rt-2026.2.1-intel_990.conda"
+[[sources]]
+filename = "intel-cmplr-lib-ur.conda"
+hash = "dd26c5e04711bb2741a00b9abb0313424ca997529ae0923b7abfaea3af6170ce"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/intel-cmplr-lib-ur-2026.2.1-intel_990.conda"
+[[sources]]
+filename = "intel-cmplr-lib-rt.conda"
+hash = "e29e1526193fea698ea3c9122b79450deae0ddb398e6430df22455f28aa32e4e"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/intel-cmplr-lib-rt-2026.2.1-intel_990.conda"
+[[sources]]
+filename = "umf.conda"
+hash = "c03620790e30221f2087fbc843c7a40c2bbe38c1c3ffb6b48b997b8607d1807b"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/umf-1.2.0-intel_116.conda"
+[[sources]]
+filename = "mkl.conda"
+hash = "3334fae14991807a47e09dc2184004b9b22cd44d46b12aa6fa2b3a3d3b797122"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/mkl-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "mkl-include.conda"
+hash = "ceb93cd0c455cdc9ac7b58a3a77a3170eefd47710db38af8857cfe52a367656e"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/mkl-include-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-include.conda"
+hash = "73f31056f9a228906d0f7ada4172e77181c5f6fd8df32b73767bc97f7be24351"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-include-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-blas.conda"
+hash = "765e9254bbde3fcf06f75f428c04591d84fcd9cceb7031b0a3af8ad7f6a0e8b8"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-blas-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-lapack.conda"
+hash = "4c02171d5435c70bf186cbd61ad85e85f8d946faaf1b0952a5a0c4635f6274db"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-lapack-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-sparse.conda"
+hash = "d5a8f9bc4694852941d84d113b3e38243d250579af114e7ec21c9e41d9f24c1a"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-sparse-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "onemkl-sycl-dft.conda"
+hash = "6690fce4b30a5fa1d4d0eaae0f26a9cdf509d4817fca76126e3747b06d2a40e1"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-dft-2026.2.2-intel_7.conda"
+[[sources]]
+filename = "intel-sycl-rt.conda"
+hash = "4a6871b079710527bd07a6058eb1128a976c9b2648422e606ed6f7c81eeac8ea"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/intel-sycl-rt-2026.2.1-intel_991.conda"
+[[sources]]
+filename = "intel-cmplr-lib-ur.conda"
+hash = "b6615892c4e5270225468fa5244523673aac552817efcd78d4e351572c084746"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/intel-cmplr-lib-ur-2026.2.1-intel_991.conda"
+[[sources]]
+filename = "intel-cmplr-lib-rt.conda"
+hash = "f9ec4836078884e0dd156cee11576456056b9646f7acda8226a0271a88c52ba4"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/intel-cmplr-lib-rt-2026.2.1-intel_991.conda"
+[[sources]]
+filename = "umf.conda"
+hash = "1c0b92114cc85ac834b232fa4b4276614965beb5ee53e0c0370c486b3674043d"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/umf-1.2.0-intel_117.conda"
+[[sources]]
+filename = "tcm.conda"
+hash = "13615cd15684db06d3589ce8e56e058cf134ab0f07b4c3e2f1e54ef6f501db88"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/tcm-1.6.0-intel_179.conda"
+[[sources]]
+filename = "tbb.conda"
+hash = "7ef3fa70a589b249a6fdb1767714a7b8176e7e982263c87f1a2936e8266a3bae"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/tbb-2023.3.0-vc14_intel_380.conda"
+[[sources]]
+filename = "mkl.conda"
+hash = "9affed38f2164994093d2f14c39e8f4e1c9898d6a2705de931855ed76fb13828"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/mkl-2026.2.2-intel_6.conda"
+[[sources]]
+filename = "mkl-include.conda"
+hash = "da9d5f6a1486fe33e76430e091cc3fabca3589ea1672a38b9dec67d1a806dee6"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/mkl-include-2026.2.2-intel_6.conda"
+[[sources]]
+filename = "mkl-devel.conda"
+hash = "bb50cabeab561867c2eba78110524e4548d73bbfce0c02e81d673627b2d17e6c"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/mkl-devel-2026.2.2-intel_6.conda"
+[[sources]]
+filename = "mkl-devel-dpcpp.conda"
+hash = "cbbb6ae79fe4d9d0e8e2bd2f08cf8cf32c7adfd49fd9bc1cdd1f321258aea961"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/mkl-devel-dpcpp-2026.2.2-intel_6.conda"
+[[sources]]
+filename = "onemkl-sycl-include.conda"
+hash = "6421a4c0fde4159f83c0b0fefdb9086aeb90b892f9f06319d0aae8b0a84a771a"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-include-2026.2.2-intel_6.conda"
+[[sources]]
+filename = "onemkl-sycl-blas.conda"
+hash = "b51121e4d7d3dc56b00719f7edef5a6002a430f0d173982e8cc565326f392d4c"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-blas-2026.2.2-intel_6.conda"
+[[sources]]
+filename = "onemkl-sycl-lapack.conda"
+hash = "9b01053083c771ee813c4df90d6d5cda491db4e9323cb012c217de6325132ad5"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-lapack-2026.2.2-intel_6.conda"
+[[sources]]
+filename = "onemkl-sycl-sparse.conda"
+hash = "fe254ed8eee46f893df009e0749381c0d173052418a7b19e6a09006ef82b0f51"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-sparse-2026.2.2-intel_6.conda"
+[[sources]]
+filename = "onemkl-sycl-dft.conda"
+hash = "8cc0c37fc9368e7dc3947d0783a074bcfeb05305435bc2dee4291325483c2686"
+type = "file"
+url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-dft-2026.2.2-intel_6.conda"
+[[sources]]
+hash = "d870eb4b2f390878af6da1ccd3cf321d22fcb72720984853b4be732ae597fc88"
+type = "archive"
+unpack_target = ""
+url = "https://github.com/Jake-Shadle/xwin/releases/download/0.10.0/xwin-0.10.0-x86_64-unknown-linux-musl.tar.gz"
+[[sources]]
+filename = "vs-channel.json"
+hash = "14ccdd4929aa08b2a381f35cb19b2fd65242db2fa2a7dd387c595b817a7ed99b"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/818333a1-5ddd-4c7f-90ab-8c5c9d9fe944/ed3b9b0dbf7910ab676d62db93031fe6709954463e9da2d13c1bd62f36328991/VisualStudio.17.Release.chman"
+[[sources]]
+filename = "msvc-pkg_manifest_f026598c793676fad0c8dfd413108f108123689687c6f04063d6d8119c11bcb4.vsman"
+hash = "bd78f6c7cb9edc1e9247ef071a42c47fb0a5fe5c5636a118744c8388d801dae1"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/818333a1-5ddd-4c7f-90ab-8c5c9d9fe944/f026598c793676fad0c8dfd413108f108123689687c6f04063d6d8119c11bcb4/VisualStudio.vsman"
+[[sources]]
+filename = "msvc-Microsoft.VC.14.44.17.14.CRT.Headers.base.vsix"
+hash = "852382a9aa73502b7849c1bcadfb603ba7175c4e8b60e6aba03c7de711d4ece5"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/c610cd8c-801b-44b8-a80a-82cc382aeb43/852382a9aa73502b7849c1bcadfb603ba7175c4e8b60e6aba03c7de711d4ece5/Microsoft.VC.14.44.17.14.CRT.Headers.base.vsix"
+[[sources]]
+filename = "msvc-Microsoft.VC.14.44.17.14.CRT.x64.Desktop.base.vsix"
+hash = "f01f701a7bcd9587a340898c851424f6a52bb913a70c185ff0d5bf0288c5831a"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/67cf767c-5e71-47c2-a54a-cd5631e28942/f01f701a7bcd9587a340898c851424f6a52bb913a70c185ff0d5bf0288c5831a/Microsoft.VC.14.44.17.14.CRT.x64.Desktop.base.vsix"
+[[sources]]
+filename = "msvc-Microsoft.VC.14.44.17.14.CRT.x64.Store.base.vsix"
+hash = "9135b03c0df53c7a0aa9bef7230a1c2ff4263a0ee7baa7e419d034f484f6bb56"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/67cf767c-5e71-47c2-a54a-cd5631e28942/9135b03c0df53c7a0aa9bef7230a1c2ff4263a0ee7baa7e419d034f484f6bb56/Microsoft.VC.14.44.17.14.CRT.x64.Store.base.vsix"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_headers.msi"
+hash = "a5eb35e4e836294000a72d92d18bb974de35441b1ba6ef6ff3e6a35fb39c702f"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20Desktop%20Headers%20x86-x86_en-us.msi"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_headers--07a57cdb41ba28cced14005f087267be.cab"
+hash = "1ce4cd97ce82e7b00882deb7b0e1e57399ec6f432ed08d84ae3caca1945aeccd"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/07a57cdb41ba28cced14005f087267be.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_headers--2e876dd22fa5e6785f137e3422dd50ec.cab"
+hash = "e1b42d05fb550f843ef12767dacea7e4c1056de690202cf645d28b5b1ffdb352"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/2e876dd22fa5e6785f137e3422dd50ec.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_headers--4fe4c8b88812f5339018c0eef95acdb9.cab"
+hash = "10f4d14676576f731cd9841be48b7dd1a468f087399c84da22fcf4d011aa35aa"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/4fe4c8b88812f5339018c0eef95acdb9.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_libs_x86_64.msi"
+hash = "07b8711bd09a5d393b44acd893c5a4fb22fb5b209b537fe955d9e4eaa78e1cb5"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20Desktop%20Libs%20x64-x86_en-us.msi"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_libs_x86_64--58314d0646d7e1a25e97c902166c3155.cab"
+hash = "5af04452d9edf7222379c4e4c921c8fb5b44432768ee6250160b817efe151a79"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/58314d0646d7e1a25e97c902166c3155.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_headers.msi"
+hash = "f03974f3b8ab3539b7242a8b97b2b75faf777685eb507c0bf26b5e45638e65e1"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Headers-x86_en-us.msi"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_headers--766c0ffd568bbb31bf7fb6793383e24a.cab"
+hash = "b48082170e255d12da08a2ad924cbc0ad165e748bf0ff3f294760ef0f7c02499"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/766c0ffd568bbb31bf7fb6793383e24a.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_headers--8125ee239710f33ea485965f76fae646.cab"
+hash = "651a4af712b84feb5ed1e6d49e2e5e7ab24cc4e1395922840a950c21a90dcd7b"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/8125ee239710f33ea485965f76fae646.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_headers--c0aa6d435b0851bf34365aadabd0c20f.cab"
+hash = "ef6463de6a8620229c66a6d31437cdf881efc6e4862a1f9da0976268e4e89436"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/c0aa6d435b0851bf34365aadabd0c20f.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_headers_onecoreuap.msi"
+hash = "000706c5007e2427b9b1b6ced1fa21851e17ee53434bdb9897aa46565d172eed"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Headers%20OnecoreUap-x86_en-us.msi"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_headers_onecoreuap--e89e3dcbb016928c7e426238337d69eb.cab"
+hash = "7981480b62cab7b75f8827cc92e4a53ecb39fe2abbde30fd76ac24a7f80c4bb6"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/e89e3dcbb016928c7e426238337d69eb.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_libs.msi"
+hash = "6e178ba010e8217ec34bedd636190e2b1eacc17c49029989a447b1a1cbc7ac72"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Libs-x86_en-us.msi"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_libs--05047a45609f311645eebcac2739fc4c.cab"
+hash = "73da9b2dba27bdcc4dc3edb93c6d3b2d9105507628a941e4566f9d7fd68a9d85"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/05047a45609f311645eebcac2739fc4c.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_libs--13d68b8a7b6678a368e2d13ff4027521.cab"
+hash = "e748753d8a519dab087464334f029faead4529ae76e6a83bf9bcf19b551b5321"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/13d68b8a7b6678a368e2d13ff4027521.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_libs--463ad1b0783ebda908fd6c16a4abfe93.cab"
+hash = "a3f558196dced66916937dd4011780ebf066027a29e2263750b205e550be6dfa"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/463ad1b0783ebda908fd6c16a4abfe93.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_libs--5a22e5cde814b041749fb271547f4dd5.cab"
+hash = "a145dbce9edf79f6028bf58e67d0f9680be1c080df49a26cea0cc695f8ce8d74"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/5a22e5cde814b041749fb271547f4dd5.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_libs--e10768bb6e9d0ea730280336b697da66.cab"
+hash = "6dd0a318402f912c017f6916c33db4eb82d508b718e30e1ae23987d5db1b6a12"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/e10768bb6e9d0ea730280336b697da66.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_store_libs--f9b24c8280986c0683fbceca5326d806.cab"
+hash = "e5254718441412b551fc53efb164dce9e8d0ed9eed356e22d02482d6bb786513"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/f9b24c8280986c0683fbceca5326d806.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_uap_headers.msi"
+hash = "32592494e62b3dea15a0f1a66084dc2a3b06cb1ad06b9bcb3af2f8b3f69151da"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20OnecoreUap%20Headers%20x86-x86_en-us.msi"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_uap_headers--f2e05dfd38ed343d3de77209cf3ecdae.cab"
+hash = "ea067294bf3e4a9ec59520831235a74897210d70ed892f2c5bcf24e2cca6ad8a"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/f2e05dfd38ed343d3de77209cf3ecdae.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_x64_headers.msi"
+hash = "86b2ff056ac52d45cf66bed5989ec4093a495c3ff57de6bbf196ec44d93cbee0"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20Desktop%20Headers%20x64-x86_en-us.msi"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_x64_headers--d1de88680a8e53fe75e01e94dc0ed767.cab"
+hash = "974ff1a4a295a18de7f1e17f86ee8fbd0ee2873370a71ce560e221814e6121ab"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/d1de88680a8e53fe75e01e94dc0ed767.cab"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_x64_uap_headers.msi"
+hash = "cb9a16e3f2ebd361a2f9203db795e321ef55f1149842f86e940ccef52c1e5fe2"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20OnecoreUap%20Headers%20x64-x86_en-us.msi"
+[[sources]]
+filename = "msvc-Win11SDK_10.0.26100_x64_uap_headers--b0656253ef2f688d2982eafa2e73f621.cab"
+hash = "03f88492c804dbbabf257d905662353522329f988ee9c2e9f1b6d48fcb44db5a"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/b0656253ef2f688d2982eafa2e73f621.cab"
+[[sources]]
+filename = "msvc-ucrt.msi"
+hash = "54448641eef058318b540188245a62982f97ccc462c0c1c1cf3c6d771e26f214"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/fb762014-2a36-4840-8a24-7ff61d1ee019/975874342d151b32b3f4e0eac90db7c8/universal%20crt%20headers%20libraries%20and%20sources-x86_en-us.msi"
+[[sources]]
+filename = "msvc-ucrt--16ab2ea2187acffa6435e334796c8c89.cab"
+hash = "fd8099addd4b177bc38e1c25ead2f1237a3b92979c2b7083eb756c7ff4549f83"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8c0441e7-98ee-40ae-9a5a-127bcd5f4c52/a4e7a0a15baf966e92c612347f058e7d/16ab2ea2187acffa6435e334796c8c89.cab"
+[[sources]]
+filename = "msvc-ucrt--2868a02217691d527e42fe0520627bfa.cab"
+hash = "351c9fb52417528084206c13fde01992031e2a79fbbe94e808963ed6470610af"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8c0441e7-98ee-40ae-9a5a-127bcd5f4c52/0c73cc42594f36fcb900543d5ae1c5d4/2868a02217691d527e42fe0520627bfa.cab"
+[[sources]]
+filename = "msvc-ucrt--6ee7bbee8435130a869cf971694fd9e2.cab"
+hash = "96d28a324939c9a6bbceb3acfa1061525a0e63ad95ae286a5778ed3e8ae366fa"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/fa0c8bc3-bd08-4c37-a465-4d6b8c951bf6/65b6615dbccc5ab984a6602bccc2fddf/6ee7bbee8435130a869cf971694fd9e2.cab"
+[[sources]]
+filename = "msvc-ucrt--78fa3c824c2c48bd4a49ab5969adaaf7.cab"
+hash = "f4737a26feb8b380788379b2a7710ad306bfb1bf13f5177361f2a0b29dc25737"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/7d9e4bde-cfb6-4a65-9cf1-8c013670a545/c83ab50003c24faecb1712c036583913/78fa3c824c2c48bd4a49ab5969adaaf7.cab"
+[[sources]]
+filename = "msvc-ucrt--7afc7b670accd8e3cc94cfffd516f5cb.cab"
+hash = "495312c864a202eb3301cc63e919f5e83d14c8cde07bf9ebf8054332fa9c7c25"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/4a925113-4714-47d1-8e22-1d149bb57d9f/f0aa309e7ce05004accdc494ea5be759/7afc7b670accd8e3cc94cfffd516f5cb.cab"
+[[sources]]
+filename = "msvc-ucrt--80dcdb79b8a5960a384abe5a217a7e3a.cab"
+hash = "37af50386bf3b5afc2f4117af9988c0bec85e65ae5a9c3a6f0e83eda3a1cd168"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/7d9e4bde-cfb6-4a65-9cf1-8c013670a545/bb8935c38f52f40c6ff4499e5ce22636/80dcdb79b8a5960a384abe5a217a7e3a.cab"
+[[sources]]
+filename = "msvc-ucrt--96076045170fe5db6d5dcf14b6f6688e.cab"
+hash = "a8ec9e2ff216856ad9fdcd6516092c08f33adefbfdc696113f6f31552e7cf138"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/8c0441e7-98ee-40ae-9a5a-127bcd5f4c52/c01c850a877e91acdac97a613c6ba339/96076045170fe5db6d5dcf14b6f6688e.cab"
+[[sources]]
+filename = "msvc-ucrt--a1e2a83aa8a71c48c742eeaff6e71928.cab"
+hash = "c777aea86b4126c90b7ae9017a2bf753f57b9dd450761db7d312d5bd8f5874fa"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/7d9e4bde-cfb6-4a65-9cf1-8c013670a545/c1b2fdd6a1d50f343b8ed11484250233/a1e2a83aa8a71c48c742eeaff6e71928.cab"
+[[sources]]
+filename = "msvc-ucrt--b2f03f34ff83ec013b9e45c7cd8e8a73.cab"
+hash = "d0edd2447f7314f283f61b3db56eb65e01ca2b6f24bd4be52aaa285466fbc1ff"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/4a925113-4714-47d1-8e22-1d149bb57d9f/6d97f0ae0c61820e66c6ac988de5f096/b2f03f34ff83ec013b9e45c7cd8e8a73.cab"
+[[sources]]
+filename = "msvc-ucrt--beb5360d2daaa3167dea7ad16c28f996.cab"
+hash = "3120fb967c9bd33edf5e44370a52708f27c1e249e39bad07f9cb745d094de7fb"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/4a925113-4714-47d1-8e22-1d149bb57d9f/8ab6a768c40050b35631171e8506e5e2/beb5360d2daaa3167dea7ad16c28f996.cab"
+[[sources]]
+filename = "msvc-ucrt--f9ff50431335056fb4fbac05b8268204.cab"
+hash = "212c2e08ca3aafb8111f780de5b97d5d921b7e0c4346f1455434907c263eb414"
+type = "file"
+url = "https://download.visualstudio.microsoft.com/download/pr/7d9e4bde-cfb6-4a65-9cf1-8c013670a545/e30af4713083de082115ef655cc31621/f9ff50431335056fb4fbac05b8268204.cab"
