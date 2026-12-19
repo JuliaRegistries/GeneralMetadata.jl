@@ -1,0 +1,34 @@
+augment_platform_block = ""
+dependencies = []
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "JuliaNVTXCallbacks"
+platforms = ["x86_64-linux-gnu", "powerpc64le-linux-gnu", "aarch64-linux-gnu", "x86_64-w64-mingw32"]
+script = """cd ${WORKSPACE}/srcdir/NVTX.jl/deps\nmkdir -p ${libdir}\n${CC} -std=c99 -O2 -fPIC -shared -I${WORKSPACE}/srcdir/NVTX/c/include -o ${libdir}/libjulia_nvtx_callbacks.${dlext} callbacks.c \ninstall_license /usr/share/licenses/MIT\n"""
+toplevel_block = ""
+version = "v0.2.2"
+
+[build_options]
+compression_format = "\"gzip\""
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libjulia_nvtx_callbacks"]
+type = "lib"
+variable_name = "libjulia_nvtx_callbacks"
+
+[[sources]]
+hash = "4f37e799ccc6b70c39979b53a4c24488ee3fe0ae"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/NVIDIA/NVTX"
+[[sources]]
+hash = "f562b128d79b56c6ea1b89e21a38c83d59c1e0a6"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/simonbyrne/NVTX.jl"

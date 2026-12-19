@@ -84,3 +84,28 @@ registered = 2022-11-29T22:18:52.000Z
         hash = "f562b128d79b56c6ea1b89e21a38c83d59c1e0a6"
         type = "git"
         url = "https://github.com/simonbyrne/NVTX.jl"
+
+["0.2.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.2+0/JuliaNVTXCallbacks.v0.2.2.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.2+0/JuliaNVTXCallbacks.v0.2.2.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.2+0/JuliaNVTXCallbacks.v0.2.2.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/JuliaNVTXCallbacks_jll.jl/releases/download/JuliaNVTXCallbacks-v0.2.2+0/JuliaNVTXCallbacks.v0.2.2.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-18T18:35:42.000Z
+
+    [["0.2.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/d8e6b55acf6973d6af8888f12de05c5478181dc9/J/JuliaNVTXCallbacks/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/j/julianvtxcallbacks/build_tarballs.jl/d8e6b55acf6973d6af8888f12de05c5478181dc9.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.2.2+0".artifact_metadata.sources]]
+        hash = "4f37e799ccc6b70c39979b53a4c24488ee3fe0ae"
+        type = "git"
+        url = "https://github.com/NVIDIA/NVTX"
+
+            ["0.2.2+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/nvtx"
+            provenance = "git-tag"
+            version = "3.2.2"
+        [["0.2.2+0".artifact_metadata.sources]]
+        hash = "f562b128d79b56c6ea1b89e21a38c83d59c1e0a6"
+        type = "git"
+        url = "https://github.com/simonbyrne/NVTX.jl"

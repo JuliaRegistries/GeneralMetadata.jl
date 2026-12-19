@@ -9,3 +9,7 @@ registered = 2025-11-05T22:02:59.000Z
 ["0.1.4"]
 artifact_urls = []
 registered = 2025-11-11T19:31:51.000Z
+
+["0.1.5"]
+artifact_urls = ["https://caltech.box.com/shared/static/13xeg76obc5cc73h2sqzhogx0hr97poz.gz", "https://caltech.box.com/shared/static/8mo7azrz0gukdtmo2oi0dtvdt1v3t3tv.gz", "https://caltech.box.com/shared/static/j63uak557kw7tlzb3dgwifoaeczekzm4.gz", "https://caltech.box.com/shared/static/jbgtyt6oq9lxvk8il5zzck6k581q7f3k.gz"]
+registered = 2026-12-18T23:11:20.000Z
