@@ -235,3 +235,22 @@ registered = 2026-12-15T09:59:31.000Z
         [["1.6.2+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/ae10acf338932c52b9f94e268abd1190b31c7d7b/T/TetGen/TetGen@1.6/cwrapper"
+
+["1.6.3+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.i686-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/TetGen_jll.jl/releases/download/TetGen-v1.6.3+0/TetGen.v1.6.3.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-19T07:23:26.000Z
+
+    [["1.6.3+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/3e7886b7ad1a3531081d7a4cd95a3b05c17be1db/T/TetGen/TetGen@1.6/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/t/tetgen/tetgen@1.6/build_tarballs.jl/3e7886b7ad1a3531081d7a4cd95a3b05c17be1db.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.6.3+0".artifact_metadata.sources]]
+        hash = "1a5be7bb1bbc5b47fe7273100a905be5a6dbcc98"
+        type = "git"
+        url = "https://codeberg.org/TetGen/TetGen"
+        [["1.6.3+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/3e7886b7ad1a3531081d7a4cd95a3b05c17be1db/T/TetGen/TetGen@1.6/cwrapper"
