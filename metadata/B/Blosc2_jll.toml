@@ -1345,3 +1345,27 @@ registered = 2026-12-10T14:03:55.000Z
         [["302.900.200+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/2d6d8feecf5866b223a2dd288f8cabeccffdb2b2/B/Blosc2/bundled"
+
+["302.1000.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Blosc2_jll.jl/releases/download/Blosc2-v302.1000.0+0/Blosc2.v302.1000.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-19T17:29:32.000Z
+
+    [["302.1000.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/3d517c4f6b7b2bfe83e09a1ee162a9857225f04d/B/Blosc2/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/b/blosc2/build_tarballs.jl/3d517c4f6b7b2bfe83e09a1ee162a9857225f04d.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["302.1000.0+0".artifact_metadata.sources]]
+        hash = "b04e42ed53e432a4cb0834dbb12cd939b030f3f2"
+        type = "git"
+        url = "https://github.com/Blosc/c-blosc2.git"
+
+            ["302.1000.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/c-blosc2"
+            provenance = "git-tag"
+            version = "3.10.0"
+        [["302.1000.0+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/3d517c4f6b7b2bfe83e09a1ee162a9857225f04d/B/Blosc2/bundled"

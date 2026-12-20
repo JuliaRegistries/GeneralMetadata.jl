@@ -386,3 +386,27 @@ registered = 2026-11-20T17:18:23.000Z
         [["4.5.1+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/8146479e360ebcd8122f868cfd4213e01b959503/C/CMake/bundled"
+
+["4.5.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.i686-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/CMake_jll.jl/releases/download/CMake-v4.5.2+0/CMake.v4.5.2.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-19T17:52:49.000Z
+
+    [["4.5.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/03338d7d73c44944f9d054f45f607589b1059919/C/CMake/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/cmake/build_tarballs.jl/03338d7d73c44944f9d054f45f607589b1059919.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["4.5.2+0".artifact_metadata.sources]]
+        hash = "0bca5ed0ddac81c0201c8ff9979e495cf16c7ca0"
+        type = "git"
+        url = "https://github.com/Kitware/CMake"
+
+            ["4.5.2+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/cmake"
+            provenance = "git-tag"
+            version = "4.5.2"
+        [["4.5.2+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/03338d7d73c44944f9d054f45f607589b1059919/C/CMake/bundled"
