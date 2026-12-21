@@ -1,0 +1,23 @@
+augment_platform_block = ""
+dependencies = []
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "oneAPI_Support_Headers"
+script = """cd $WORKSPACE/srcdir\nunzip -d oneapi-headers oneapi-headers.whl\ncd oneapi-headers/onemkl_sycl_include-2026.3.0.data/data\n\nmkdir $includedir\ncp -r include/oneapi $includedir\n\ninstall_license $WORKSPACE/srcdir/oneapi-headers/onemkl_sycl_include-2026.3.0.dist-info/LICENSE.txt\n"""
+toplevel_block = ""
+version = "v2026.3.0"
+
+[build_options]
+compression_format = "\"gzip\""
+
+[[products]]
+paths = ["include/oneapi/mkl.hpp"]
+type = "file"
+variable_name = "mkl_hpp"
+
+[[sources]]
+filename = "oneapi-headers.whl"
+hash = "c702c33dfbaaad23ce9ff25af65ae99217f441eda5193385ff1ef31516875dba"
+type = "file"
+url = "https://files.pythonhosted.org/packages/49/eb/8baded804f375b4bd820d3dde419d9621af0cd17a4c8e20bcc2e13bc39fb/onemkl_sycl_include-2026.3.0-py2.py3-none-manylinux_2_28_x86_64.whl"

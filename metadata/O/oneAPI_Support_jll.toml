@@ -3030,3 +3030,306 @@ registered = 2026-12-19T09:31:39.000Z
         [["0.12.1+0".artifact_metadata.sources]]
         package = "OpenCL_Headers_jll"
         type = "builddependency"
+
+["0.13.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/oneAPI_Support_jll.jl/releases/download/oneAPI_Support-v0.13.0+0/oneAPI_Support.v0.13.0.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/oneAPI_Support_jll.jl/releases/download/oneAPI_Support-v0.13.0+0/oneAPI_Support.v0.13.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-21T14:09:54.000Z
+
+    [["0.13.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/acb1e62801a59e4ea1147c3991456eeef1716b85/O/oneAPI_Support/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/o/oneapi_support/build_tarballs.jl/acb1e62801a59e4ea1147c3991456eeef1716b85.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "b623e466b97091d4fd95fd32f0366cf371af9941"
+        type = "git"
+        url = "https://github.com/JuliaGPU/oneAPI.jl"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "b273a8a681f2583eaf0d8464f9e62669a8bd2f30301d7543dbe3265abcf531bf"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/intel-sycl-rt-2026.3.0-intel_625.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "bf7b7c75cdf79d11616b218875bc377162ba7b5c866f0939cb8decade31a5525"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/intel-cmplr-lib-ur-2026.3.0-intel_625.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "74eb368ecb09a69a7889a46cdc75229b8865404042efeeae1d5aafd4328ea77c"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/intel-cmplr-lib-rt-2026.3.0-intel_625.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "e339d9106bf5771aef8d9d9ed945dd1e3dc885d86c7f6ebd00814bb747f73ea1"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/umf-1.3.0-intel_129.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "f68d11053d5e986752d55f2b72f9e9eb0e7566883f8ef18a3fb42225e1d83ae6"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/mkl-2026.3.0-intel_543.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "97d961fc88e6409aea2d7d3056753356aacc3d0bbee7ad2acc0320e5fe2026da"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/mkl-include-2026.3.0-intel_543.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "1233b37d94abbc83e87e40dea7d3bf36a06a4077242888ad61ee395b02237c55"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-include-2026.3.0-intel_543.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "bfb811f8378a56104c27b3e78a1addffc04ced66ffc92d7146f6a7d06351c8ea"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-blas-2026.3.0-intel_543.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "0a61de94ab7cce85da47fe2ce3960bb4902493d3db1fbe8f4a527c85b28ce357"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-lapack-2026.3.0-intel_543.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "951b72a010d12d617552792df0bea7a649fae1d96b63480214c644f7778ecdd2"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-sparse-2026.3.0-intel_543.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "e77d613407957aa07b529bd6db3687ee6ae306526dca996d15ce42d1ebc407c7"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/linux-64/onemkl-sycl-dft-2026.3.0-intel_543.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "4ee1ae9bcf2a75ce3e9547139b5b1a81d14f71a8c20ba8cf567a3de486421635"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/intel-sycl-rt-2026.3.0-intel_626.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "d36b8f870f5009dd99cfa4a07e509d8f345263ff91d3159bd1cd625c3b368ecf"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/intel-cmplr-lib-ur-2026.3.0-intel_626.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "95353bacd625ddaf08a4ca25fd5c1cd04ee17447101ee83218d3504286ebd9cc"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/intel-cmplr-lib-rt-2026.3.0-intel_626.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "ca1671b02cfc533cdac0a209e95f1e428bc0143efdfa6c40dd6e6940a3ab9d20"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/umf-1.3.0-intel_130.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "13615cd15684db06d3589ce8e56e058cf134ab0f07b4c3e2f1e54ef6f501db88"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/tcm-1.6.0-intel_179.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "7ef3fa70a589b249a6fdb1767714a7b8176e7e982263c87f1a2936e8266a3bae"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/tbb-2023.3.0-vc14_intel_380.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "1d1674b2f88159ee4cb8b8112dd61e29113493beb36c6fe121273c155b59a00f"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/mkl-2026.3.0-intel_544.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "503545fb131ceabd78bd66b60471d1223a25ad4430c570ef8a12002582a9784e"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/mkl-include-2026.3.0-intel_544.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "61424bbae2dc01d0bb4edec06a2da710413b126016df847b66db488280be7aec"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/mkl-devel-2026.3.0-intel_544.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "57cb1481d1707e61105e3132151b0b2f635422bf36630100ed5f6ffc53f5624b"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/mkl-devel-dpcpp-2026.3.0-intel_544.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "c469364bc725c442f35639d7f0f81c83f56c3ac93d37fd5c03b7646a900853b7"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-include-2026.3.0-intel_544.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "92aa9820fbd8f163431c0f53a8a08b6d122d157005113c8c4845da2ea98f40e8"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-blas-2026.3.0-intel_544.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "f14773e044f7b9dd0de8064713c139bebf7c23dcf8998a71ac17dcc4819ae18c"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-lapack-2026.3.0-intel_544.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "4fffc0d15365205e725ab6014f5a51a04fd96bc9e7bbf4f951105430ef051182"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-sparse-2026.3.0-intel_544.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "2abbb8c94377713e558540a111a2797bc3a93e12a72e34099136a34a2fede182"
+        type = "file"
+        url = "https://software.repos.intel.com/python/conda/win-64/onemkl-sycl-dft-2026.3.0-intel_544.conda"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "d870eb4b2f390878af6da1ccd3cf321d22fcb72720984853b4be732ae597fc88"
+        type = "archive"
+        url = "https://github.com/Jake-Shadle/xwin/releases/download/0.10.0/xwin-0.10.0-x86_64-unknown-linux-musl.tar.gz"
+
+            ["0.13.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/rust:xwin"
+            provenance = "tag-scheme"
+            version = "0.10.0"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "14ccdd4929aa08b2a381f35cb19b2fd65242db2fa2a7dd387c595b817a7ed99b"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/818333a1-5ddd-4c7f-90ab-8c5c9d9fe944/ed3b9b0dbf7910ab676d62db93031fe6709954463e9da2d13c1bd62f36328991/VisualStudio.17.Release.chman"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "bd78f6c7cb9edc1e9247ef071a42c47fb0a5fe5c5636a118744c8388d801dae1"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/818333a1-5ddd-4c7f-90ab-8c5c9d9fe944/f026598c793676fad0c8dfd413108f108123689687c6f04063d6d8119c11bcb4/VisualStudio.vsman"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "852382a9aa73502b7849c1bcadfb603ba7175c4e8b60e6aba03c7de711d4ece5"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/c610cd8c-801b-44b8-a80a-82cc382aeb43/852382a9aa73502b7849c1bcadfb603ba7175c4e8b60e6aba03c7de711d4ece5/Microsoft.VC.14.44.17.14.CRT.Headers.base.vsix"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "f01f701a7bcd9587a340898c851424f6a52bb913a70c185ff0d5bf0288c5831a"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/67cf767c-5e71-47c2-a54a-cd5631e28942/f01f701a7bcd9587a340898c851424f6a52bb913a70c185ff0d5bf0288c5831a/Microsoft.VC.14.44.17.14.CRT.x64.Desktop.base.vsix"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "9135b03c0df53c7a0aa9bef7230a1c2ff4263a0ee7baa7e419d034f484f6bb56"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/67cf767c-5e71-47c2-a54a-cd5631e28942/9135b03c0df53c7a0aa9bef7230a1c2ff4263a0ee7baa7e419d034f484f6bb56/Microsoft.VC.14.44.17.14.CRT.x64.Store.base.vsix"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "a5eb35e4e836294000a72d92d18bb974de35441b1ba6ef6ff3e6a35fb39c702f"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20Desktop%20Headers%20x86-x86_en-us.msi"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "1ce4cd97ce82e7b00882deb7b0e1e57399ec6f432ed08d84ae3caca1945aeccd"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/07a57cdb41ba28cced14005f087267be.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "e1b42d05fb550f843ef12767dacea7e4c1056de690202cf645d28b5b1ffdb352"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/2e876dd22fa5e6785f137e3422dd50ec.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "10f4d14676576f731cd9841be48b7dd1a468f087399c84da22fcf4d011aa35aa"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/4fe4c8b88812f5339018c0eef95acdb9.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "07b8711bd09a5d393b44acd893c5a4fb22fb5b209b537fe955d9e4eaa78e1cb5"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20Desktop%20Libs%20x64-x86_en-us.msi"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "5af04452d9edf7222379c4e4c921c8fb5b44432768ee6250160b817efe151a79"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/58314d0646d7e1a25e97c902166c3155.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "f03974f3b8ab3539b7242a8b97b2b75faf777685eb507c0bf26b5e45638e65e1"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Headers-x86_en-us.msi"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "b48082170e255d12da08a2ad924cbc0ad165e748bf0ff3f294760ef0f7c02499"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/766c0ffd568bbb31bf7fb6793383e24a.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "651a4af712b84feb5ed1e6d49e2e5e7ab24cc4e1395922840a950c21a90dcd7b"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/8125ee239710f33ea485965f76fae646.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "ef6463de6a8620229c66a6d31437cdf881efc6e4862a1f9da0976268e4e89436"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/c0aa6d435b0851bf34365aadabd0c20f.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "000706c5007e2427b9b1b6ced1fa21851e17ee53434bdb9897aa46565d172eed"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Headers%20OnecoreUap-x86_en-us.msi"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "7981480b62cab7b75f8827cc92e4a53ecb39fe2abbde30fd76ac24a7f80c4bb6"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/e89e3dcbb016928c7e426238337d69eb.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "6e178ba010e8217ec34bedd636190e2b1eacc17c49029989a447b1a1cbc7ac72"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Libs-x86_en-us.msi"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "73da9b2dba27bdcc4dc3edb93c6d3b2d9105507628a941e4566f9d7fd68a9d85"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/05047a45609f311645eebcac2739fc4c.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "e748753d8a519dab087464334f029faead4529ae76e6a83bf9bcf19b551b5321"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/13d68b8a7b6678a368e2d13ff4027521.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "a3f558196dced66916937dd4011780ebf066027a29e2263750b205e550be6dfa"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/463ad1b0783ebda908fd6c16a4abfe93.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "a145dbce9edf79f6028bf58e67d0f9680be1c080df49a26cea0cc695f8ce8d74"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/5a22e5cde814b041749fb271547f4dd5.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "6dd0a318402f912c017f6916c33db4eb82d508b718e30e1ae23987d5db1b6a12"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/e10768bb6e9d0ea730280336b697da66.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "e5254718441412b551fc53efb164dce9e8d0ed9eed356e22d02482d6bb786513"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/f9b24c8280986c0683fbceca5326d806.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "32592494e62b3dea15a0f1a66084dc2a3b06cb1ad06b9bcb3af2f8b3f69151da"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20OnecoreUap%20Headers%20x86-x86_en-us.msi"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "ea067294bf3e4a9ec59520831235a74897210d70ed892f2c5bcf24e2cca6ad8a"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/f2e05dfd38ed343d3de77209cf3ecdae.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "86b2ff056ac52d45cf66bed5989ec4093a495c3ff57de6bbf196ec44d93cbee0"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20Desktop%20Headers%20x64-x86_en-us.msi"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "974ff1a4a295a18de7f1e17f86ee8fbd0ee2873370a71ce560e221814e6121ab"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/d1de88680a8e53fe75e01e94dc0ed767.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "cb9a16e3f2ebd361a2f9203db795e321ef55f1149842f86e940ccef52c1e5fe2"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20OnecoreUap%20Headers%20x64-x86_en-us.msi"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "03f88492c804dbbabf257d905662353522329f988ee9c2e9f1b6d48fcb44db5a"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/b0656253ef2f688d2982eafa2e73f621.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "54448641eef058318b540188245a62982f97ccc462c0c1c1cf3c6d771e26f214"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/fb762014-2a36-4840-8a24-7ff61d1ee019/975874342d151b32b3f4e0eac90db7c8/universal%20crt%20headers%20libraries%20and%20sources-x86_en-us.msi"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "fd8099addd4b177bc38e1c25ead2f1237a3b92979c2b7083eb756c7ff4549f83"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8c0441e7-98ee-40ae-9a5a-127bcd5f4c52/a4e7a0a15baf966e92c612347f058e7d/16ab2ea2187acffa6435e334796c8c89.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "351c9fb52417528084206c13fde01992031e2a79fbbe94e808963ed6470610af"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8c0441e7-98ee-40ae-9a5a-127bcd5f4c52/0c73cc42594f36fcb900543d5ae1c5d4/2868a02217691d527e42fe0520627bfa.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "96d28a324939c9a6bbceb3acfa1061525a0e63ad95ae286a5778ed3e8ae366fa"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/fa0c8bc3-bd08-4c37-a465-4d6b8c951bf6/65b6615dbccc5ab984a6602bccc2fddf/6ee7bbee8435130a869cf971694fd9e2.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "f4737a26feb8b380788379b2a7710ad306bfb1bf13f5177361f2a0b29dc25737"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/7d9e4bde-cfb6-4a65-9cf1-8c013670a545/c83ab50003c24faecb1712c036583913/78fa3c824c2c48bd4a49ab5969adaaf7.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "495312c864a202eb3301cc63e919f5e83d14c8cde07bf9ebf8054332fa9c7c25"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/4a925113-4714-47d1-8e22-1d149bb57d9f/f0aa309e7ce05004accdc494ea5be759/7afc7b670accd8e3cc94cfffd516f5cb.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "37af50386bf3b5afc2f4117af9988c0bec85e65ae5a9c3a6f0e83eda3a1cd168"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/7d9e4bde-cfb6-4a65-9cf1-8c013670a545/bb8935c38f52f40c6ff4499e5ce22636/80dcdb79b8a5960a384abe5a217a7e3a.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "a8ec9e2ff216856ad9fdcd6516092c08f33adefbfdc696113f6f31552e7cf138"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/8c0441e7-98ee-40ae-9a5a-127bcd5f4c52/c01c850a877e91acdac97a613c6ba339/96076045170fe5db6d5dcf14b6f6688e.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "c777aea86b4126c90b7ae9017a2bf753f57b9dd450761db7d312d5bd8f5874fa"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/7d9e4bde-cfb6-4a65-9cf1-8c013670a545/c1b2fdd6a1d50f343b8ed11484250233/a1e2a83aa8a71c48c742eeaff6e71928.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "d0edd2447f7314f283f61b3db56eb65e01ca2b6f24bd4be52aaa285466fbc1ff"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/4a925113-4714-47d1-8e22-1d149bb57d9f/6d97f0ae0c61820e66c6ac988de5f096/b2f03f34ff83ec013b9e45c7cd8e8a73.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "3120fb967c9bd33edf5e44370a52708f27c1e249e39bad07f9cb745d094de7fb"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/4a925113-4714-47d1-8e22-1d149bb57d9f/8ab6a768c40050b35631171e8506e5e2/beb5360d2daaa3167dea7ad16c28f996.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        hash = "212c2e08ca3aafb8111f780de5b97d5d921b7e0c4346f1455434907c263eb414"
+        type = "file"
+        url = "https://download.visualstudio.microsoft.com/download/pr/7d9e4bde-cfb6-4a65-9cf1-8c013670a545/e30af4713083de082115ef655cc31621/f9ff50431335056fb4fbac05b8268204.cab"
+        [["0.13.0+0".artifact_metadata.sources]]
+        package = "oneAPI_Level_Zero_Headers_jll"
+        type = "builddependency"
+        [["0.13.0+0".artifact_metadata.sources]]
+        package = "OpenCL_Headers_jll"
+        type = "builddependency"

@@ -1,0 +1,138 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "Tesseract"
+platforms = ["i686-linux-gnu-cxx11", "x86_64-linux-gnu-cxx11", "aarch64-linux-gnu-cxx11", "armv6l-linux-gnueabihf-cxx11", "armv7l-linux-gnueabihf-cxx11", "powerpc64le-linux-gnu-cxx11", "riscv64-linux-gnu-cxx11", "i686-linux-musl-cxx11", "x86_64-linux-musl-cxx11", "aarch64-linux-musl-cxx11", "armv6l-linux-musleabihf-cxx11", "armv7l-linux-musleabihf-cxx11", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd", "i686-w64-mingw32-cxx11", "x86_64-w64-mingw32-cxx11"]
+script = """macos_sdk_version=10.15\nmacosx_deployment_target=10.15\n# Move the SDK tarball out of `srcdir` on all platforms: any extra entry\n# in there defeats the automatic installation of license files, which\n# expects `srcdir` to contain a single top-level source directory.\nmv ${WORKSPACE}/srcdir/MacOSX${macos_sdk_version}.sdk.tar.xz ${WORKSPACE}/\nif [[ \"${target}\" == x86_64-apple-darwin* ]]; then\n    # Extract SDK. Also outside of `srcdir`, for the same reason.\n    echo \"Extracting MacOSX${macos_sdk_version}.sdk.tar.xz (this may take a while)\"\n    tar \\\n        --extract \\\n        --file=${WORKSPACE}/MacOSX${macos_sdk_version}.sdk.tar.xz \\\n        --directory=${WORKSPACE} \\\n        --warning=no-unknown-keyword\n    old_sdkroot=${SDKROOT}\n    new_sdkroot=${WORKSPACE}/MacOSX${macos_sdk_version}.sdk\n    # Make sure libc++ header files are available at `usr/include/c++/v1`.\n    # Some SDKs ship their own (e.g. 15.0), which we leave alone; for those\n    # that don't, symlink the ones from the default SDK. Note we symlink\n    # the `v1` subdirectory rather than the whole `c++` directory: some\n    # SDKs (e.g. 10.13) contain `usr/include/c++/4.2.1` (but no `v1`), and\n    # symlinking `c++` onto that existing directory would silently create\n    # a nested `c++/c++` link, so libc++ headers like <new> are not found.\n    if [[ ! -d ${new_sdkroot}/usr/include/c++/v1 ]]; then\n        mkdir -p ${new_sdkroot}/usr/include/c++\n        ln -sT ${old_sdkroot}/usr/include/c++/v1 ${new_sdkroot}/usr/include/c++/v1\n    fi\n    # In the build environment `usr/local` of the default sys-root is a\n    # symlink to the destdir prefix, which puts the header files of the\n    # dependencies on the compilers' default search path. No SDK ships a\n    # `usr/local`, so replicate that symlink in the new SDK. `-T` makes\n    # this fail loudly should some SDK ship a `usr/local` after all,\n    # instead of silently creating a nested `usr/local/local` link.\n    ln -sT ${old_sdkroot}/usr/local ${new_sdkroot}/usr/local\n    # Fix toolchain files\n    sed -i -e \"s+${old_sdkroot}+${new_sdkroot}+\" ${MESON_TARGET_TOOLCHAIN} ${CMAKE_TARGET_TOOLCHAIN}\n    # Fix compiler wrappers\n    sed -i -e \"s+${old_sdkroot}+${new_sdkroot}+\" $(find /opt/bin/${target}* -type f -print)\n    SDKROOT=${new_sdkroot}\n    export MACOSX_DEPLOYMENT_TARGET=${macosx_deployment_target}\nfi\ncd $WORKSPACE/srcdir/tesseract\n\nif [[ \"${target}\" == *-apple-darwin* ]] || [[ \"${target}\" == x86_64-w64-mingw32* ]]; then\n    # CMake on macOS, where libtool links libtesseract with `-r`, which ld64.lld does not\n    # implement, and on 64-bit Windows, where GCC cannot write the unwind information of\n    # the AVX-512 dot product, which is therefore left out there (AVX2 is used instead).\n    # Tesseract asks for CMake 3.22; the image's is 3.21, so CMake_jll's is used.\n    # LEPT_TIFF_RESULT=0 answers the test CMake cannot run when cross-compiling:\n    # Leptonica_jll is built with TIFF.\n    apk del cmake\n\n    # Tesseract's dot products without -ffast-math, as disable_fast_math.patch does for autotools\n    sed -i 's/ -O3 -ffast-math\"/ -O3\"/' CMakeLists.txt\n    # MinGW's socket library is libws2_32.a, and the build machine's file names are case-sensitive\n    sed -i 's/set(LIB_Ws2_32 Ws2_32)/set(LIB_Ws2_32 ws2_32)/' CMakeLists.txt\n\n    AVX512_OPTION=\n    if [[ \"${target}\" == x86_64-w64-mingw32* ]]; then\n        AVX512_OPTION=-DHAVE_AVX512F=OFF\n    fi\n\n    cmake -S . -B build \\\n        -DCMAKE_INSTALL_PREFIX=${prefix} \\\n        -DCMAKE_TOOLCHAIN_FILE=${CMAKE_TARGET_TOOLCHAIN} \\\n        -DCMAKE_BUILD_TYPE=Release \\\n        -DBUILD_SHARED_LIBS=ON \\\n        -DBUILD_TRAINING_TOOLS=OFF \\\n        -DOPENMP_BUILD=OFF \\\n        -DDISABLE_ARCHIVE=ON \\\n        -DDISABLE_CURL=ON \\\n        -DENABLE_CCACHE=OFF \\\n        -DENABLE_PRECOMPILED_HEADERS=OFF \\\n        -DLEPT_TIFF_RESULT=0 \\\n        ${AVX512_OPTION}\n    cmake --build build --parallel ${nproc}\n    cmake --install build\nelse\n    atomic_patch -p1 \"$WORKSPACE/srcdir/patches/disable_fast_math.patch\"\n\n    if [[ \"${target}\" == aarch64-linux-* ]]; then\n        # GCC 11.1 cannot inline vdotq_s32 into a function with target(\"+dotprod\"),\n        # so the optional SDOT dot product of ARMv8.2 is left out (NEON is still used)\n        sed -i 's/^#    if __GNUC__ >= 10$/#    if 0/' src/arch/intsimdmatrixneon.cpp\n    fi\n\n    ./autogen.sh\n    ./configure --prefix=${prefix} --build=${MACHTYPE} --host=${target}\n    make -j${nproc}\n    make install\nfi\n\ninstall_license ./LICENSE\n"""
+toplevel_block = ""
+version = "v5.5.5"
+
+[build_options]
+compression_format = "\"gzip\""
+preferred_gcc_version = "v\"11.0.0\""
+
+[[dependencies]]
+compat = ""
+name = "CMake_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "5.2.3"
+compat = "5.2.3"
+name = "Giflib_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "JpegTurbo_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "libpng_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "4.7.2"
+compat = "~4.7.2"
+name = "Libtiff_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "Zlib_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "1.87.0"
+compat = "~1.87.0"
+name = "Leptonica_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+compat = ""
+name = "CompilerSupportLibraries_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "1.16.1"
+compat = "1.16.1"
+name = "Cairo_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "1.47.0"
+compat = "1.47.0"
+name = "Pango_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libtesseract", "libtesseract55"]
+type = "lib"
+variable_name = "libtesseract"
+[[products]]
+binnames = ["tesseract"]
+type = "exe"
+variable_name = "tesseract"
+
+[[sources]]
+hash = "4292f6890aa86ef64eba32090358f40f69dd6d28"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/tesseract-ocr/tesseract.git"
+[[sources]]
+follow_symlinks = false
+path = "./bundled"
+target = ""
+type = "directory"
+[[sources]]
+filename = "MacOSX10.15.sdk.tar.xz"
+hash = "2408d07df7f324d3beea818585a6d990ba99587c218a3969f924dfcc4de93b62"
+type = "file"
+url = "https://github.com/phracker/MacOSX-SDKs/releases/download/10.15/MacOSX10.15.sdk.tar.xz"

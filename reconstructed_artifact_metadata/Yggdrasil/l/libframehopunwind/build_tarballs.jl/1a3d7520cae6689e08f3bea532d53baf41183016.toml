@@ -1,0 +1,37 @@
+augment_platform_block = ""
+dependencies = []
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "LibFramehopUnwind"
+platforms = ["x86_64-linux-gnu", "aarch64-linux-gnu", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "x86_64-w64-mingw32"]
+script = """cd ${WORKSPACE}/srcdir/framehopunwind\n\n# `crate-type = [\"staticlib\", \"cdylib\", \"rlib\"]` produces both a C-callable\n# shared library and a static library. Cargo.lock is committed and the crate\n# emphasises reproducible builds, so build with --locked. Frame pointers are\n# forced on via the crate's own .cargo/config.toml.\nRUSTC_ARGS=()\nif [[ \"${target}\" == *-w64-mingw32* ]]; then\n    # cargo names the DLL framehopunwind.dll; make the linker record the name\n    # it is installed under.\n    echo \"LIBRARY libframehopunwind.dll\" > dllname.def\n    RUSTC_ARGS+=(-C link-arg=${PWD}/dllname.def)\nfi\ncargo rustc --release --locked --lib -j${nproc} --target=${rust_target} -- \"${RUSTC_ARGS[@]}\"\n\nRELDIR=\"target/${rust_target}/release\"\n\ninstall -Dvm 0755 \"${RELDIR}\"/*framehopunwind.${dlext} \"${libdir}/libframehopunwind.${dlext}\"\n\n# Import library, so that -lframehopunwind links against the DLL.\nif [[ \"${target}\" == *-w64-mingw32* ]]; then\n    install -Dvm 0644 \"${RELDIR}/libframehopunwind.dll.a\" -t \"${prefix}/lib\"\nfi\n\n# Static library (staticlib) — shipped so downstream can link either flavour.\ninstall -Dvm 0644 \"${RELDIR}/libframehopunwind.a\" \"${prefix}/lib/libframehopunwind.a\"\n\n# Public C header.\ninstall -Dvm 0644 include/framehopunwind.h \"${includedir}/framehopunwind.h\"\n\ninstall_license LICENSE-MIT LICENSE-APACHE\n"""
+toplevel_block = ""
+version = "v0.3.1"
+
+[build_options]
+compilers = "[:c, :rust]"
+compression_format = "\"gzip\""
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libframehopunwind"]
+type = "lib"
+variable_name = "libframehopunwind"
+[[products]]
+paths = ["lib/libframehopunwind.a"]
+type = "file"
+variable_name = "libframehopunwind_a"
+[[products]]
+paths = ["include/framehopunwind.h"]
+type = "file"
+variable_name = "framehopunwind_h"
+
+[[sources]]
+hash = "f20d56308d588a785e44bcc3b1e7c29eb3131f9d"
+tag = "v0.3.1"
+type = "git"
+unpack_target = ""
+url = "https://github.com/gbaraldi/framehopunwind.git"
