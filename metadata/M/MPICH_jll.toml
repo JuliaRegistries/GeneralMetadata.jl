@@ -1079,3 +1079,27 @@ registered = 2026-10-14T23:44:01.000Z
         [["5.0.3+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/e944d625aa608a3a6fed7fb2468efb89095efd55/M/MPICH/bundled"
+
+["5.0.4+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.aarch64-apple-darwin-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.aarch64-linux-gnu-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.aarch64-linux-musl-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.aarch64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.armv6l-linux-gnueabihf-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.armv6l-linux-musleabihf-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.armv7l-linux-gnueabihf-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.armv7l-linux-musleabihf-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.i686-linux-gnu-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.i686-linux-musl-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.powerpc64le-linux-gnu-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.riscv64-linux-gnu-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.x86_64-apple-darwin-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.x86_64-linux-gnu-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.x86_64-linux-musl-libgfortran5-mpi+mpich.tar.gz", "https://github.com/JuliaBinaryWrappers/MPICH_jll.jl/releases/download/MPICH-v5.0.4+0/MPICH.v5.0.4.x86_64-unknown-freebsd-libgfortran5-mpi+mpich.tar.gz"]
+registered = 2026-12-20T17:33:04.000Z
+
+    [["5.0.4+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/8f3b3dfdd4c944d2628d0929d2aec88b042d70ef/M/MPICH/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/m/mpich/build_tarballs.jl/8f3b3dfdd4c944d2628d0929d2aec88b042d70ef.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["5.0.4+0".artifact_metadata.sources]]
+        hash = "918238f0f68360f4b101138fe83f458a2b10851403de45f330b384acdfc6630d"
+        type = "archive"
+        url = "https://www.mpich.org/static/downloads/5.0.3/mpich-5.0.3.tar.gz"
+
+            ["5.0.4+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mpich"
+            provenance = "heuristic"
+            version = "5.0.3"
+        [["5.0.4+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/8f3b3dfdd4c944d2628d0929d2aec88b042d70ef/M/MPICH/bundled"

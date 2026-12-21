@@ -280,3 +280,31 @@ registered = 2026-09-28T20:46:32.000Z
         [["1.0.1+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/bfc7b8786d333ef1798431a2d855dcab717f5cea/M/MPIABI/bundled"
+
+["1.0.2+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.aarch64-apple-darwin-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.aarch64-linux-gnu-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.aarch64-linux-musl-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.aarch64-unknown-freebsd-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.armv6l-linux-gnueabihf-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.armv6l-linux-musleabihf-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.armv7l-linux-gnueabihf-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.armv7l-linux-musleabihf-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.i686-linux-gnu-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.i686-linux-musl-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.powerpc64le-linux-gnu-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.riscv64-linux-gnu-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.x86_64-apple-darwin-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.x86_64-linux-gnu-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.x86_64-linux-musl-mpi+mpiabi.tar.gz", "https://github.com/JuliaBinaryWrappers/MPIABI_jll.jl/releases/download/MPIABI-v1.0.2+0/MPIABI.v1.0.2.x86_64-unknown-freebsd-mpi+mpiabi.tar.gz"]
+registered = 2026-12-20T17:35:58.000Z
+
+    [["1.0.2+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/d2e7c27a1cc7fc29b4975e63f639908a219e0ec1/M/MPIABI/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/m/mpiabi/build_tarballs.jl/d2e7c27a1cc7fc29b4975e63f639908a219e0ec1.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.0.2+0".artifact_metadata.sources]]
+        hash = "e3a9e9b16f86099723d287b6ab477626ab4956b8"
+        type = "git"
+        url = "https://github.com/mpi-forum/mpi-abi-stubs"
+        [["1.0.2+0".artifact_metadata.sources]]
+        hash = "918238f0f68360f4b101138fe83f458a2b10851403de45f330b384acdfc6630d"
+        type = "archive"
+        url = "https://www.mpich.org/static/downloads/5.0.3/mpich-5.0.3.tar.gz"
+
+            ["1.0.2+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mpich"
+            provenance = "heuristic"
+            version = "5.0.3"
+        [["1.0.2+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/d2e7c27a1cc7fc29b4975e63f639908a219e0ec1/M/MPIABI/bundled"
