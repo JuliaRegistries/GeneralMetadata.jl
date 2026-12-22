@@ -121,3 +121,7 @@ registered = 2026-12-08T17:54:37.000Z
 ["0.8.3"]
 artifact_urls = ["https://github.com/brenhinkeller/cosmopolitan-artifact-mirror/raw/main/archives/cosmocc-minimal-5.1.0.tar.gz"]
 registered = 2026-12-21T05:04:41.000Z
+
+["0.8.4"]
+artifact_urls = ["https://github.com/brenhinkeller/cosmopolitan-artifact-mirror/raw/main/archives/cosmocc-minimal-5.1.0.tar.gz"]
+registered = 2026-12-21T23:40:03.000Z

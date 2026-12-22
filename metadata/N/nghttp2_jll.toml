@@ -772,3 +772,27 @@ registered = 2026-11-02T19:34:47.000Z
         [["1.71.0+0".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
+
+["1.72.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-linux-gnu-sanitize+memory.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-21T20:37:08.000Z
+
+    [["1.72.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/30d412def6add703610965e2f8f78c768d7e7947/N/nghttp2/nghttp2@1.72/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/n/nghttp2/nghttp2@1.72/build_tarballs.jl/30d412def6add703610965e2f8f78c768d7e7947.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.72.0+0".artifact_metadata.sources]]
+        hash = "f3ba7e87e1c7fa901030199c88bb519ce8f56151"
+        type = "git"
+        url = "https://github.com/nghttp2/nghttp2.git"
+
+            ["1.72.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/nghttp2"
+            provenance = "git-tag"
+            version = "1.72.0"
+        [["1.72.0+0".artifact_metadata.sources]]
+        package = "LLVMCompilerRT_jll"
+        type = "builddependency"

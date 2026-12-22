@@ -1,0 +1,29 @@
+augment_platform_block = ""
+dependencies = []
+init_block = ""
+julia_compat = "1.10"
+lazy_artifacts = false
+name = "plotato_ffi"
+platforms = ["i686-linux-gnu", "x86_64-linux-gnu", "aarch64-linux-gnu", "armv6l-linux-gnueabihf", "armv7l-linux-gnueabihf", "powerpc64le-linux-gnu", "riscv64-linux-gnu", "i686-linux-musl", "x86_64-linux-musl", "aarch64-linux-musl", "armv6l-linux-musleabihf", "armv7l-linux-musleabihf", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd", "i686-w64-mingw32", "x86_64-w64-mingw32"]
+script = """cd ${WORKSPACE}/srcdir/plotato\n\nif [[ \"${target}\" == *-musl* ]]; then\n    export RUSTFLAGS=\"-C target-feature=-crt-static\"\nfi\n\nRUSTC_ARGS=()\nif [[ \"${target}\" == *-mingw* ]]; then\n    echo \"LIBRARY libplotato_ffi.dll\" > dllname.def\n    RUSTC_ARGS+=(-C link-arg=${PWD}/dllname.def)\nfi\n\ncargo rustc --release --locked --manifest-path crates/plotato-ffi/Cargo.toml --lib -- \"${RUSTC_ARGS[@]}\"\n\ninstall -Dvm 755 target/${rust_target}/release/*plotato_ffi.${dlext} \"${libdir}/libplotato_ffi.${dlext}\"\nif [[ \"${target}\" == *-mingw* ]]; then\n    install -Dvm 644 target/${rust_target}/release/libplotato_ffi.dll.a -t \"${prefix}/lib\"\nfi\ninstall -Dvm 644 include/plotato.h \"${includedir}/plotato.h\"\ninstall_license LICENSE\n"""
+toplevel_block = ""
+version = "v0.5.0"
+
+[build_options]
+compilers = "[:c, :rust]"
+compression_format = "\"gzip\""
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libplotato_ffi"]
+type = "lib"
+variable_name = "libplotato_ffi"
+
+[[sources]]
+hash = "371642bfa0ff569c35e2af1f273ebccb1c3a5fc4"
+tag = ""
+type = "git"
+unpack_target = ""
+url = "https://github.com/cvanelteren/plotato.git"
