@@ -354,3 +354,19 @@ registered = 2026-07-12T22:54:09.000Z
         hash = "28bd95b43b9db7d09d3e8b8f191d9c411f6ba064"
         type = "git"
         url = "https://github.com/mattsignorelli/gtpsa.git"
+
+["2.0.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/GTPSA_jll.jl/releases/download/GTPSA-v2.0.0+0/GTPSA.v2.0.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-22T01:37:16.000Z
+
+    [["2.0.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/198c346de5718e925f36b52dc6e63134cf8d9ffc/G/GTPSA/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/g/gtpsa/build_tarballs.jl/198c346de5718e925f36b52dc6e63134cf8d9ffc.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2.0.0+0".artifact_metadata.sources]]
+        hash = "54c3cb740a2da92817ab9dd531bdec6fdd472bae"
+        type = "git"
+        url = "https://github.com/mattsignorelli/gtpsa.git"
