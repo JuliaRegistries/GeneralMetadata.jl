@@ -1,3 +1,7 @@
 ["0.1.0"]
 artifact_urls = ["https://github.com/JuliaBinaryWrappers/Vulkan_Headers_jll.jl/releases/download/Vulkan_Headers-v1.4.321+0/Vulkan_Headers.v1.4.321.any.tar.gz", "https://github.com/nhz2/FrontPane.jl/releases/download/artifacts/DejaVu-2.37-0.tar.gz", "https://github.com/nhz2/FrontPane.jl/releases/download/artifacts/JuliaMono-0.63.2-0.tar.gz"]
 registered = 2026-12-20T03:29:49.000Z
+
+["0.2.0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Vulkan_Headers_jll.jl/releases/download/Vulkan_Headers-v1.4.321+0/Vulkan_Headers.v1.4.321.any.tar.gz", "https://github.com/nhz2/FrontPane.jl/releases/download/artifacts/DejaVu-2.37-0.tar.gz", "https://github.com/nhz2/FrontPane.jl/releases/download/artifacts/JuliaMono-0.63.2-0.tar.gz"]
+registered = 2026-12-22T23:02:10.000Z
