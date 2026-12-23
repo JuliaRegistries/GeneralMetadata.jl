@@ -674,3 +674,19 @@ registered = 2026-12-11T16:58:40.000Z
         hash = "d2ecd8625810a8784a365d52dd1994a7801d5d4d"
         type = "git"
         url = "https://github.com/RelationalAI/RustyIceberg.jl.git"
+
+["0.9.11+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.9.11+0/iceberg_rust_ffi.v0.9.11.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.9.11+0/iceberg_rust_ffi.v0.9.11.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.9.11+0/iceberg_rust_ffi.v0.9.11.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.9.11+0/iceberg_rust_ffi.v0.9.11.x86_64-linux-gnu.tar.gz"]
+registered = 2026-12-23T11:09:10.000Z
+
+    [["0.9.11+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/a8247c72f280248c8fbfff012a5315ff6f58a489/I/iceberg_rust_ffi/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/i/iceberg_rust_ffi/build_tarballs.jl/a8247c72f280248c8fbfff012a5315ff6f58a489.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.9.11+0".artifact_metadata.sources]]
+        hash = "0ddf561c2e28c69a036cdae6de55ce65b0507f32"
+        type = "git"
+        url = "https://github.com/RelationalAI/RustyIceberg.jl.git"

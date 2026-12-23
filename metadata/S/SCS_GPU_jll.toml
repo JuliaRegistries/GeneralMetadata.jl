@@ -356,3 +356,22 @@ registered = 2026-09-21T03:12:23.000Z
         [["300.300.100+0".artifact_metadata.sources]]
         package = "CUDA_SDK_jll"
         type = "builddependency"
+
+["300.400.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.4.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.5.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.6.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.7.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+11.8.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.0.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.1.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.2.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.3.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.4.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.5.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.6.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.8.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+12.9.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.0.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.1.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.2.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.3.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.4.tar.gz", "https://github.com/JuliaBinaryWrappers/SCS_GPU_jll.jl/releases/download/SCS_GPU-v300.400.0+0/SCS_GPU.v300.400.0.x86_64-linux-gnu-cuda+13.5.tar.gz"]
+registered = 2026-12-23T08:22:04.000Z
+
+    [["300.400.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/9bb437d42b2d96b262886c36c79a97f06ba1e40c/S/SCS_GPU/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/s/scs_gpu/build_tarballs.jl/9bb437d42b2d96b262886c36c79a97f06ba1e40c.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["300.400.0+0".artifact_metadata.sources]]
+        hash = "14a55d068a2a08f8cc78e8c5949c6f0805ef3846"
+        type = "git"
+        url = "https://github.com/cvxgrp/scs.git"
+        [["300.400.0+0".artifact_metadata.sources]]
+        package = "CUDA_SDK_jll"
+        type = "builddependency"
