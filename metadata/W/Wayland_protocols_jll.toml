@@ -202,3 +202,24 @@ registered = 2025-06-11T22:08:53.000Z
             project = "repology.org/project/wayland-protocols"
             provenance = "repology-url"
             version = "1.44"
+
+["1.50.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Wayland_protocols_jll.jl/releases/download/Wayland_protocols-v1.50.0+0/Wayland_protocols.v1.50.0.any.tar.gz"]
+registered = 2026-12-24T10:37:23.000Z
+
+    [["1.50.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/0e54b76f84f83f066851f1b1ad2f3b5cba6c5752/W/Wayland_protocols/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/w/wayland_protocols/build_tarballs.jl/0e54b76f84f83f066851f1b1ad2f3b5cba6c5752.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.50.0+0".artifact_metadata.sources]]
+        hash = "4460c20cfcf68b994a5ee206ed15fc19ad312f16c96075186e83b0e3f4aa48a5"
+        type = "archive"
+        url = "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/releases/1.50/downloads/wayland-protocols-1.50.tar.xz"
+
+            ["1.50.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/wayland-protocols"
+            provenance = "repology-url"
+            version = "1.50"

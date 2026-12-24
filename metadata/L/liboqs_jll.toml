@@ -40,3 +40,24 @@ registered = 2026-12-07T19:54:27.000Z
             project = "repology.org/project/liboqs"
             provenance = "git-tag"
             version = "0.16.0"
+
+["0.17.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/liboqs_jll.jl/releases/download/liboqs-v0.17.0+0/liboqs.v0.17.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-24T10:50:33.000Z
+
+    [["0.17.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/3945c3f482fe0f6ed423267b4d2807337ce419dd/L/liboqs/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/liboqs/build_tarballs.jl/3945c3f482fe0f6ed423267b4d2807337ce419dd.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.17.0+0".artifact_metadata.sources]]
+        hash = "53cad902c0e2b9104de2497c0cf2c86d1f6a2b83"
+        type = "git"
+        url = "https://github.com/open-quantum-safe/liboqs.git"
+
+            ["0.17.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/liboqs"
+            provenance = "git-tag"
+            version = "0.17.0"

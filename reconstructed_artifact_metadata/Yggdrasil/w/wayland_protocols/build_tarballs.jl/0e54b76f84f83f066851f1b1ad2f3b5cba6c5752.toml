@@ -1,0 +1,28 @@
+augment_platform_block = ""
+init_block = ""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "Wayland_protocols"
+products = []
+script = """cd $WORKSPACE/srcdir/wayland-protocols*/\n\n# Clear PKG_CONFIG_SYSROOT_DIR to fix wayland-scanner path resolution\n# (prevents prepending /workspace/destdir to pkg-config paths)\nexport PKG_CONFIG_SYSROOT_DIR=\"\"\n\nmkdir build && cd build\nmeson setup .. -Dtests=false --cross-file=\"${MESON_TARGET_TOOLCHAIN}\"\nninja -j${nproc}\nninja install\n"""
+toplevel_block = ""
+version = "v1.50.0"
+
+[build_options]
+compression_format = "\"gzip\""
+
+[[dependencies]]
+compat = ""
+name = "Wayland_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[sources]]
+hash = "4460c20cfcf68b994a5ee206ed15fc19ad312f16c96075186e83b0e3f4aa48a5"
+type = "archive"
+unpack_target = ""
+url = "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/releases/1.50/downloads/wayland-protocols-1.50.tar.xz"

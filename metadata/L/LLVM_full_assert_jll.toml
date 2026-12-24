@@ -1298,6 +1298,36 @@ registered = 2026-12-22T06:43:12.000Z
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
 
+["15.0.7+16"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v15.0.7+16/LLVM_full_assert.v15.0.7.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-24T10:13:28.000Z
+
+    [["15.0.7+16".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/aa809eb14b61d46893cca401699259b516ea58ae/L/LLVM/LLVM_full_assert@15/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/llvm/llvm_full_assert@15/build_tarballs.jl/aa809eb14b61d46893cca401699259b516ea58ae.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["15.0.7+16".artifact_metadata.sources]]
+        hash = "aa76875d53935fa7ca07c9c370e7ec65e30f164c"
+        type = "git"
+        url = "https://github.com/JuliaLang/llvm-project.git"
+
+            ["15.0.7+16".artifact_metadata.sources.upstream]
+            project = "repology.org/project/llvm"
+            provenance = "repository"
+        [["15.0.7+16".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/aa809eb14b61d46893cca401699259b516ea58ae/L/LLVM/LLVM_full_assert@15/bundled"
+        [["15.0.7+16".artifact_metadata.sources]]
+        hash = "0f03869f72df8705b832910517b47dd5b79eb4e160512602f593ed243b28715f"
+        type = "file"
+        url = "https://github.com/phracker/MacOSX-SDKs/releases/download/10.15/MacOSX10.14.sdk.tar.xz"
+        [["15.0.7+16".artifact_metadata.sources]]
+        package = "LLVMCompilerRT_jll"
+        type = "builddependency"
+
 ["16.0.6+0"]
 artifact_urls = ["https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.aarch64-linux-gnu-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.aarch64-linux-musl-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.armv6l-linux-gnueabihf-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.armv6l-linux-musleabihf-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.armv7l-linux-gnueabihf-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.armv7l-linux-musleabihf-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.i686-linux-gnu-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.i686-w64-mingw32-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.powerpc64le-linux-gnu-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.x86_64-linux-gnu-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.x86_64-linux-musl-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.x86_64-w64-mingw32-cxx03.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+0/LLVM_full_assert.v16.0.6.x86_64-w64-mingw32-cxx11.tar.gz"]
 registered = 2023-10-13T18:49:38.000Z
@@ -1549,6 +1579,36 @@ registered = 2026-12-22T02:37:59.000Z
         type = "file"
         url = "https://github.com/phracker/MacOSX-SDKs/releases/download/10.15/MacOSX10.14.sdk.tar.xz"
         [["16.0.6+7".artifact_metadata.sources]]
+        package = "LLVMCompilerRT_jll"
+        type = "builddependency"
+
+["16.0.6+8"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v16.0.6+8/LLVM_full_assert.v16.0.6.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-24T12:12:16.000Z
+
+    [["16.0.6+8".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/c456bb120762d2a0f9495384b3cf4f5adddcabbe/L/LLVM/LLVM_full_assert@16/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/llvm/llvm_full_assert@16/build_tarballs.jl/c456bb120762d2a0f9495384b3cf4f5adddcabbe.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["16.0.6+8".artifact_metadata.sources]]
+        hash = "c9a54fcca7761c1dd403afe9b41c6ab52fdf7333"
+        type = "git"
+        url = "https://github.com/JuliaLang/llvm-project.git"
+
+            ["16.0.6+8".artifact_metadata.sources.upstream]
+            project = "repology.org/project/llvm"
+            provenance = "repository"
+        [["16.0.6+8".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/c456bb120762d2a0f9495384b3cf4f5adddcabbe/L/LLVM/LLVM_full_assert@16/bundled"
+        [["16.0.6+8".artifact_metadata.sources]]
+        hash = "0f03869f72df8705b832910517b47dd5b79eb4e160512602f593ed243b28715f"
+        type = "file"
+        url = "https://github.com/phracker/MacOSX-SDKs/releases/download/10.15/MacOSX10.14.sdk.tar.xz"
+        [["16.0.6+8".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
 
@@ -2472,6 +2532,36 @@ registered = 2026-12-18T22:28:59.000Z
         type = "file"
         url = "https://github.com/phracker/MacOSX-SDKs/releases/download/10.15/MacOSX10.14.sdk.tar.xz"
         [["20.1.8+5".artifact_metadata.sources]]
+        package = "LLVMCompilerRT_jll"
+        type = "builddependency"
+
+["20.1.8+6"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LLVM_full_assert_jll.jl/releases/download/LLVM_full_assert-v20.1.8+6/LLVM_full_assert.v20.1.8.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-24T12:25:53.000Z
+
+    [["20.1.8+6".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/206450e7b7f7b617f0660f4eda503de27ac6743e/L/LLVM/LLVM_full_assert@20/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/llvm/llvm_full_assert@20/build_tarballs.jl/206450e7b7f7b617f0660f4eda503de27ac6743e.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["20.1.8+6".artifact_metadata.sources]]
+        hash = "1a56cb99f10262ed930bd3b309348987ce3e676b"
+        type = "git"
+        url = "https://github.com/JuliaLang/llvm-project.git"
+
+            ["20.1.8+6".artifact_metadata.sources.upstream]
+            project = "repology.org/project/llvm"
+            provenance = "repository"
+        [["20.1.8+6".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/206450e7b7f7b617f0660f4eda503de27ac6743e/L/LLVM/LLVM_full_assert@20/bundled"
+        [["20.1.8+6".artifact_metadata.sources]]
+        hash = "0f03869f72df8705b832910517b47dd5b79eb4e160512602f593ed243b28715f"
+        type = "file"
+        url = "https://github.com/phracker/MacOSX-SDKs/releases/download/10.15/MacOSX10.14.sdk.tar.xz"
+        [["20.1.8+6".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
 
