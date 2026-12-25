@@ -216,3 +216,24 @@ registered = 2026-10-19T20:12:42.000Z
             project = "repology.org/project/coreutils"
             provenance = "repology-url"
             version = "9.12"
+
+["9.13.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/coreutils_jll.jl/releases/download/coreutils-v9.13.0+0/coreutils.v9.13.0.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-24T18:25:12.000Z
+
+    [["9.13.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/36fb183181863b72c029966fb487f7d6f2655c19/C/coreutils/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/coreutils/build_tarballs.jl/36fb183181863b72c029966fb487f7d6f2655c19.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["9.13.0+0".artifact_metadata.sources]]
+        hash = "10eecd69e248a3c78c8103acbedb28eaa40e8d411f0f2bc779ba1c016daa78f9"
+        type = "archive"
+        url = "https://ftpmirror.gnu.org/gnu/coreutils/coreutils-9.13.tar.xz"
+
+            ["9.13.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/coreutils"
+            provenance = "heuristic"
+            version = "9.13"
