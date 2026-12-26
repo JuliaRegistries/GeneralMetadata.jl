@@ -121,3 +121,7 @@ registered = 2026-12-03T08:15:46.000Z
 ["2.1.0"]
 artifact_urls = ["https://registry.npmjs.org/plotly.js-dist-min/-/plotly.js-dist-min-2.35.2.tgz"]
 registered = 2026-12-14T19:36:15.000Z
+
+["2.2.0"]
+artifact_urls = ["https://registry.npmjs.org/@mathjax/mathjax-asana-font/-/mathjax-asana-font-4.1.3.tgz", "https://registry.npmjs.org/@mathjax/mathjax-newcm-font/-/mathjax-newcm-font-4.1.3.tgz", "https://registry.npmjs.org/@mathjax/mathjax-stix2-font/-/mathjax-stix2-font-4.1.3.tgz", "https://registry.npmjs.org/mathjax/-/mathjax-4.1.3.tgz", "https://registry.npmjs.org/plotly.js-dist-min/-/plotly.js-dist-min-4.4.0.tgz"]
+registered = 2026-12-26T05:20:42.000Z
