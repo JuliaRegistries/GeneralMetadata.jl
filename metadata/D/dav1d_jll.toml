@@ -122,3 +122,27 @@ registered = 2026-11-19T14:03:19.000Z
         [["1.5.5+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/782f371b8f69f08feb3e00648cdc1c93c09f002d/D/dav1d/bundled"
+
+["1.6.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/dav1d_jll.jl/releases/download/dav1d-v1.6.0+0/dav1d.v1.6.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-26T19:13:45.000Z
+
+    [["1.6.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/11e102846c92348ddb00a0dfe450784891f6c221/D/dav1d/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/d/dav1d/build_tarballs.jl/11e102846c92348ddb00a0dfe450784891f6c221.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.6.0+0".artifact_metadata.sources]]
+        hash = "5df52713ac44bb3465aa423ff6000974a783ff09d6b0bff4099488ea30bdc061"
+        type = "archive"
+        url = "https://code.videolan.org/videolan/dav1d/-/archive/1.6.0/dav1d-1.6.0.tar.bz2"
+
+            ["1.6.0+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/dav1d"
+            provenance = "heuristic"
+            version = "1.6.0"
+        [["1.6.0+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/11e102846c92348ddb00a0dfe450784891f6c221/D/dav1d/bundled"

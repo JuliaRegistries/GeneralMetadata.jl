@@ -806,3 +806,27 @@ registered = 2026-12-14T16:13:26.000Z
         [["7.1.2040+0".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/b610cfd5ffab6a5183f7a7409bde4c5521162483/I/ImageMagick/ImageMagick@7/bundled"
+
+["7.1.2041+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.aarch64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.aarch64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.armv6l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.armv6l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.armv7l-linux-gnueabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.armv7l-linux-musleabihf-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.i686-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.i686-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.i686-w64-mingw32-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.powerpc64le-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.riscv64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.x86_64-linux-gnu-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.x86_64-linux-musl-cxx11.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/ImageMagick_jll.jl/releases/download/ImageMagick-v7.1.2041+0/ImageMagick.v7.1.2041.x86_64-w64-mingw32-cxx11.tar.gz"]
+registered = 2026-12-26T19:16:40.000Z
+
+    [["7.1.2041+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/811c340869eb4f3ce9e8d99e419360a654bb6d10/I/ImageMagick/ImageMagick@7/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/i/imagemagick/imagemagick@7/build_tarballs.jl/811c340869eb4f3ce9e8d99e419360a654bb6d10.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["7.1.2041+0".artifact_metadata.sources]]
+        hash = "78c281cbc555634425fc09879061b6529f5201c7"
+        type = "git"
+        url = "https://github.com/ImageMagick/ImageMagick"
+
+            ["7.1.2041+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/imagemagick"
+            provenance = "git-tag"
+            version = "7.1.2-39"
+        [["7.1.2041+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/811c340869eb4f3ce9e8d99e419360a654bb6d10/I/ImageMagick/ImageMagick@7/bundled"
