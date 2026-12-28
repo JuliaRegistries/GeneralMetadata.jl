@@ -1,0 +1,132 @@
+augment_platform_block = ""
+init_block = """get!(ENV, \"FONTCONFIG_FILE\", fonts_conf)\n    get!(ENV, \"FONTCONFIG_PATH\", dirname(ENV[\"FONTCONFIG_FILE\"]))\n"""
+julia_compat = "1.6"
+lazy_artifacts = false
+name = "Fontconfig"
+platforms = ["i686-linux-gnu", "x86_64-linux-gnu", "aarch64-linux-gnu", "armv6l-linux-gnueabihf", "armv7l-linux-gnueabihf", "powerpc64le-linux-gnu", "riscv64-linux-gnu", "i686-linux-musl", "x86_64-linux-musl", "aarch64-linux-musl", "armv6l-linux-musleabihf", "armv7l-linux-musleabihf", "x86_64-apple-darwin", "aarch64-apple-darwin", "x86_64-unknown-freebsd", "aarch64-unknown-freebsd", "i686-w64-mingw32", "x86_64-w64-mingw32"]
+script = """cd $WORKSPACE/srcdir/fontconfig-*\n\nif [[ \"${target}\" == \"${MACHTYPE}\" ]]; then\n    # When building for the host platform, the system libexpat is picked up\n    rm -f /usr/lib/libexpat.so*\nfi\n\n# Fontconfig requires meson >= 1.11.0. Install it into a private directory; see the Pango recipe.\npython3 -m pip install --ignore-installed --target=/tmp/meson meson==1.11.2\nexport PYTHONPATH=\"/tmp/meson${PYTHONPATH:+:${PYTHONPATH}}\"\nexport PATH=\"/tmp/meson/bin:${PATH}\"\n\nFLAGS=()\nif [[ \"${target}\" == *-linux-* ]]; then\n    FLAGS+=(-Dcache-dir=\"/var/cache/fontconfig\")\nelif [[ \"${target}\" == *-freebsd* ]]; then\n    FLAGS+=(-Dcache-dir=\"/var/db/fontconfig\")\nfi\n\n# The default font directories already cover everything we need. Do not\n# look for additional ones, since this would probe the build environment.\n#\n# Do not fall back to the bundled subprojects (e.g. a stub `libintl`).\nmeson setup builddir \\\n    --cross-file=\"${MESON_TARGET_TOOLCHAIN}\" \\\n    --buildtype=release \\\n    --wrap-mode=nofallback \\\n    -Dadditional-fonts-dirs=no \\\n    -Dcache-build=disabled \\\n    -Ddoc=disabled \\\n    -Dtests=disabled \\\n    -Dtools=enabled \\\n    -Dxml-backend=expat \\\n    \"${FLAGS[@]}\"\nmeson compile -C builddir -j${nproc}\nmeson install -C builddir\n\ninstall_license COPYING\n"""
+toplevel_block = ""
+version = "v2.19.0"
+
+[build_options]
+clang_use_lld = "false"
+compression_format = "\"gzip\""
+preferred_gcc_version = "v\"6.0.0\""
+
+[[dependencies]]
+compat = ""
+name = "gperf_jll"
+platforms = ["any"]
+top_level = false
+type = "hostdependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "2.13.4"
+compat = "2.13.4"
+name = "FreeType2_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "1.0.9"
+compat = "1.0.9"
+name = "Bzip2_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "1.2.12"
+compat = "1.2.12"
+name = "Zlib_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "2.41.0"
+compat = "2.41.0"
+name = "Libuuid_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+[[dependencies]]
+build_version = "2.6.5"
+compat = "2.6.5"
+name = "Expat_jll"
+platforms = ["any"]
+top_level = false
+type = "dependency"
+version-major = 0
+version-minor = 0
+version-patch = 0
+
+[[products]]
+dir_paths = []
+dlopen_flags = []
+dont_dlopen = false
+libnames = ["libfontconfig"]
+type = "lib"
+variable_name = "libfontconfig"
+[[products]]
+binnames = ["fc-cache"]
+type = "exe"
+variable_name = "fc_cache"
+[[products]]
+binnames = ["fc-cat"]
+type = "exe"
+variable_name = "fc_cat"
+[[products]]
+binnames = ["fc-conflist"]
+type = "exe"
+variable_name = "fc_conflist"
+[[products]]
+binnames = ["fc-genconf"]
+type = "exe"
+variable_name = "fc_genconf"
+[[products]]
+binnames = ["fc-list"]
+type = "exe"
+variable_name = "fc_list"
+[[products]]
+binnames = ["fc-match"]
+type = "exe"
+variable_name = "fc_match"
+[[products]]
+binnames = ["fc-pattern"]
+type = "exe"
+variable_name = "fc_pattern"
+[[products]]
+binnames = ["fc-query"]
+type = "exe"
+variable_name = "fc_query"
+[[products]]
+binnames = ["fc-scan"]
+type = "exe"
+variable_name = "fc_scan"
+[[products]]
+binnames = ["fc-validate"]
+type = "exe"
+variable_name = "fc_validate"
+[[products]]
+paths = ["etc/fonts/fonts.conf"]
+type = "file"
+variable_name = "fonts_conf"
+
+[[sources]]
+hash = "726aa8ef573c08ae3a721ed537dea45070bd23f531b369a5b65034f4e3553227"
+type = "archive"
+unpack_target = ""
+url = "https://gitlab.freedesktop.org/api/v4/projects/890/packages/generic/fontconfig/2.19.0/fontconfig-2.19.0.tar.xz"

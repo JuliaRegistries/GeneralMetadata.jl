@@ -793,3 +793,33 @@ registered = 2026-12-08T23:01:05.000Z
         [["1.8.4+0".artifact_metadata.sources]]
         package = "LLVMCompilerRT_jll"
         type = "builddependency"
+
+["1.8.4+1"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.x86_64-linux-gnu-sanitize+memory.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/LibUnwind_jll.jl/releases/download/LibUnwind-v1.8.4+1/LibUnwind.v1.8.4.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-27T19:34:43.000Z
+
+    [["1.8.4+1".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/182d5cc998c0ced6f62e5c2786dc9502b36b744c/L/LibUnwind/LibUnwind@1.8.3/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/l/libunwind/libunwind@1.8.3/build_tarballs.jl/182d5cc998c0ced6f62e5c2786dc9502b36b744c.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.8.4+1".artifact_metadata.sources]]
+        hash = "be30d910e67f58d82e753231f1357f326a1a088acf126b21ff77e60aab19b90b"
+        type = "archive"
+        url = "https://github.com/libunwind/libunwind/releases/download/v1.8.3/libunwind-1.8.3.tar.gz"
+
+            ["1.8.4+1".artifact_metadata.sources.upstream]
+            project = "repology.org/project/libunwind"
+            provenance = "repology-url"
+            version = "1.8.3"
+        [["1.8.4+1".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/182d5cc998c0ced6f62e5c2786dc9502b36b744c/L/LibUnwind/LibUnwind@1.8.3/bundled"
+        [["1.8.4+1".artifact_metadata.sources]]
+        package = "XZ_jll"
+        type = "builddependency"
+        [["1.8.4+1".artifact_metadata.sources]]
+        package = "LLVMCompilerRT_jll"
+        type = "builddependency"
