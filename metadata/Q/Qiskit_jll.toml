@@ -308,3 +308,31 @@ registered = 2026-11-06T19:31:33.000Z
         [["2.6.2+0".artifact_metadata.sources]]
         package = "cbindgen_jll"
         type = "builddependency"
+
+["2.6.3+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Qiskit_jll.jl/releases/download/Qiskit-v2.6.3+0/Qiskit.v2.6.3.x86_64-linux-musl.tar.gz"]
+registered = 2026-12-29T07:19:45.000Z
+
+    [["2.6.3+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/41cc75220f06181dac1a7c6a4b5120180e6ea89b/Q/Qiskit/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/q/qiskit/build_tarballs.jl/41cc75220f06181dac1a7c6a4b5120180e6ea89b.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["2.6.3+0".artifact_metadata.sources]]
+        hash = "5a77f22e10645b4fde542b670a4f5922929e3de2"
+        type = "git"
+        url = "https://github.com/Qiskit/qiskit.git"
+
+            ["2.6.3+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/python:qiskit"
+            provenance = "git-tag"
+            version = "2.6.3"
+        [["2.6.3+0".artifact_metadata.sources]]
+        hash = "c8a9ff16196be43c35b699dd293f0c0563f1239c99caa6b3d53882e556a209bd"
+        type = "file"
+        url = "https://github.com/phracker/MacOSX-SDKs/releases/download/11.0-11.1/MacOSX11.0.sdk.tar.xz"
+        [["2.6.3+0".artifact_metadata.sources]]
+        package = "cbindgen_jll"
+        type = "builddependency"

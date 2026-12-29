@@ -22,3 +22,27 @@ registered = 2026-11-07T14:30:43.000Z
             project = "repology.org/project/mingw-w64"
             provenance = "url-pattern"
             version = "11.0.1"
+
+["11.0.2"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw-build_log.v11.0.2.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw-build_log.v11.0.2.x86_64-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw-extract_log.v11.0.2.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw-extract_log.v11.0.2.x86_64-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw.v11.0.2.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw.v11.0.2.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-29T01:16:12.000Z
+
+    [["11.0.2".artifact_metadata]]
+    metadata = "https://raw.githubusercontent.com/JuliaBinaryWrappers/Mingw_jll.jl/3189da77036bddd8ccb6826ec1fa3e0a2d1dfa2e/JLL.toml"
+    metadata_source = "JLL.toml"
+    metadata_type = "JLLGenerator JLL.toml"
+    metadata_version = "1.0"
+
+        [["11.0.2".artifact_metadata.sources]]
+        treehash = "fc05e1af7513b31119bb9cb45f1c4efafc4901b1"
+        type = "archive"
+        url = "https://sourceforge.net/projects/mingw-w64/files/mingw-w64/mingw-w64-release/mingw-w64-v11.0.1.tar.bz2"
+
+            ["11.0.2".artifact_metadata.sources.upstream]
+            project = "repology.org/project/mingw-w64"
+            provenance = "url-pattern"
+            version = "11.0.1"
+        [["11.0.2".artifact_metadata.sources]]
+        path = "M/Mingw/bundled"
+        treehash = "94925970f7fb2d27ce30c39083033c3287cc13f1"
+        type = "directory"
