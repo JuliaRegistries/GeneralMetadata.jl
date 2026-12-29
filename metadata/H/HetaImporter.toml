@@ -25,3 +25,7 @@ registered = 2026-12-22T13:13:54.000Z
 ["0.3.3"]
 artifact_urls = ["https://github.com/hetalang/heta-compiler/releases/download/v0.12.2/schemas.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.3/schemas.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-linux-arm64.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-linux-x64.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-macos-arm64.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-macos-x64.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-windows-x64.tar.gz"]
 registered = 2026-12-26T16:28:57.000Z
+
+["0.3.4"]
+artifact_urls = ["https://github.com/hetalang/heta-compiler/releases/download/v0.12.2/schemas.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.3/schemas.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-linux-arm64.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-linux-x64.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-macos-arm64.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-macos-x64.tar.gz", "https://github.com/hetalang/heta-compiler/releases/download/v0.12.5/heta-compiler-windows-x64.tar.gz"]
+registered = 2026-12-29T15:37:55.000Z

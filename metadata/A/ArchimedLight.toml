@@ -25,3 +25,7 @@ registered = 2026-12-26T20:07:57.000Z
 ["0.4.3"]
 artifact_urls = ["https://github.com/VEZY/ArchimedLight.jl/releases/download/fixtures-zenith-5e990fb7/archimedlight-release-fixtures-zenith-5e990fb7.tar.gz", "https://zenodo.org/records/21291758/files/benchmark-scenes.tar.gz?download=1", "https://zenodo.org/records/23695138/files/belinga-voxel-scene-v1.0.0.tar.gz?download=1"]
 registered = 2026-12-27T09:11:15.000Z
+
+["0.5.0"]
+artifact_urls = ["https://github.com/VEZY/ArchimedLight.jl/releases/download/fixtures-raster-5e8971ef/archimedlight-release-fixtures-raster-5e8971ef.tar.gz", "https://zenodo.org/records/21291758/files/benchmark-scenes.tar.gz?download=1", "https://zenodo.org/records/23695138/files/belinga-voxel-scene-v1.0.0.tar.gz?download=1"]
+registered = 2026-12-29T10:25:24.000Z
