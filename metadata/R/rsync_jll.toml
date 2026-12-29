@@ -223,3 +223,24 @@ registered = 2026-11-04T01:41:57.000Z
             project = "repology.org/project/rsync"
             provenance = "url-pattern"
             version = "3.5.2"
+
+["3.5.3+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/rsync_jll.jl/releases/download/rsync-v3.5.3+0/rsync.v3.5.3.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-28T22:08:58.000Z
+
+    [["3.5.3+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/ef5cce94c0a2433a5137867636125af488659816/R/rsync/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/r/rsync/build_tarballs.jl/ef5cce94c0a2433a5137867636125af488659816.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["3.5.3+0".artifact_metadata.sources]]
+        hash = "5e7bf581746e89bceb8f07ee0737e8e507ce8502a939354a24da1411c4dc8446"
+        type = "archive"
+        url = "https://download.samba.org/pub/rsync/src/rsync-3.5.3.tar.gz"
+
+            ["3.5.3+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/rsync"
+            provenance = "url-pattern"
+            version = "3.5.3"

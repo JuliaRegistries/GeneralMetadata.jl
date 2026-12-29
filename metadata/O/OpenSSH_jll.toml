@@ -721,3 +721,42 @@ registered = 2026-11-09T14:59:50.000Z
             project = "repology.org/project/win32-openssh"
             provenance = "tag-scheme"
             version = "10.4.0.0p1-Preview"
+
+["10.7.1+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/OpenSSH_jll.jl/releases/download/OpenSSH-v10.7.1+0/OpenSSH.v10.7.1.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-28T18:40:28.000Z
+
+    [["10.7.1+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/2ef7e58858f12ef476f4bef1ef135ec95d341a26/O/OpenSSH/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/o/openssh/build_tarballs.jl/2ef7e58858f12ef476f4bef1ef135ec95d341a26.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["10.7.1+0".artifact_metadata.sources]]
+        hash = "16f91007ae0b9730bafaa2d5f2ecf085e03e815d2c4283c325b4bfbb20d12460"
+        type = "archive"
+        url = "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.7p1.tar.gz"
+
+            ["10.7.1+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/openssh"
+            provenance = "heuristic"
+            version = "10.7p1"
+        [["10.7.1+0".artifact_metadata.sources]]
+        hash = "4f7218ec8f1df9217ed17fbfaf16057d7d40559a04eeae710ce234feabbd618b"
+        type = "archive"
+        url = "https://github.com/PowerShell/Win32-OpenSSH/releases/download/10.4.0.0p1-Preview/OpenSSH-Win32.zip"
+
+            ["10.7.1+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/win32-openssh"
+            provenance = "tag-scheme"
+            version = "10.4.0.0p1-Preview"
+        [["10.7.1+0".artifact_metadata.sources]]
+        hash = "b67ff8becd203502190ec42ac7787c24c2cd3325ed7700485fe7a1c83d2a7957"
+        type = "archive"
+        url = "https://github.com/PowerShell/Win32-OpenSSH/releases/download/10.4.0.0p1-Preview/OpenSSH-Win64.zip"
+
+            ["10.7.1+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/win32-openssh"
+            provenance = "tag-scheme"
+            version = "10.4.0.0p1-Preview"
