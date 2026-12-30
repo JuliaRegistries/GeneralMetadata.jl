@@ -375,3 +375,41 @@ registered = 2026-09-28T21:18:27.000Z
         [["10.86.51+0".artifact_metadata.sources]]
         package = "Xorg_xproto_jll"
         type = "builddependency"
+
+["10.86.52+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.x86_64-unknown-freebsd.tar.gz"]
+registered = 2026-12-29T18:00:57.000Z
+
+    [["10.86.52+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/69b4a3d59d834cc425c538d900768dedbb8f6eab/N/Netpbm/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/n/netpbm/build_tarballs.jl/69b4a3d59d834cc425c538d900768dedbb8f6eab.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["10.86.52+0".artifact_metadata.sources]]
+        hash = "71a7a72ff121327d4de4dea96c6b20a8a6f784aee1d235eb71eb2d16cdbbf65a"
+        type = "archive"
+        url = "https://sourceforge.net/projects/netpbm/files/super_stable/10.86.52/netpbm-10.86.52.tgz"
+
+            ["10.86.52+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/netpbm"
+            provenance = "heuristic"
+            version = "10.86.52"
+        [["10.86.52+0".artifact_metadata.sources]]
+        hash = "229dee8de9cb4c29a3a31115112a4175df84a8eb"
+        type = "git"
+        url = "https://github.com/win32ports/sys_wait_h"
+
+            ["10.86.52+0".artifact_metadata.sources.upstream]
+            project = "repology.org/project/sys-wait-h"
+            provenance = "repository"
+        [["10.86.52+0".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/69b4a3d59d834cc425c538d900768dedbb8f6eab/N/Netpbm/bundled"
+        [["10.86.52+0".artifact_metadata.sources]]
+        package = "Xorg_kbproto_jll"
+        type = "builddependency"
+        [["10.86.52+0".artifact_metadata.sources]]
+        package = "Xorg_xproto_jll"
+        type = "builddependency"

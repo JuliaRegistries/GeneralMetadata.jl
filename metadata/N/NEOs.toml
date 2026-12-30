@@ -553,3 +553,15 @@ registered = 2026-12-27T16:59:49.000Z
 ["0.47.0"]
 artifact_urls = ["https://github.com/PerezHz/sseph/raw/main/sseph343ast016_p100y_et.tar.gz", "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/lsk/naif0012.tls", "https://raw.githubusercontent.com/PerezHz/jpleph/main/a99942.tar.gz", "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/TTmTDB.de430.19feb2015.bsp", "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de430_1850-2150.bsp", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_2014.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_2018.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_hires2018.tgz"]
 registered = 2026-12-29T04:52:50.000Z
+
+["0.47.1"]
+artifact_urls = ["https://github.com/PerezHz/sseph/raw/main/sseph343ast016_p100y_et.tar.gz", "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/lsk/naif0012.tls", "https://raw.githubusercontent.com/PerezHz/jpleph/main/a99942.tar.gz", "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/TTmTDB.de430.19feb2015.bsp", "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de430_1850-2150.bsp", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_2014.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_2018.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_hires2018.tgz"]
+registered = 2026-12-29T18:08:37.000Z
+
+["0.47.2"]
+artifact_urls = ["https://github.com/PerezHz/sseph/raw/main/sseph343ast016_p100y_et.tar.gz", "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/lsk/naif0012.tls", "https://raw.githubusercontent.com/PerezHz/jpleph/main/a99942.tar.gz", "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/TTmTDB.de430.19feb2015.bsp", "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de430_1850-2150.bsp", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_2014.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_2018.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_hires2018.tgz"]
+registered = 2026-12-29T21:11:46.000Z
+
+["0.47.3"]
+artifact_urls = ["https://github.com/PerezHz/sseph/raw/main/sseph343ast016_p100y_et.tar.gz", "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/lsk/naif0012.tls", "https://raw.githubusercontent.com/PerezHz/jpleph/main/a99942.tar.gz", "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/TTmTDB.de430.19feb2015.bsp", "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de430_1850-2150.bsp", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_2014.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_2018.tgz", "https://ssd.jpl.nasa.gov/ftp/ssd/debias/debias_hires2018.tgz"]
+registered = 2026-12-30T00:17:42.000Z
