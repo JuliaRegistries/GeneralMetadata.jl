@@ -1,0 +1,15 @@
+["1.0.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.x86_64-linux-musl.tar.gz"]
+registered = 2026-12-30T19:11:15.000Z
+
+    [["1.0.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/c91fc08eb8b78bbdbd0cab515227163be4bdb900/C/Ciro/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/c/ciro/build_tarballs.jl/c91fc08eb8b78bbdbd0cab515227163be4bdb900.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["1.0.0+0".artifact_metadata.sources]]
+        hash = "3185bfb39a506af4ee14c4cafd1c2d9192c6fac5"
+        type = "git"
+        url = "https://github.com/AbrJA/Ciro.jl.git"

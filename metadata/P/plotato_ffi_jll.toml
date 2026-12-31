@@ -13,3 +13,19 @@ registered = 2026-12-21T18:31:24.000Z
         hash = "371642bfa0ff569c35e2af1f273ebccb1c3a5fc4"
         type = "git"
         url = "https://github.com/cvanelteren/plotato.git"
+
+["0.9.0+0"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.aarch64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.aarch64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.aarch64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.aarch64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.armv6l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.armv6l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.armv7l-linux-gnueabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.armv7l-linux-musleabihf.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.i686-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.i686-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.i686-w64-mingw32.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.powerpc64le-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.riscv64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.x86_64-apple-darwin.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.x86_64-linux-gnu.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.x86_64-linux-musl.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.x86_64-unknown-freebsd.tar.gz", "https://github.com/JuliaBinaryWrappers/plotato_ffi_jll.jl/releases/download/plotato_ffi-v0.9.0+0/plotato_ffi.v0.9.0.x86_64-w64-mingw32.tar.gz"]
+registered = 2026-12-30T22:33:24.000Z
+
+    [["0.9.0+0".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/5c272250a9c1922ae418deb3c6e489c0071d5f75/P/plotato_ffi/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/p/plotato_ffi/build_tarballs.jl/5c272250a9c1922ae418deb3c6e489c0071d5f75.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["0.9.0+0".artifact_metadata.sources]]
+        hash = "7a5e998def4504b355d076bb796e63d64b45f652"
+        type = "git"
+        url = "https://github.com/cvanelteren/plotato.git"
