@@ -665,3 +665,7 @@ registered = 2026-12-21T00:01:18.000Z
 ["1.44.3"]
 artifact_urls = ["https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-linux-aarch64.tar.gz", "https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-linux-x86_64.tar.gz", "https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-macos-aarch64.tar.gz", "https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-macos-x86_64.tar.gz", "https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-windows-x86_64.tar.gz"]
 registered = 2026-12-29T00:16:55.000Z
+
+["1.44.4"]
+artifact_urls = ["https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-linux-aarch64.tar.gz", "https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-linux-x86_64.tar.gz", "https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-macos-aarch64.tar.gz", "https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-macos-x86_64.tar.gz", "https://github.com/joa-quim/gs-stalone/releases/download/v10.09.0-11/gs-10.09.0-windows-x86_64.tar.gz"]
+registered = 2026-12-31T01:37:06.000Z
