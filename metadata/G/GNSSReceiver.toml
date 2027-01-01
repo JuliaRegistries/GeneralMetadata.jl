@@ -125,3 +125,7 @@ registered = 2026-12-30T14:13:56.000Z
 ["8.0.1"]
 artifact_urls = []
 registered = 2026-12-31T10:26:55.000Z
+
+["8.1.0"]
+artifact_urls = []
+registered = 2027-01-01T10:48:01.000Z

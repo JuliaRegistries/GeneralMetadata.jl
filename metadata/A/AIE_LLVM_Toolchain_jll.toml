@@ -106,3 +106,22 @@ registered = 2026-12-29T23:02:23.000Z
         [["22.0.0+4".artifact_metadata.sources]]
         type = "directory"
         url = "https://github.com/JuliaPackaging/Yggdrasil/tree/3ae627968c423c8ba248f321ff8bd59078376fb0/A/AIE_LLVM_Toolchain/bundled"
+
+["22.0.0+5"]
+artifact_urls = ["https://github.com/JuliaBinaryWrappers/AIE_LLVM_Toolchain_jll.jl/releases/download/AIE_LLVM_Toolchain-v22.0.0+5/AIE_LLVM_Toolchain.v22.0.0.x86_64-linux-gnu-cxx11.tar.gz"]
+registered = 2027-01-01T13:34:26.000Z
+
+    [["22.0.0+5".artifact_metadata]]
+    buildscript = "https://github.com/JuliaPackaging/Yggdrasil/tree/d13be3952cdd4c500be916a34dddd0f2abe81856/A/AIE_LLVM_Toolchain/build_tarballs.jl"
+    metadata = "reconstructed_artifact_metadata/Yggdrasil/a/aie_llvm_toolchain/build_tarballs.jl/d13be3952cdd4c500be916a34dddd0f2abe81856.toml"
+    metadata_source = "retrospective (by README link)"
+    metadata_type = "BinaryBuilder --meta-json"
+    metadata_version = "0.6.6"
+
+        [["22.0.0+5".artifact_metadata.sources]]
+        hash = "f09f544d0130215320e353682b2ac62f7ff8226a"
+        type = "git"
+        url = "https://github.com/Xilinx/llvm-aie.git"
+        [["22.0.0+5".artifact_metadata.sources]]
+        type = "directory"
+        url = "https://github.com/JuliaPackaging/Yggdrasil/tree/d13be3952cdd4c500be916a34dddd0f2abe81856/A/AIE_LLVM_Toolchain/bundled"
